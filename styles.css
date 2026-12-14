@@ -1,0 +1,1085 @@
+
+/* Homepage layout */
+
+.home-hero {
+  max-width: 900px;
+  padding: 3.5rem 0 2.5rem;
+}
+
+.eyebrow {
+  color: #286C80;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-family: Georgia, serif;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 500;
+  line-height: 1.12;
+  color: #142B45;
+  margin: 1rem 0;
+}
+
+.hero-description {
+  color: #52616B;
+  max-width: 680px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+/* Market ticker */
+
+.market-strip {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 0.85rem 0;
+  border-top: 1px solid #D5DCE2;
+  border-bottom: 1px solid #D5DCE2;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.market-label {
+  color: #64748B;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.market-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.market-symbol {
+  color: #142B45;
+  font-weight: 700;
+}
+
+/* Editorial section headings */
+
+.section-label {
+  color: #286C80;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.editorial-section {
+  padding: 2.5rem 0;
+  border-bottom: 1px solid #D5DCE2;
+}
+
+/* Topic links */
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(180px, 1fr)
+  );
+  gap: 0.75rem;
+}
+
+.topic-card {
+  padding: 0.85rem 1rem;
+  border: 1px solid #D5DCE2;
+  color: #142B45;
+  background: transparent;
+  font-size: 0.9rem;
+  transition: background-color 0.15s ease;
+}
+
+.topic-card:hover {
+  background-color: #E9EDF0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 2rem 0 1.5rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .market-strip {
+    gap: 1.25rem;
+  }
+
+  .editorial-section {
+    padding: 1.5rem 0;
+  }
+}
+
+
+/* Publication listings */
+
+.quarto-listing {
+  margin-top: 1rem;
+}
+
+.quarto-post {
+  padding: 1.4rem 0;
+  border-bottom: 1px solid #D5DCE2;
+}
+
+.quarto-post .listing-title {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.listing-title a {
+  color: #142B45;
+  text-decoration: none;
+}
+
+.listing-title a:hover {
+  color: #286C80;
+}
+
+.listing-description {
+  color: #52616B;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.listing-date {
+  color: #64748B;
+  font-size: 0.8rem;
+}
+
+.listing-category,
+.quarto-category {
+  border: 1px solid #D5DCE2 !important;
+  border-radius: 2px !important;
+  color: #286C80;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.45rem;
+}
+
+.quarto-listing-category {
+  font-size: 0.85rem;
+}
+
+.topic-card {
+  display: block;
+  text-decoration: none;
+}
+
+#featured-research .listing-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+#latest-publications .listing-title {
+  font-size: 1.25rem;
+}
+
+
+/* ==========================================================
+   MODEL PORTFOLIO AND MARKET DATA
+   ========================================================== */
+
+/* Financial return colours */
+
+.positive-return {
+    color: #167447;
+    font-variant-numeric: tabular-nums;
+}
+
+.negative-return {
+    color: #B42318;
+    font-variant-numeric: tabular-nums;
+}
+
+.neutral-return {
+    color: #64748B;
+}
+
+
+/* Homepage market ticker */
+
+.market-strip {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    background: #FFFFFF;
+    padding: 0.85rem 1rem;
+    border-top: 1px solid #D5DCE2;
+    border-bottom: 1px solid #D5DCE2;
+    scrollbar-width: thin;
+}
+
+.market-item {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.82rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+}
+
+.market-symbol {
+    color: #142B45;
+    font-weight: 700;
+}
+
+.market-item:hover .market-symbol {
+    text-decoration: underline;
+}
+
+.market-label {
+    flex-shrink: 0;
+    color: #64748B;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-decoration: none;
+}
+
+.market-data-status {
+    flex-shrink: 0;
+    color: #64748B;
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+}
+
+
+/* Market data status */
+
+.portfolio-status {
+    padding: 0.8rem 1rem;
+    margin: 1.5rem 0;
+    background: #EEF1F3;
+    border-left: 3px solid #286C80;
+    color: #52616B;
+    font-size: 0.8rem;
+}
+
+
+/* Portfolio summary metrics */
+
+.portfolio-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 2.5rem;
+}
+
+.portfolio-metric {
+    padding: 1.2rem;
+    background: #FFFFFF;
+    border: 1px solid #D5DCE2;
+    min-width: 0;
+}
+
+.metric-label {
+    font-size: 0.7rem;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.6rem;
+}
+
+.metric-value {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+}
+
+
+/* Holdings table */
+
+.portfolio-table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
+
+.portfolio-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.portfolio-table th {
+    padding: 0.9rem 0.75rem;
+    border-bottom: 2px solid #142B45;
+    color: #142B45;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.portfolio-table td {
+    padding: 0.8rem 0.75rem;
+    border-bottom: 1px solid #D5DCE2;
+    white-space: nowrap;
+}
+
+.portfolio-table tr:hover td {
+    background: #F4F6F8;
+}
+
+.portfolio-table .holding-symbol {
+    color: #142B45;
+    font-weight: 700;
+}
+
+.portfolio-table .numeric {
+    text-align: right;
+}
+
+.portfolio-table th:nth-child(n+4) {
+    text-align: right;
+}
+
+
+/* Allocation charts */
+
+.allocation-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.allocation-card {
+    padding: 1.2rem;
+    background: #FFFFFF;
+    border: 1px solid #D5DCE2;
+}
+
+.allocation-card h3 {
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    margin-top: 0;
+    margin-bottom: 1.2rem;
+}
+
+.allocation-bar {
+    display: flex;
+    width: 100%;
+    height: 20px;
+    overflow: hidden;
+    margin-bottom: 1.2rem;
+}
+
+.allocation-segment {
+    height: 100%;
+}
+
+.allocation-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.allocation-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.allocation-swatch {
+    flex-shrink: 0;
+    width: 10px;
+    height: 10px;
+}
+
+.allocation-weight {
+    margin-left: auto;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* Responsive portfolio layout */
+
+@media (max-width: 992px) {
+
+    .portfolio-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .portfolio-summary {
+        gap: 0.6rem;
+    }
+
+    .portfolio-metric {
+        padding: 0.8rem;
+    }
+
+    .metric-value {
+        font-size: 1.4rem;
+    }
+
+    .market-strip {
+        padding: 0.75rem;
+        gap: 1rem;
+    }
+
+    .allocation-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+   CONTINUOUS MARKET TICKER
+
+.market-strip {
+    overflow: hidden;
+    gap: 0.75rem;
+}
+
+.ticker-viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.ticker-track {
+    display: flex;
+    width: max-content;
+
+    animation:
+        market-scroll
+        var(--ticker-duration, 40s)
+        linear
+        infinite;
+}
+
+.ticker-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.ticker-group[hidden] {
+    display: none;
+}
+
+@keyframes market-scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+.ticker-viewport:hover .ticker-track,
+.ticker-viewport:focus-within .ticker-track {
+    animation-play-state: paused;
+}
+
+.ticker-paused {
+    overflow-x: auto;
+}
+
+.ticker-paused .ticker-track,
+.ticker-static .ticker-track {
+    animation: none;
+    transform: none;
+}
+
+.ticker-paused .ticker-group[aria-hidden="true"] {
+    display: none;
+}
+
+.ticker-pause {
+    flex-shrink: 0;
+    border: 1px solid #D5DCE2;
+    background: transparent;
+    color: #64748B;
+    padding: 0.25rem 0.45rem;
+    font-size: 0.65rem;
+    cursor: pointer;
+}
+
+.ticker-pause:hover {
+    color: #142B45;
+    border-color: #142B45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ticker-viewport {
+        overflow-x: auto;
+    }
+
+    .ticker-track {
+        animation: none;
+    }
+
+    .ticker-group[aria-hidden="true"] {
+        display: none;
+    }
+
+    .ticker-pause {
+        display: none;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .market-strip {
+        gap: 0.5rem;
+    }
+
+    .market-label {
+        font-size: 0.6rem;
+    }
+
+    .ticker-group {
+        gap: 1rem;
+        padding-right: 1rem;
+    }
+
+}
+
+
+
+/* Historical portfolio performance */
+
+.performance-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1px;
+    background: #D5DCE2;
+    border: 1px solid #D5DCE2;
+    margin: 1.5rem 0;
+}
+
+.performance-metric {
+    background: #FFFFFF;
+    padding: 1.25rem;
+}
+
+.metric-label {
+    font-size: 0.75rem;
+    color: #64748B;
+    margin-bottom: 0.5rem;
+}
+
+.metric-value {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.performance-notice {
+    font-size: 0.8rem;
+    color: #64748B;
+}
+
+.performance-chart {
+    background: #FFFFFF;
+    border: 1px solid #D5DCE2;
+    padding: 1rem;
+    margin: 1.5rem 0;
+}
+
+.performance-chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.performance-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 0.8rem;
+    color: #64748B;
+}
+
+.performance-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.performance-legend i {
+    width: 18px;
+    height: 3px;
+    display: inline-block;
+}
+
+@media (max-width: 600px) {
+
+    .performance-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .performance-metric {
+        padding: 0.85rem;
+    }
+
+    .metric-value {
+        font-size: 1.4rem;
+    }
+
+    .performance-chart {
+        padding: 0.4rem;
+    }
+}
+
+
+/* Institutional portfolio analytics */
+
+#institutional-dashboard {
+    --analytics-navy: #142B45;
+    --analytics-teal: #286C80;
+    --analytics-border: #DCE2E8;
+    --analytics-muted: #64748B;
+
+    margin: 1.5rem 0 3rem;
+}
+
+.analytics-notice {
+    padding: 0.8rem 1rem;
+    background: #F7F6F2;
+    border-left: 3px solid #64748B;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+.analytics-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.25rem 0;
+}
+
+.analytics-button-group,
+.analytics-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.analytics-controls button,
+.analytics-tabs button {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--analytics-navy);
+    padding: 0.5rem 0.85rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.analytics-controls button:hover,
+.analytics-tabs button:hover {
+    background: #EEF2F6;
+}
+
+.analytics-controls button.active,
+.analytics-tabs button.active {
+    background: var(--analytics-navy);
+    color: #FFFFFF;
+}
+
+.analytics-controls button:focus-visible,
+.analytics-tabs button:focus-visible {
+    outline: 2px solid var(--analytics-teal);
+    outline-offset: 3px;
+}
+
+.analytics-controls select {
+    border: 1px solid var(--analytics-border);
+    padding: 0.45rem 0.75rem;
+    background: #FFFFFF;
+    color: var(--analytics-navy);
+    font-size: 0.85rem;
+}
+
+.analytics-status {
+    color: var(--analytics-muted);
+    font-size: 0.8rem;
+    margin: 0.75rem 0;
+}
+
+.analytics-metrics {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--analytics-border);
+    border-left: 1px solid var(--analytics-border);
+    margin: 1.25rem 0;
+}
+
+.analytics-metric {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 1.15rem;
+    border-right: 1px solid var(--analytics-border);
+    border-bottom: 1px solid var(--analytics-border);
+}
+
+.analytics-metric-label {
+    font-size: 0.8rem;
+    color: var(--analytics-muted);
+}
+
+.analytics-metric-value {
+    font-size: 1.65rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--analytics-navy);
+}
+
+.analytics-tabs {
+    border-bottom: 1px solid var(--analytics-border);
+    padding-bottom: 0.5rem;
+    margin: 1.5rem 0;
+}
+
+.analytics-content {
+    min-height: 300px;
+}
+
+.analytics-chart-section {
+    margin: 2rem 0;
+}
+
+.analytics-chart-section h3 {
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    color: var(--analytics-navy);
+    margin-bottom: 0.75rem;
+}
+
+.analytics-chart {
+    width: 100%;
+    min-height: 300px;
+}
+
+.analytics-table-wrapper {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+.analytics-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.analytics-table th {
+    background: #F1F4F7;
+    color: var(--analytics-navy);
+    font-weight: 600;
+}
+
+.analytics-table th,
+.analytics-table td {
+    padding: 0.65rem 0.8rem;
+    border-bottom: 1px solid var(--analytics-border);
+    white-space: nowrap;
+}
+
+.analytics-table tbody tr:hover {
+    background: #F8FAFC;
+}
+
+@media (max-width: 768px) {
+
+    .analytics-metrics {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .analytics-metric {
+        padding: 0.85rem;
+    }
+
+    .analytics-metric-value {
+        font-size: 1.35rem;
+    }
+
+    .analytics-controls button,
+    .analytics-tabs button {
+        padding: 0.4rem 0.55rem;
+        font-size: 0.78rem;
+    }
+}
+
+.analytics-factor-selector {
+    min-width: 180px;
+    border: 1px solid #DCE2E8;
+    background: #FFFFFF;
+    color: #142B45;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    margin: 0.75rem 0;
+}
+
+/* PUBLIC PORTFOLIO DASHBOARD */
+
+
+#institutional-dashboard {
+    --portfolio-navy: #142B45;
+    --portfolio-teal: #286C80;
+    --portfolio-border: #DCE2E8;
+    --portfolio-muted: #64748B;
+    margin: 1.5rem 0 3rem;
+    color: #263238;
+}
+
+.public-dashboard-header {
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--portfolio-border);
+}
+
+.public-dashboard-header h2 {
+    margin: 0.5rem 0;
+    color: var(--portfolio-navy);
+}
+
+.public-portfolio-note {
+    color: #64748B;
+    font-size: 0.85rem;
+    margin: 0.5rem 0 1rem;
+    line-height: 1.6;
+}
+
+.public-dashboard-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 1rem 0;
+    border-bottom: 1px solid var(--portfolio-border);
+}
+
+.public-tab {
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: transparent;
+    color: #64748B;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.public-tab.active {
+    color: var(--portfolio-navy);
+    border-bottom-color: var(--portfolio-teal);
+}
+
+.public-tab:hover,
+.public-tab:focus-visible {
+    background: #F1F4F7;
+    color: var(--portfolio-navy);
+}
+
+.public-dashboard-content {
+    min-width: 0;
+    padding-top: 1rem;
+}
+
+.public-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 1rem;
+    margin: 0 0 1.25rem;
+}
+
+.public-control {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 160px;
+    font-size: 0.8rem;
+    color: #64748B;
+}
+
+.public-controls .public-portfolio-note {
+    margin: 0 0 0.3rem;
+}
+
+.public-metric-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(165px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.public-metric-card {
+    border: 1px solid #DCE2E8;
+    border-top: 3px solid #142B45;
+    padding: 1rem;
+    background: #FFFFFF;
+    min-width: 0;
+}
+
+.public-metric-label {
+    font-size: 0.8rem;
+    color: #64748B;
+    line-height: 1.4;
+    min-height: 2.2em;
+}
+
+.public-metric-value {
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: #142B45;
+    font-variant-numeric: tabular-nums;
+    margin-top: 0.3rem;
+}
+
+.public-portfolio-section {
+    margin: 1.5rem 0;
+    border: 1px solid #DCE2E8;
+    background: #FFFFFF;
+    padding: 1.1rem;
+    min-width: 0;
+}
+
+.public-portfolio-section h3 {
+    margin: 0 0 1rem;
+    font-size: 1.05rem;
+    color: #142B45;
+}
+
+.public-portfolio-chart {
+    width: 100%;
+    min-height: 250px;
+}
+
+.public-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.public-portfolio-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.public-portfolio-table th {
+    color: #142B45;
+    background: #F4F6F8;
+    font-weight: 600;
+    padding: 0.75rem;
+    border-bottom: 1px solid #DCE2E8;
+}
+
+.public-portfolio-table td {
+    padding: 0.7rem 0.75rem;
+    border-bottom: 1px solid #E7EBEF;
+}
+
+.public-portfolio-state {
+    background: #F6F8FA;
+    border: 1px solid #DCE2E8;
+    border-left: 4px solid #142B45;
+    padding: 2rem;
+    margin: 1rem 0;
+}
+
+.public-portfolio-state h2 {
+    color: #142B45;
+    font-size: 1.4rem;
+}
+
+.public-ticker-message {
+    padding: 0.5rem 1rem;
+    font-size: 0.82rem;
+    color: #64748B;
+}
+
+.public-ticker-viewport {
+    overflow-x: auto !important;
+    min-width: 0;
+    flex: 1;
+}
+
+.public-ticker-group {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 1.2rem;
+    padding: 0.5rem 0;
+}
+
+.public-ticker-group .market-item {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+
+    .public-metric-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    .public-metric-value {
+        font-size: 1.2rem;
+    }
+
+    .public-tab {
+        font-size: 0.8rem;
+        padding: 0.65rem;
+    }
+
+    .public-portfolio-section {
+        padding: 0.75rem;
+    }
+
+    .public-portfolio-state {
+        padding: 1rem;
+    }
+
+    .public-controls {
+        align-items: stretch;
+    }
+}

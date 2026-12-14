@@ -1,0 +1,27 @@
+
+{
+    "schema_version": 1,
+    "data_mode": "unavailable",
+    "status": "awaiting_first_verified_valuation",
+    "portfolio_name": "Global Model Portfolio",
+    "portfolio_type": "model",
+    "base_currency": "USD",
+    "generated_at": null,
+    "inception_date": "2026-12-14",
+    "valuation_date": null,
+    "benchmark": {
+        "security_id": "ARCX:SPY",
+        "ticker": "SPY",
+        "name": "S&P 500 ETF benchmark proxy",
+        "currency": "USD"
+    },
+    "history": [],
+    "reports": {},
+    "attribution": null,
+    "composition": null,
+    "watchlist": {
+        "status": "available",
+        "holdings_count": 0,
+        "items": []
+    }
+}

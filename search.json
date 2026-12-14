@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Research & Projects\n\nIndependent research across investment management, quantitative finance, valuation, financial modelling, and capital markets.\nExplore publications by topic or search for specific research interests.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "insights.html",
+    "href": "insights.html",
+    "title": "Insights",
+    "section": "",
+    "text": "Market Commentary & Perspectives\n\nIndependent perspectives on financial markets, investment opportunities, monetary policy, and economic developments.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education"
+  },
+  {
+    "objectID": "cv.html#certifications",
+    "href": "cv.html#certifications",
+    "title": "Curriculum Vitae",
+    "section": "Certifications",
+    "text": "Certifications"
+  },
+  {
+    "objectID": "cv.html#research-and-projects",
+    "href": "cv.html#research-and-projects",
+    "title": "Curriculum Vitae",
+    "section": "Research and Projects",
+    "text": "Research and Projects"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "Technical Skills",
+    "text": "Technical Skills"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research & Insights",
+    "section": "",
+    "text": "Loading model portfolio...\n\n\n\n\n\n\n\nIndependent financial research\n\n\nIndependent research.\nInformed perspectives.\n\n\nResearch and analysis across investment management, quantitative finance, and global capital markets.\n\nExplore Research · Market Insights · Portfolio\n\n\n\nLatest Publications\n\n\n\n\n\nNo matching items\n\nExplore research · Explore insights\n\n\n\nExplore by Topic\n\n\nEquities\nFixed Income\nPrivate Equity\nPrivate Credit\nQuantitative Finance\nDerivatives\nPortfolio Management\nSustainable Finance\nMacro & Markets"
+  },
+  {
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Global Model Portfolio",
+    "section": "",
+    "text": "PORTFOLIO MANAGEMENT"
+  },
+  {
+    "objectID": "portfolio.html#investment-overview",
+    "href": "portfolio.html#investment-overview",
+    "title": "Global Model Portfolio",
+    "section": "Investment overview",
+    "text": "Investment overview\nThe Global Model Portfolio provides a framework for monitoring international investment opportunities and evaluating model investment performance through quantitative portfolio analytics.\nThe portfolio is denominated in USD and evaluated against an S&P 500 ETF benchmark proxy.\n\n    Loading verified portfolio data..."
+  },
+  {
+    "objectID": "portfolio.html#methodology",
+    "href": "portfolio.html#methodology",
+    "title": "Global Model Portfolio",
+    "section": "Methodology",
+    "text": "Methodology\nPortfolio performance is measured using indexed net asset values, incorporating model transaction costs, currency conversion, and relevant corporate actions.\nReported portfolio returns reflect verified accounting valuations rather than indicative intraday prices.\nStatistical risk measures are calculated using the selected reporting frequency and are reported only where sufficient observations are available.\nFactor exposures are estimated using ordinary least squares with Newey-West heteroskedasticity and autocorrelation consistent standard errors.\nPerformance attribution identifies the linked contributions of security returns, dividend income, and transaction costs."
+  },
+  {
+    "objectID": "portfolio.html#data-and-limitations",
+    "href": "portfolio.html#data-and-limitations",
+    "title": "Global Model Portfolio",
+    "section": "Data and limitations",
+    "text": "Data and limitations\nThe portfolio represents a model investment strategy rather than a brokerage account or investment fund.\nMarket observations may be delayed or unavailable. Missing observations and insufficient statistical samples are explicitly identified rather than replaced with synthetic estimates.\nPortfolio weights reflect the latest verified accounting valuation. Instrument price changes may refer to a different, separately identified market observation date.\nHistorical model performance is not indicative of future investment results."
+  },
+  {
+    "objectID": "portfolio.html#disclaimer",
+    "href": "portfolio.html#disclaimer",
+    "title": "Global Model Portfolio",
+    "section": "Disclaimer",
+    "text": "Disclaimer\nThis website is intended for independent financial research and educational purposes. Nothing presented constitutes investment advice or a recommendation to purchase or sell financial instruments."
+  }
+]
