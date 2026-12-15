@@ -46,14 +46,42 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "Investment Research | Quantitative Finance | Capital Markets\n\nI am a finance researcher and investment analyst with a background in sustainable finance, financial technology, and mechanical engineering.\nMy research focuses on investment analysis, quantitative portfolio construction, asset pricing, and the interaction between financial markets and technological innovation.\nI hold an MSc in Sustainable Finance & FinTech with Distinction from Heriot-Watt University and have passed Level I of the CFA Program.\n\n\n\n\nInvestment management and portfolio construction\nPublic and private capital markets\nQuantitative finance and asset pricing\nDerivatives and financial risk management\nSustainable finance and transition risk\nFinancial technology and market infrastructure\n\n\n\n\nMy work combines financial theory, empirical analysis, and computational methods to investigate investment opportunities and financial market developments.\nResearch projects emphasise transparent methodology, reproducibility, and the critical evaluation of assumptions and data limitations.\n\n\n\nResearch & Insights is an independent platform for publishing financial research, investment analysis, and market commentary.\nThe website also includes a model investment portfolio designed to demonstrate practical portfolio management, transaction-cost modelling, performance measurement, and risk analytics.\nAll research represents my personal analysis and does not constitute investment advice.\nView CV · Research · Insights"
+  },
+  {
+    "objectID": "about.html#amir-javan",
+    "href": "about.html#amir-javan",
+    "title": "About",
+    "section": "",
+    "text": "Investment Research | Quantitative Finance | Capital Markets\n\nI am a finance researcher and investment analyst with a background in sustainable finance, financial technology, and mechanical engineering.\nMy research focuses on investment analysis, quantitative portfolio construction, asset pricing, and the interaction between financial markets and technological innovation.\nI hold an MSc in Sustainable Finance & FinTech with Distinction from Heriot-Watt University and have passed Level I of the CFA Program."
+  },
+  {
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "About",
+    "section": "",
+    "text": "Investment management and portfolio construction\nPublic and private capital markets\nQuantitative finance and asset pricing\nDerivatives and financial risk management\nSustainable finance and transition risk\nFinancial technology and market infrastructure"
+  },
+  {
+    "objectID": "about.html#research-approach",
+    "href": "about.html#research-approach",
+    "title": "About",
+    "section": "",
+    "text": "My work combines financial theory, empirical analysis, and computational methods to investigate investment opportunities and financial market developments.\nResearch projects emphasise transparent methodology, reproducibility, and the critical evaluation of assumptions and data limitations."
+  },
+  {
+    "objectID": "about.html#about-this-website",
+    "href": "about.html#about-this-website",
+    "title": "About",
+    "section": "",
+    "text": "Research & Insights is an independent platform for publishing financial research, investment analysis, and market commentary.\nThe website also includes a model investment portfolio designed to demonstrate practical portfolio management, transaction-cost modelling, performance measurement, and risk analytics.\nAll research represents my personal analysis and does not constitute investment advice.\nView CV · Research · Insights"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Research & Insights",
     "section": "",
-    "text": "Loading model portfolio...\n\n\n\n\n\n\n\nIndependent financial research\n\n\nIndependent research. Informed perspectives.\n\n\nResearch and analysis across investment management, quantitative finance, and global capital markets.\n\nExplore Research · Market Insights · Portfolio\n\n\n\nLatest Publications\n\n\n\n\n\nNo matching items\n\nExplore research · Explore insights\n\n\n\nExplore by Topic\n\n\nEquities\nFixed Income\nPrivate Equity\nPrivate Credit\nQuantitative Finance\nDerivatives\nPortfolio Management\nSustainable Finance\nMacro & Markets"
+    "text": "Loading model portfolio...\n\n\n\n\n\n\n\n\nIndependent financial research\n\n\nIndependent research. Informed perspectives.\n\n\nResearch and analysis across investment management, quantitative finance and global capital markets.\n\nExplore Research · Market Insights · Portfolio\n\n\n\nResearch Profile\n\n\nAmir Javan\n\nMSc Sustainable Finance & FinTech\nDistinction · CFA Level I passed\n\n\n\nResearch interests\nAsset pricing, portfolio construction, private markets and sustainable finance.\nAbout the author · View CV\n\n\n\n\nLatest Publications\n\n\n\n\n\nNo matching items\n\nExplore research · Explore insights\n\n\n\nExplore by Topic\n\n\nEquities\nFixed Income\nPrivate Equity\nPrivate Credit\nQuantitative Finance\nDerivatives\nPortfolio Management\nSustainable Finance\nMacro & Markets"
   },
   {
     "objectID": "portfolio.html",
@@ -67,21 +95,21 @@
     "href": "portfolio.html#investment-overview",
     "title": "Global Model Portfolio",
     "section": "Investment overview",
-    "text": "Investment overview\nThe Global Model Portfolio provides a framework for monitoring international investment opportunities and evaluating model investment performance through quantitative portfolio analytics.\nThe portfolio is denominated in USD and evaluated against an S&P 500 ETF benchmark proxy.\n\n    Loading verified portfolio data..."
+    "text": "Investment overview\nThe Global Model Portfolio is an independently managed research portfolio designed to evaluate international investment opportunities through fundamental analysis, quantitative research and systematic risk monitoring.\nThe portfolio is denominated in USD and benchmarked against an S&P 500 ETF proxy.\nInvestment decisions incorporate valuation, market conditions, portfolio diversification and transaction cost considerations.\n\n    Loading verified portfolio data..."
   },
   {
     "objectID": "portfolio.html#methodology",
     "href": "portfolio.html#methodology",
     "title": "Global Model Portfolio",
     "section": "Methodology",
-    "text": "Methodology\nPortfolio performance is measured using indexed net asset values, incorporating model transaction costs, currency conversion, and relevant corporate actions.\nReported portfolio returns reflect verified accounting valuations rather than indicative intraday prices.\nStatistical risk measures are calculated using the selected reporting frequency and are reported only where sufficient observations are available.\nFactor exposures are estimated using ordinary least squares with Newey-West heteroskedasticity and autocorrelation consistent standard errors.\nPerformance attribution identifies the linked contributions of security returns, dividend income, and transaction costs."
+    "text": "Methodology\nPortfolio performance is calculated using historical net asset values, incorporating modelled transaction costs, corporate actions and currency conversion.\nPerformance and risk statistics are evaluated across daily, weekly and monthly reporting frequencies, subject to sufficient historical observations.\nFactor exposures are estimated using ordinary least squares with Newey-West heteroskedasticity and autocorrelation consistent standard errors."
   },
   {
-    "objectID": "portfolio.html#data-and-limitations",
-    "href": "portfolio.html#data-and-limitations",
+    "objectID": "portfolio.html#data-and-disclosures",
+    "href": "portfolio.html#data-and-disclosures",
     "title": "Global Model Portfolio",
-    "section": "Data and limitations",
-    "text": "Data and limitations\nThe portfolio represents a model investment strategy rather than a brokerage account or investment fund.\nMarket observations may be delayed or unavailable. Missing observations and insufficient statistical samples are explicitly identified rather than replaced with synthetic estimates.\nPortfolio weights reflect the latest verified accounting valuation. Instrument price changes may refer to a different, separately identified market observation date.\nHistorical model performance is not indicative of future investment results."
+    "section": "Data and disclosures",
+    "text": "Data and disclosures\nPortfolio valuations are based on available market observations and recorded model transactions.\nIntraday valuations and allocation weights are indicative and may differ from completed daily valuations.\nThe portfolio does not represent a brokerage account or externally managed capital. Its results reflect hypothetical investment decisions.\nThe information presented is for research purposes and does not constitute investment advice."
   },
   {
     "objectID": "portfolio.html#disclaimer",

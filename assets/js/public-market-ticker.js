@@ -1,169 +1,357 @@
-
 "use strict";
 
-document.addEventListener(
-    "DOMContentLoaded",
-    async () => {
+document.addEventListener("DOMContentLoaded", async () => {
 
-    const container = document.getElementById(
-        "market-ticker"
-    );
+    const container = document.getElementById("market-ticker");
 
-    if (!container) return;
-
-    const P = window.PublicPortfolioData;
-
-    const {
-        element,
-        dailyChange,
-        returnClass,
-        finite
-    } = P;
-
-    function statusStrip(message) {
-
-        container.replaceChildren();
-
-        const label = element(
-            "a",
-            "MODEL PORTFOLIO",
-            "market-label"
-        );
-
-        label.href = "portfolio.html";
-
-        const status = element(
-            "span",
-            message,
-            "public-ticker-message"
-        );
-
-        container.append(
-            label,
-            status
-        );
+    if (!container) {
+        return;
     }
 
-    function renderTicker(data) {
+    function element(tag, className, text) {
 
-        if (
-            data.data_mode === "unavailable"
-        ) {
+        const node = document.createElement(tag);
 
-            statusStrip(
-                "Awaiting first verified valuation"
-                + ` | Inception: ${data.inception_date}`
-            );
-
-            return;
+        if (className) {
+            node.className = className;
         }
 
-        const holdings = (
-            data.composition.holdings
-        );
-
-        if (!holdings.length) {
-
-            statusStrip(
-                "No securities held"
-                + ` | Valuation: ${data.valuation_date}`
-            );
-
-            return;
+        if (text !== undefined) {
+            node.textContent = text;
         }
 
-        container.replaceChildren();
+        return node;
+    }
 
-        const label = element(
-            "a",
-            "MODEL PORTFOLIO",
-            "market-label"
+    function validNumber(value) {
+
+        return typeof value === "number"
+            && Number.isFinite(value);
+    }
+
+    function changeLabel(value) {
+
+        if (!validNumber(value)) {
+            return "N/A";
+        }
+
+        const sign = value > 0 ? "+" : "";
+
+        return `${sign}${value.toFixed(2)}%`;
+    }
+
+    function changeClass(value) {
+
+        if (!validNumber(value) || value === 0) {
+            return "ticker-neutral";
+        }
+
+        return value > 0
+            ? "ticker-positive"
+            : "ticker-negative";
+    }
+
+    function renderSecurity(item, showWeight) {
+
+        const entry = element(
+            "span",
+            "ticker-security"
         );
 
-        label.href = "portfolio.html";
-
-        const viewport = element(
-            "div",
-            undefined,
-            "ticker-viewport public-ticker-viewport"
+        const identity = element(
+            "span",
+            "ticker-identity",
+            `${item.name} [${item.ticker}]`
         );
 
-        const group = element(
-            "div",
-            undefined,
-            "public-ticker-group"
+        const change = element(
+            "span",
+            changeClass(item.daily_change_pct),
+            changeLabel(item.daily_change_pct)
         );
 
-        for (const holding of holdings) {
+        entry.append(identity, change);
 
-            const available = (
-                holding.market_data_status === "available"
-                && finite(holding.daily_change_pct)
-                && typeof holding.market_as_of === "string"
-            );
+        if (showWeight) {
 
-            const change = available
-                ? holding.daily_change_pct
-                : null;
+            const weight = validNumber(item.weight_pct)
+                ? `${item.weight_pct.toFixed(1)}% wt.`
+                : "Wt. N/A";
 
-            const item = element(
-                "a",
-                undefined,
-                "market-item"
-            );
-
-            item.href = "portfolio.html";
-
-            item.title = available
-                ? `${holding.name} | ${holding.market_as_of}`
-                : `${holding.name} | Price movement unavailable`;
-
-            item.append(
+            entry.append(
                 element(
                     "span",
-                    holding.ticker,
-                    "market-symbol"
-                ),
+                    "ticker-weight",
+                    weight
+                )
+            );
+        }
+
+        if (item.quote_timestamp) {
+
+            entry.title =
+                `Market observation: ${item.quote_timestamp}`;
+        }
+
+        return entry;
+    }
+
+
+    function startMovingTicker(container, track) {
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+    let animationId = null;
+    let lastTime = null;
+    let position = 0;
+    let cycleWidth = 0;
+    let hovered = false;
+    let focused = false;
+    let pausedByUser = false;
+
+    const speed = 35; // Pixels per second
+
+    const viewport = element("div", "ticker-viewport");
+    const moving = element("div", "ticker-moving");
+
+    const duplicate = track.cloneNode(true);
+
+    duplicate.setAttribute("aria-hidden", "true");
+
+    moving.append(track, duplicate);
+    viewport.append(moving);
+
+    const pauseButton = element(
+        "button",
+        "ticker-pause",
+        "Pause"
+    );
+
+    pauseButton.type = "button";
+    pauseButton.setAttribute(
+        "aria-label",
+        "Pause automatic ticker movement"
+    );
+
+    container.replaceChildren(viewport, pauseButton);
+
+    function isPaused() {
+
+        return hovered
+            || focused
+            || pausedByUser
+            || reducedMotion.matches
+            || document.hidden;
+    }
+
+    function animate(timestamp) {
+
+        if (lastTime === null) {
+            lastTime = timestamp;
+        }
+
+        const elapsed = Math.min(
+            (timestamp - lastTime) / 1000,
+            0.1
+        );
+
+        lastTime = timestamp;
+
+        if (!isPaused() && cycleWidth > 0) {
+
+            position = (
+                position + speed * elapsed
+            ) % cycleWidth;
+
+            moving.style.transform =
+                `translateX(${-position}px)`;
+        }
+
+        animationId = requestAnimationFrame(animate);
+    }
+
+    function measure() {
+
+        cycleWidth = track.getBoundingClientRect().width;
+
+        const overflow =
+            cycleWidth > viewport.clientWidth;
+
+        duplicate.hidden =
+            !overflow || reducedMotion.matches;
+
+        pauseButton.hidden =
+            !overflow || reducedMotion.matches;
+
+        position = 0;
+        moving.style.transform = "translateX(0px)";
+        lastTime = null;
+
+        if (animationId !== null) {
+
+            cancelAnimationFrame(animationId);
+            animationId = null;
+        }
+
+        viewport.style.overflowX =
+            overflow && reducedMotion.matches
+                ? "auto"
+                : "hidden";
+
+        if (overflow && !reducedMotion.matches) {
+
+            animationId = requestAnimationFrame(animate);
+        }
+    }
+
+    container.addEventListener("mouseenter", () => {
+        hovered = true;
+    });
+
+    container.addEventListener("mouseleave", () => {
+        hovered = false;
+    });
+
+    container.addEventListener("focusin", () => {
+        focused = true;
+    });
+
+    container.addEventListener("focusout", event => {
+
+        focused = container.contains(
+            event.relatedTarget
+        );
+    });
+
+    pauseButton.addEventListener("click", () => {
+
+        pausedByUser = !pausedByUser;
+
+        pauseButton.textContent =
+            pausedByUser ? "Resume" : "Pause";
+
+        pauseButton.setAttribute(
+            "aria-label",
+            pausedByUser
+                ? "Resume automatic ticker movement"
+                : "Pause automatic ticker movement"
+        );
+    });
+
+    reducedMotion.addEventListener("change", measure);
+
+    document.addEventListener("visibilitychange", () => {
+        lastTime = null;
+    });
+
+    const observer = new ResizeObserver(measure);
+
+    observer.observe(viewport);
+    observer.observe(track);
+
+    measure();
+}
+
+
+    function renderGroup(track, label, items, showWeight) {
+
+        track.append(
+            element("span", "ticker-group-label", label)
+        );
+
+        if (!items.length) {
+
+            track.append(
                 element(
                     "span",
-                    dailyChange(change),
-                    returnClass(change)
+                    "ticker-empty",
+                    "No securities disclosed"
                 )
             );
 
-            group.append(item);
+            return;
         }
 
-        viewport.append(group);
+        for (const item of items) {
 
-        const status = element(
-            "span",
-            `NAV: ${data.valuation_date}`,
-            "market-data-status"
-        );
-
-        container.append(
-            label,
-            viewport,
-            status
-        );
+            track.append(
+                renderSecurity(item, showWeight)
+            );
+        }
     }
 
     try {
 
-        renderTicker(
-            await P.load()
+        const response = await fetch(
+            "assets/data/market-ticker-public.json",
+            { cache: "no-store" }
         );
+
+        if (!response.ok) {
+            throw new Error("Market snapshot unavailable");
+        }
+
+        const data = await response.json();
+
+        if (
+            data.schema_version !== 1
+            || !Array.isArray(data.holdings)
+            || !Array.isArray(data.watchlist)
+        ) {
+
+            throw new Error("Invalid market snapshot");
+        }
+
+        container.replaceChildren();
+
+        const track = element(
+            "div",
+            "ticker-track"
+        );
+
+        renderGroup(
+            track,
+            "MODEL PORTFOLIO",
+            data.holdings,
+            true
+        );
+
+        track.append(
+            element("span", "ticker-separator", "|")
+        );
+
+        renderGroup(
+            track,
+            "WATCHLIST",
+            data.watchlist,
+            false
+        );
+
+        if (data.generated_at) {
+
+            const updated = element(
+                "span",
+                "ticker-update",
+                "Snapshot: " + new Date(
+                    data.generated_at
+                ).toLocaleString("en-GB")
+            );
+
+            track.append(updated);
+        }
+
+        startMovingTicker(container, track);
 
     } catch (error) {
 
-        console.error(
-            "Public ticker unavailable:",
-            error
-        );
-
-        statusStrip(
-            "Verified market data unavailable"
+        container.replaceChildren(
+            element(
+                "span",
+                "ticker-empty",
+                "Market monitoring unavailable"
+            )
         );
     }
 });

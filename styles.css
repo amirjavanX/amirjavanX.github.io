@@ -1237,3 +1237,448 @@ main h4 {
     font-size: inherit;
     line-height: inherit;
 }
+
+/* =========================================================
+   HOMEPAGE LAYOUT
+   ========================================================= */
+
+#market-ticker {
+    margin-top: 0;
+    margin-bottom: 12px;
+    min-height: 26px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.home-hero {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    min-height: 0;
+}
+
+.home-hero .eyebrow {
+    margin-bottom: 10px;
+}
+
+.home-hero .hero-title {
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-size: clamp(26px, 3vw, 36px);
+    line-height: 1.2;
+}
+
+.home-hero .hero-description {
+    margin-top: 0;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.home-hero p:last-child {
+    margin-bottom: 0;
+}
+
+.editorial-section {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    min-height: 0;
+}
+
+.editorial-section .section-label {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+#latest-publications {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    .home-hero {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .editorial-section {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+}
+
+/* =========================================================
+   HOMEPAGE GRID
+   ========================================================= */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.home-main {
+    min-width: 0;
+}
+
+.home-profile {
+    border-left: 1px solid #d5dce3;
+    padding: 4px 0 4px 28px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.home-profile .section-label {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.home-profile .profile-name {
+    font-family: var(--research-heading-font, Arial);
+    font-size: 23px;
+    font-weight: 600;
+    color: #142b45;
+    margin-bottom: 10px;
+}
+
+.home-profile p {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.profile-divider {
+    border-top: 1px solid #d5dce3;
+    margin: 16px 0;
+}
+
+.home-profile a {
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .home-profile {
+        border-left: none;
+        border-top: 1px solid #d5dce3;
+        padding: 20px 0 0;
+    }
+}
+
+/* Institutional navigation typography */
+
+.navbar-brand {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.25px;
+}
+
+.navbar {
+    min-height: 52px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.navbar .nav-link {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* PROFESSIONAL PROFILE AND CV */
+
+.professional-profile {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px 0;
+}
+
+.professional-profile h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 28px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d5dce3;
+}
+
+.professional-profile h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 18px;
+    margin-bottom: 6px;
+}
+
+.professional-profile p {
+    line-height: 1.65;
+    margin-bottom: 12px;
+}
+
+.professional-subtitle {
+    font-size: 16px;
+    color: #52616e;
+    margin-bottom: 24px;
+}
+
+.professional-profile li {
+    margin-bottom: 5px;
+}
+
+.cv-entry {
+    margin-bottom: 20px;
+}
+
+.cv-date {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.cv-download {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #286c80;
+    font-size: 14px;
+    color: #286c80;
+    text-decoration: none;
+}
+
+.cv-download:hover {
+    background: #286c80;
+    color: white;
+}
+
+
+/* =========================================================
+   HOMEPAGE WIDTH AND SPACING REFINEMENT
+   ========================================================= */
+
+.home-hero.home-grid {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 30%);
+    column-gap: 48px;
+    align-items: start;
+
+    padding-top: 20px;
+    padding-bottom: 16px;
+
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.home-main {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+.home-profile {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    justify-self: end;
+
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 28px;
+
+    margin: 0;
+}
+
+.home-profile p {
+    margin-bottom: 8px;
+}
+
+.home-profile p:last-child {
+    margin-bottom: 0;
+}
+
+.home-profile .section-label {
+    margin-bottom: 10px;
+}
+
+.home-profile .profile-name {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.profile-divider {
+    margin: 12px 0;
+}
+
+/* First section immediately after the homepage introduction */
+
+.home-hero + .editorial-section {
+    margin-top: 8px;
+    padding-top: 16px;
+}
+
+.editorial-section {
+    padding-top: 18px;
+    padding-bottom: 18px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+    .home-hero.home-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .home-profile {
+        border-left: none;
+        border-top: 1px solid #d5dce3;
+        padding: 18px 0 0;
+    }
+}
+
+
+/* INDEPENDENT PORTFOLIO AND WATCHLIST TICKER */
+
+#market-ticker {
+    width: 100%;
+    min-height: 28px;
+    padding: 3px 10px;
+    margin-bottom: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    box-sizing: border-box;
+    background: #ffffff;
+    border-top: 1px solid #d5dce3;
+    border-bottom: 1px solid #d5dce3;
+    scrollbar-width: thin;
+}
+
+.ticker-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 16px;
+    min-height: 22px;
+    white-space: nowrap;
+    font-size: 11px;
+    line-height: 1.25;
+}
+
+.ticker-group-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    color: #52677d;
+}
+
+.ticker-security {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.ticker-identity {
+    font-weight: 500;
+    color: #142b45;
+}
+
+.ticker-positive {
+    color: #16734a;
+    font-weight: 600;
+}
+
+.ticker-negative {
+    color: #b42318;
+    font-weight: 600;
+}
+
+.ticker-neutral,
+.ticker-weight,
+.ticker-empty,
+.ticker-update {
+    color: #64748b;
+}
+
+.ticker-weight {
+    font-size: 10px;
+}
+
+.ticker-separator {
+    color: #a6b3c0;
+    margin: 0 4px;
+}
+
+.ticker-update {
+    font-size: 10px;
+    padding-left: 12px;
+}
+
+/* AUTOMATIC MARKET TICKER */
+
+#market-ticker {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    min-height: 26px;
+    padding: 2px 8px;
+    overflow: hidden;
+}
+
+.ticker-viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.ticker-moving {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+}
+
+.ticker-track {
+    flex: 0 0 auto;
+    padding-right: 32px;
+    min-height: 22px;
+    gap: 16px;
+}
+
+.ticker-pause {
+    flex: 0 0 auto;
+    border: 0;
+    border-left: 1px solid #d5dce3;
+    padding: 2px 8px;
+    background: transparent;
+    color: #52677d;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.ticker-pause:hover {
+    color: #142b45;
+}
+
+.ticker-pause[hidden],
+.ticker-track[hidden] {
+    display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ticker-moving {
+        transform: none !important;
+        will-change: auto;
+    }
+
+    .ticker-viewport {
+        overflow-x: auto;
+    }
+}
