@@ -1682,3 +1682,108 @@ main h4 {
         overflow-x: auto;
     }
 }
+
+
+/* JUSTIFIED EDITORIAL TEXT */
+
+main.content p,
+main.content li,
+.professional-profile p,
+.professional-profile li,
+.quarto-title-block .description {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+
+/* Preserve alignment of interface elements */
+
+.home-profile p,
+.home-main p:last-child,
+.navbar,
+#market-ticker,
+.quarto-listing,
+.quarto-listing p,
+figcaption,
+table,
+pre,
+code,
+.section-label,
+.eyebrow {
+    text-align: left;
+}
+
+/* Avoid excessive word spacing on narrow screens */
+
+@media (max-width: 600px) {
+    main.content p,
+    main.content li {
+        text-align: left;
+    }
+}
+
+/* MARKET TICKER SIZE REFINEMENT */
+
+#market-ticker {
+    min-height: 36px;
+    padding: 5px 12px;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.ticker-viewport {
+    min-height: 26px;
+    display: flex;
+    align-items: center;
+}
+
+.ticker-track {
+    min-height: 26px;
+    font-size: 12px;
+    gap: 20px;
+    line-height: 1.4;
+}
+
+.ticker-group-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.ticker-identity {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.ticker-positive,
+.ticker-negative,
+.ticker-neutral {
+    font-size: 12px;
+}
+
+.ticker-weight {
+    font-size: 11px;
+}
+
+.ticker-pause {
+    font-size: 11px;
+}
+
+/* PROFESSIONAL SOCIAL LINKS */
+
+.navbar .navbar-nav .bi-github,
+.navbar .navbar-nav .bi-linkedin {
+    font-size: 19px;
+}
+
+.navbar .navbar-nav a:has(.bi-github),
+.navbar .navbar-nav a:has(.bi-linkedin) {
+    padding-left: 9px;
+    padding-right: 9px;
+    opacity: 0.9;
+}
+
+.navbar .navbar-nav a:has(.bi-github):hover,
+.navbar .navbar-nav a:has(.bi-linkedin):hover {
+    opacity: 1;
+}

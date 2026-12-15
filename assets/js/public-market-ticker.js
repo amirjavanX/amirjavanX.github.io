@@ -111,7 +111,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     let focused = false;
     let pausedByUser = false;
 
-    const speed = 35; // Pixels per second
+    const speed = 55; // Pixels per second
 
     const viewport = element("div", "ticker-viewport");
     const moving = element("div", "ticker-moving");
