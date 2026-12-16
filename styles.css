@@ -1812,3 +1812,81 @@ code,
 .navbar .navbar-nav a:has(.bi-linkedin):hover {
     opacity: 1;
 }
+
+
+/* NATIVE MARKET TICKER SCROLLING */
+
+#market-ticker .ticker-viewport {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    scroll-behavior: auto;
+    overscroll-behavior-x: contain;
+}
+
+#market-ticker .ticker-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+#market-ticker .ticker-moving {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+    transform: none !important;
+    animation: none !important;
+}
+
+#market-ticker .ticker-track {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+#market-ticker .ticker-draggable {
+    cursor: grab;
+}
+
+#market-ticker .ticker-dragging {
+    cursor: grabbing;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+#market-ticker .ticker-positive {
+    color: #167447;
+    font-weight: 600;
+}
+
+#market-ticker .ticker-negative {
+    color: #B42318;
+    font-weight: 600;
+}
+
+#market-ticker .ticker-neutral {
+    color: #64748B;
+}
+
+#market-ticker .ticker-weight {
+    color: #475569;
+    font-weight: 500;
+}
+
+#market-ticker .ticker-security {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+#market-ticker [hidden] {
+    display: none !important;
+}
+
+#market-ticker .ticker-retained {
+    font-size: 10px;
+    color: #64748B;
+    font-weight: 400;
+}

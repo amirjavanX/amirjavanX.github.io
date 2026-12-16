@@ -97,169 +97,389 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         if (item.quote_timestamp) {
 
-            entry.title =
-                `Market observation: ${item.quote_timestamp}`;
+            const timestamp = new Date(
+                item.quote_timestamp
+            );
+
+            if (
+                Number.isFinite(timestamp.getTime())
+            ) {
+
+                entry.title =
+                    "Latest available market observation: "
+                    + timestamp.toLocaleString("en-GB", {
+                        timeZone: "UTC"
+                    })
+                    + " UTC";
+
+                const ageHours = (
+                    Date.now() - timestamp.getTime()
+                ) / 3600000;
+
+                if (ageHours > 8) {
+
+                    entry.append(
+                        element(
+                            "span",
+                            "ticker-retained",
+                            timestamp.toLocaleDateString(
+                                "en-GB",
+                                {
+                                    day: "numeric",
+                                    month: "short",
+                                    timeZone: "UTC"
+                                }
+                            )
+                        )
+                    );
+                }
+            }
         }
 
         return entry;
     }
 
-    function startMovingTicker(container, track) {
+        function startMovingTicker(container, track) {
 
-    const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    );
-
-    let animationId = null;
-    let lastTime = null;
-    let position = 0;
-    let cycleWidth = 0;
-    let hovered = false;
-    let focused = false;
-    let pausedByUser = false;
-
-    const speed = 100; // Pixels per second
-
-    const viewport = element("div", "ticker-viewport");
-    const moving = element("div", "ticker-moving");
-
-    const duplicate = track.cloneNode(true);
-
-    duplicate.setAttribute("aria-hidden", "true");
-
-    moving.append(track, duplicate);
-    viewport.append(moving);
-
-    const pauseButton = element(
-        "button",
-        "ticker-pause",
-        "Pause"
-    );
-
-    pauseButton.type = "button";
-    pauseButton.setAttribute(
-        "aria-label",
-        "Pause automatic ticker movement"
-    );
-
-    container.replaceChildren(viewport, pauseButton);
-
-    function isPaused() {
-
-        return hovered
-            || focused
-            || pausedByUser
-            || reducedMotion.matches
-            || document.hidden;
-    }
-
-    function animate(timestamp) {
-
-        if (lastTime === null) {
-            lastTime = timestamp;
-        }
-
-        const elapsed = Math.min(
-            (timestamp - lastTime) / 1000,
-            0.1
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
         );
 
-        lastTime = timestamp;
-
-        if (!isPaused() && cycleWidth > 0) {
-
-            position = (
-                position + speed * elapsed
-            ) % cycleWidth;
-
-            moving.style.transform =
-                `translateX(${-position}px)`;
-        }
-
-        animationId = requestAnimationFrame(animate);
-    }
-
-    function measure() {
-
-        cycleWidth = track.getBoundingClientRect().width;
-
-        const overflow =
-            cycleWidth > viewport.clientWidth;
-
-        duplicate.hidden =
-            !overflow || reducedMotion.matches;
-
-        pauseButton.hidden =
-            !overflow || reducedMotion.matches;
-
-        position = 0;
-        moving.style.transform = "translateX(0px)";
-        lastTime = null;
-
-        if (animationId !== null) {
-
-            cancelAnimationFrame(animationId);
-            animationId = null;
-        }
-
-        viewport.style.overflowX =
-            overflow && reducedMotion.matches
-                ? "auto"
-                : "hidden";
-
-        if (overflow && !reducedMotion.matches) {
-
-            animationId = requestAnimationFrame(animate);
-        }
-    }
-
-    container.addEventListener("mouseenter", () => {
-        hovered = true;
-    });
-
-    container.addEventListener("mouseleave", () => {
-        hovered = false;
-    });
-
-    container.addEventListener("focusin", () => {
-        focused = true;
-    });
-
-    container.addEventListener("focusout", event => {
-
-        focused = container.contains(
-            event.relatedTarget
+        const viewport = element(
+            "div",
+            "ticker-viewport"
         );
-    });
 
-    pauseButton.addEventListener("click", () => {
+        const moving = element(
+            "div",
+            "ticker-moving"
+        );
 
-        pausedByUser = !pausedByUser;
+        const duplicate = track.cloneNode(true);
 
-        pauseButton.textContent =
-            pausedByUser ? "Resume" : "Pause";
+        duplicate.setAttribute("aria-hidden", "true");
 
-        pauseButton.setAttribute(
+        moving.append(track, duplicate);
+        viewport.append(moving);
+
+        viewport.tabIndex = 0;
+
+        viewport.setAttribute(
             "aria-label",
-            pausedByUser
-                ? "Resume automatic ticker movement"
-                : "Pause automatic ticker movement"
+            "Scrollable portfolio and watchlist ticker"
         );
-    });
 
-    reducedMotion.addEventListener("change", measure);
+        const pauseButton = element(
+            "button",
+            "ticker-pause",
+            "Pause"
+        );
 
-    document.addEventListener("visibilitychange", () => {
-        lastTime = null;
-    });
+        pauseButton.type = "button";
 
-    const observer = new ResizeObserver(measure);
+        container.replaceChildren(
+            viewport,
+            pauseButton
+        );
 
-    observer.observe(viewport);
-    observer.observe(track);
+        const speed = 40;
 
-    measure();
-}
+        let cycleWidth = 0;
+        let overflow = false;
+        let hovered = false;
+        let focused = false;
+        let dragging = false;
+        let pausedByUser = false;
+
+        let pointerId = null;
+        let dragStartX = 0;
+        let dragStartScroll = 0;
+
+        let lastTime = null;
+        let animationId = null;
+        let position = 0;
+
+        function normalise(value) {
+
+            if (cycleWidth <= 0) return 0;
+
+            return (
+                (value % cycleWidth)
+                + cycleWidth
+            ) % cycleWidth;
+        }
+
+        function isPaused() {
+
+            return hovered
+                || focused
+                || dragging
+                || pausedByUser
+                || reducedMotion.matches
+                || document.hidden;
+        }
+
+        function animate(timestamp) {
+
+            if (lastTime === null) {
+                lastTime = timestamp;
+            }
+
+            const elapsed = Math.min(
+                (timestamp - lastTime) / 1000,
+                0.1
+            );
+
+            lastTime = timestamp;
+
+            if (!container.isConnected) {
+
+                observer.disconnect();
+
+                return;
+            }
+
+            if (
+                !isPaused()
+                && overflow
+                && cycleWidth > 0
+            ) {
+
+                position = normalise(
+                    position + speed * elapsed
+                );
+
+                viewport.scrollLeft = position;
+
+            } else {
+
+                position = viewport.scrollLeft;
+            }
+
+            animationId = requestAnimationFrame(
+                animate
+            );
+        }
+
+        function measure() {
+
+            cycleWidth = (
+                track.getBoundingClientRect().width
+            );
+
+            overflow = (
+                cycleWidth > viewport.clientWidth
+            );
+
+            duplicate.hidden = (
+                !overflow || reducedMotion.matches
+            );
+
+            pauseButton.hidden = (
+                !overflow || reducedMotion.matches
+            );
+
+            viewport.classList.toggle(
+                "ticker-draggable",
+                overflow
+            );
+
+            position = overflow
+                ? normalise(viewport.scrollLeft)
+                : 0;
+
+            viewport.scrollLeft = position;
+
+            lastTime = null;
+
+            if (animationId !== null) {
+
+                cancelAnimationFrame(animationId);
+
+                animationId = null;
+            }
+
+            if (overflow && !reducedMotion.matches) {
+
+                animationId = requestAnimationFrame(
+                    animate
+                );
+            }
+        }
+
+        container.addEventListener(
+            "mouseenter",
+            () => {
+                hovered = true;
+            }
+        );
+
+        container.addEventListener(
+            "mouseleave",
+            () => {
+                hovered = false;
+                lastTime = null;
+            }
+        );
+
+        container.addEventListener(
+            "focusin",
+            () => {
+                focused = true;
+            }
+        );
+
+        container.addEventListener(
+            "focusout",
+            event => {
+
+                focused = container.contains(
+                    event.relatedTarget
+                );
+            }
+        );
+
+        viewport.addEventListener(
+            "pointerdown",
+            event => {
+
+                if (
+                    !overflow
+                    || event.button !== 0
+                    || event.pointerType === "touch"
+                ) {
+                    return;
+                }
+
+                dragging = true;
+                pointerId = event.pointerId;
+
+                dragStartX = event.clientX;
+
+                dragStartScroll = viewport.scrollLeft;
+
+                viewport.setPointerCapture(pointerId);
+
+                viewport.classList.add(
+                    "ticker-dragging"
+                );
+
+                event.preventDefault();
+            }
+        );
+
+        viewport.addEventListener(
+            "pointermove",
+            event => {
+
+                if (
+                    !dragging
+                    || event.pointerId !== pointerId
+                ) {
+                    return;
+                }
+
+                const distance = (
+                    event.clientX - dragStartX
+                );
+
+                const next = (
+                    dragStartScroll - distance
+                );
+
+                viewport.scrollLeft = (
+                    reducedMotion.matches
+                        ? next
+                        : normalise(next)
+                );
+
+                position = viewport.scrollLeft;
+            }
+        );
+
+        function stopDragging(event) {
+
+            if (event.pointerId !== pointerId) {
+                return;
+            }
+
+            dragging = false;
+
+            viewport.classList.remove(
+                "ticker-dragging"
+            );
+
+            if (
+                viewport.hasPointerCapture(pointerId)
+            ) {
+
+                viewport.releasePointerCapture(
+                    pointerId
+                );
+            }
+
+            pointerId = null;
+
+            position = viewport.scrollLeft;
+
+            lastTime = null;
+        }
+
+        viewport.addEventListener(
+            "pointerup",
+            stopDragging
+        );
+
+        viewport.addEventListener(
+            "pointercancel",
+            stopDragging
+        );
+
+        viewport.addEventListener(
+            "lostpointercapture",
+            stopDragging
+        );
+
+        pauseButton.addEventListener(
+            "click",
+            () => {
+
+                pausedByUser = !pausedByUser;
+
+                pauseButton.textContent = (
+                    pausedByUser
+                        ? "Resume"
+                        : "Pause"
+                );
+
+                pauseButton.setAttribute(
+                    "aria-pressed",
+                    String(pausedByUser)
+                );
+
+                lastTime = null;
+            }
+        );
+
+        reducedMotion.addEventListener(
+            "change",
+            measure
+        );
+
+        document.addEventListener(
+            "visibilitychange",
+            () => {
+                lastTime = null;
+            }
+        );
+
+        const observer = new ResizeObserver(measure);
+
+        observer.observe(viewport);
+        observer.observe(track);
+
+        measure();
+    }
 
 
     function renderGroup(track, label, items, showWeight) {
