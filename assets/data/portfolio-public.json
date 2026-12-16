@@ -1,27 +1,365 @@
-
 {
-    "schema_version": 1,
-    "data_mode": "unavailable",
-    "status": "awaiting_first_verified_valuation",
-    "portfolio_name": "Global Model Portfolio",
-    "portfolio_type": "model",
-    "base_currency": "USD",
-    "generated_at": null,
-    "inception_date": "2026-12-14",
-    "valuation_date": null,
-    "benchmark": {
-        "security_id": "ARCX:SPY",
-        "ticker": "SPY",
-        "name": "S&P 500 ETF benchmark proxy",
-        "currency": "USD"
+  "schema_version": 1,
+  "data_mode": "actual_model",
+  "portfolio_name": "Global Model Portfolio",
+  "portfolio_type": "model",
+  "base_currency": "USD",
+  "generated_at": "2026-12-16T18:40:42.815455+00:00",
+  "inception_date": "2026-12-14",
+  "valuation_date": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "indexed_nav": 98.9691756094381,
+      "benchmark_indexed_nav": 98.8855668453497,
+      "cumulative_return": -0.010308243905619019,
+      "benchmark_cumulative_return": -0.011144331546502961,
+      "relative_wealth_return": 0.0008455102878577314
     },
-    "history": [],
-    "reports": {},
-    "attribution": null,
-    "composition": null,
-    "watchlist": {
-        "status": "available",
-        "holdings_count": 0,
-        "items": []
+    {
+      "date": "2026-12-15",
+      "indexed_nav": 98.50077457794394,
+      "benchmark_indexed_nav": 97.62934803782557,
+      "cumulative_return": -0.014992254220560608,
+      "benchmark_cumulative_return": -0.023706519621744304,
+      "relative_wealth_return": 0.008925866633676005
     }
+  ],
+  "reports": {
+    "daily": {
+      "frequency": "daily",
+      "statistical_observations": 1,
+      "metrics": {
+        "cumulative_return": -0.014992254220560608,
+        "benchmark_cumulative_return": -0.023706519621744304,
+        "cumulative_excess_return": 0.008714265401183696,
+        "relative_wealth_return": 0.008925866633676005,
+        "sample_cumulative_return": -0.004732797142239509,
+        "sample_benchmark_return": -0.012703763022249515,
+        "annualised_return": null,
+        "benchmark_annualised_return": null,
+        "annualised_excess_return": null,
+        "annualised_volatility": null,
+        "benchmark_annualised_volatility": null,
+        "downside_deviation": null,
+        "sharpe_ratio": null,
+        "sortino_ratio": null,
+        "calmar_ratio": null,
+        "tracking_error": null,
+        "information_ratio": null,
+        "beta": null,
+        "jensen_alpha": null,
+        "correlation": null,
+        "r_squared": null,
+        "maximum_drawdown": -0.014992254220560608,
+        "benchmark_maximum_drawdown": -0.023706519621744304,
+        "historical_var": null,
+        "historical_expected_shortfall": null,
+        "skewness": null,
+        "excess_kurtosis": null,
+        "mean_period_return": -0.004732797142239509,
+        "best_period_return": -0.004732797142239509,
+        "worst_period_return": -0.004732797142239509,
+        "positive_period_ratio": 0.0
+      },
+      "metric_availability": {
+        "cumulative_return": "available",
+        "benchmark_cumulative_return": "available",
+        "cumulative_excess_return": "available",
+        "relative_wealth_return": "available",
+        "sample_cumulative_return": "available",
+        "sample_benchmark_return": "available",
+        "annualised_return": "insufficient_or_degenerate_sample",
+        "benchmark_annualised_return": "insufficient_or_degenerate_sample",
+        "annualised_excess_return": "insufficient_or_degenerate_sample",
+        "annualised_volatility": "insufficient_or_degenerate_sample",
+        "benchmark_annualised_volatility": "insufficient_or_degenerate_sample",
+        "downside_deviation": "risk_free_coverage_unavailable",
+        "sharpe_ratio": "risk_free_coverage_unavailable",
+        "sortino_ratio": "risk_free_coverage_unavailable",
+        "calmar_ratio": "insufficient_or_degenerate_sample",
+        "tracking_error": "insufficient_or_degenerate_sample",
+        "information_ratio": "insufficient_or_degenerate_sample",
+        "beta": "risk_free_coverage_unavailable",
+        "jensen_alpha": "risk_free_coverage_unavailable",
+        "correlation": "insufficient_or_degenerate_sample",
+        "r_squared": "risk_free_coverage_unavailable",
+        "maximum_drawdown": "available",
+        "benchmark_maximum_drawdown": "available",
+        "historical_var": "insufficient_or_degenerate_sample",
+        "historical_expected_shortfall": "insufficient_or_degenerate_sample",
+        "skewness": "insufficient_or_degenerate_sample",
+        "excess_kurtosis": "insufficient_or_degenerate_sample",
+        "mean_period_return": "available",
+        "best_period_return": "available",
+        "worst_period_return": "available",
+        "positive_period_ratio": "available"
+      },
+      "period_returns": [
+        {
+          "date": "2026-12-15",
+          "portfolio_return": -0.0047327971422395,
+          "benchmark_return": -0.0127037630222495,
+          "active_return": 0.00797096588001
+        }
+      ],
+      "factors": {
+        "status": "no_overlap",
+        "sample": {
+          "observations": 0,
+          "start_date": null,
+          "end_date": null
+        },
+        "models": {},
+        "default_model": "FF6",
+        "required_observations": 126
+      },
+      "rolling_risk": {}
+    },
+    "weekly": {
+      "frequency": "weekly",
+      "statistical_observations": 0,
+      "metrics": {
+        "cumulative_return": -0.014992254220560608,
+        "benchmark_cumulative_return": -0.023706519621744304,
+        "cumulative_excess_return": 0.008714265401183696,
+        "relative_wealth_return": 0.008925866633676005,
+        "annualised_return": null,
+        "benchmark_annualised_return": null,
+        "annualised_excess_return": null,
+        "annualised_volatility": null,
+        "benchmark_annualised_volatility": null,
+        "downside_deviation": null,
+        "sharpe_ratio": null,
+        "sortino_ratio": null,
+        "calmar_ratio": null,
+        "tracking_error": null,
+        "information_ratio": null,
+        "beta": null,
+        "jensen_alpha": null,
+        "correlation": null,
+        "r_squared": null,
+        "maximum_drawdown": -0.014992254220560608,
+        "benchmark_maximum_drawdown": -0.023706519621744304,
+        "historical_var": null,
+        "historical_expected_shortfall": null,
+        "skewness": null,
+        "excess_kurtosis": null
+      },
+      "metric_availability": {
+        "cumulative_return": "available",
+        "benchmark_cumulative_return": "available",
+        "cumulative_excess_return": "available",
+        "relative_wealth_return": "available",
+        "annualised_return": "insufficient_or_degenerate_sample",
+        "benchmark_annualised_return": "insufficient_or_degenerate_sample",
+        "annualised_excess_return": "insufficient_or_degenerate_sample",
+        "annualised_volatility": "insufficient_or_degenerate_sample",
+        "benchmark_annualised_volatility": "insufficient_or_degenerate_sample",
+        "downside_deviation": "risk_free_coverage_unavailable",
+        "sharpe_ratio": "risk_free_coverage_unavailable",
+        "sortino_ratio": "risk_free_coverage_unavailable",
+        "calmar_ratio": "insufficient_or_degenerate_sample",
+        "tracking_error": "insufficient_or_degenerate_sample",
+        "information_ratio": "insufficient_or_degenerate_sample",
+        "beta": "risk_free_coverage_unavailable",
+        "jensen_alpha": "risk_free_coverage_unavailable",
+        "correlation": "insufficient_or_degenerate_sample",
+        "r_squared": "risk_free_coverage_unavailable",
+        "maximum_drawdown": "available",
+        "benchmark_maximum_drawdown": "available",
+        "historical_var": "insufficient_or_degenerate_sample",
+        "historical_expected_shortfall": "insufficient_or_degenerate_sample",
+        "skewness": "insufficient_or_degenerate_sample",
+        "excess_kurtosis": "insufficient_or_degenerate_sample"
+      },
+      "period_returns": [],
+      "factors": {
+        "status": "no_overlap",
+        "sample": {
+          "observations": 0,
+          "start_date": null,
+          "end_date": null
+        },
+        "models": {},
+        "default_model": "FF6",
+        "required_observations": 52
+      },
+      "rolling_risk": {}
+    },
+    "monthly": {
+      "frequency": "monthly",
+      "statistical_observations": 0,
+      "metrics": {
+        "cumulative_return": -0.014992254220560608,
+        "benchmark_cumulative_return": -0.023706519621744304,
+        "cumulative_excess_return": 0.008714265401183696,
+        "relative_wealth_return": 0.008925866633676005,
+        "annualised_return": null,
+        "benchmark_annualised_return": null,
+        "annualised_excess_return": null,
+        "annualised_volatility": null,
+        "benchmark_annualised_volatility": null,
+        "downside_deviation": null,
+        "sharpe_ratio": null,
+        "sortino_ratio": null,
+        "calmar_ratio": null,
+        "tracking_error": null,
+        "information_ratio": null,
+        "beta": null,
+        "jensen_alpha": null,
+        "correlation": null,
+        "r_squared": null,
+        "maximum_drawdown": -0.014992254220560608,
+        "benchmark_maximum_drawdown": -0.023706519621744304,
+        "historical_var": null,
+        "historical_expected_shortfall": null,
+        "skewness": null,
+        "excess_kurtosis": null
+      },
+      "metric_availability": {
+        "cumulative_return": "available",
+        "benchmark_cumulative_return": "available",
+        "cumulative_excess_return": "available",
+        "relative_wealth_return": "available",
+        "annualised_return": "insufficient_or_degenerate_sample",
+        "benchmark_annualised_return": "insufficient_or_degenerate_sample",
+        "annualised_excess_return": "insufficient_or_degenerate_sample",
+        "annualised_volatility": "insufficient_or_degenerate_sample",
+        "benchmark_annualised_volatility": "insufficient_or_degenerate_sample",
+        "downside_deviation": "risk_free_coverage_unavailable",
+        "sharpe_ratio": "risk_free_coverage_unavailable",
+        "sortino_ratio": "risk_free_coverage_unavailable",
+        "calmar_ratio": "insufficient_or_degenerate_sample",
+        "tracking_error": "insufficient_or_degenerate_sample",
+        "information_ratio": "insufficient_or_degenerate_sample",
+        "beta": "risk_free_coverage_unavailable",
+        "jensen_alpha": "risk_free_coverage_unavailable",
+        "correlation": "insufficient_or_degenerate_sample",
+        "r_squared": "risk_free_coverage_unavailable",
+        "maximum_drawdown": "available",
+        "benchmark_maximum_drawdown": "available",
+        "historical_var": "insufficient_or_degenerate_sample",
+        "historical_expected_shortfall": "insufficient_or_degenerate_sample",
+        "skewness": "insufficient_or_degenerate_sample",
+        "excess_kurtosis": "insufficient_or_degenerate_sample"
+      },
+      "period_returns": [],
+      "factors": {
+        "status": "no_overlap",
+        "sample": {
+          "observations": 0,
+          "start_date": null,
+          "end_date": null
+        },
+        "models": {},
+        "default_model": "FF6",
+        "required_observations": 36
+      },
+      "rolling_risk": {}
+    }
+  },
+  "attribution": {
+    "status": "reconciled",
+    "summary": [
+      {
+        "effect": "gross_security_pnl",
+        "linked_contribution": -0.0131240036
+      },
+      {
+        "effect": "economic_dividend_income",
+        "linked_contribution": 0.0
+      },
+      {
+        "effect": "transaction_cost_drag",
+        "linked_contribution": -0.0018682506
+      }
+    ],
+    "relative_summary": [
+      {
+        "effect": "gross_security_pnl",
+        "linked_contribution": -0.0130484049
+      },
+      {
+        "effect": "economic_dividend_income",
+        "linked_contribution": 0.0
+      },
+      {
+        "effect": "transaction_cost_drag",
+        "linked_contribution": -0.0018519538
+      },
+      {
+        "effect": "benchmark_return_offset",
+        "linked_contribution": 0.023614624
+      }
+    ],
+    "portfolio_cumulative_return": -0.014992254220560497,
+    "benchmark_cumulative_return": -0.023706519621744304,
+    "cumulative_excess_return": 0.008714265401183807
+  },
+  "composition": {
+    "valuation_date": "2026-12-15",
+    "holdings_count": 2,
+    "equity_weight": 0.25458073445188784,
+    "cash_weight": 0.7454192655481121,
+    "receivables_weight": 0.0,
+    "holdings": [
+      {
+        "security_id": "XNAS:META",
+        "ticker": "META",
+        "name": "Meta Platforms, Inc.",
+        "currency": "USD",
+        "weight": 0.13354615200161077,
+        "addition_date": "2026-12-14",
+        "entry_price": 686.6229583566794,
+        "entry_price_currency": "USD",
+        "price_return_since_addition": null,
+        "daily_change_pct": null,
+        "market_as_of": null,
+        "market_data_status": "unavailable"
+      },
+      {
+        "security_id": "XNAS:NVDA",
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "currency": "USD",
+        "weight": 0.12103458245027707,
+        "addition_date": "2026-12-14",
+        "entry_price": 128.43165791055273,
+        "entry_price_currency": "USD",
+        "price_return_since_addition": null,
+        "daily_change_pct": null,
+        "market_as_of": null,
+        "market_data_status": "unavailable"
+      }
+    ]
+  },
+  "watchlist": {
+    "status": "available",
+    "holdings_count": 2,
+    "items": [
+      {
+        "security_id": "XNAS:AGLT",
+        "ticker": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "currency": "USD",
+        "date_added": "2026-12-14",
+        "status": "candidate"
+      },
+      {
+        "security_id": "XNAS:ANT",
+        "ticker": "ANT",
+        "name": "Anthropic, PBC",
+        "currency": "USD",
+        "date_added": "2026-12-16",
+        "status": "candidate"
+      }
+    ]
+  },
+  "benchmark": {
+    "security_id": "ARCX:SPY",
+    "ticker": "SPY",
+    "name": "S&P 500 ETF benchmark proxy",
+    "currency": "USD"
+  }
 }
