@@ -86,35 +86,35 @@
   {
     "objectID": "portfolio.html",
     "href": "portfolio.html",
-    "title": "Global Model Portfolio",
+    "title": "Model Portfolio",
     "section": "",
     "text": "PORTFOLIO MANAGEMENT"
   },
   {
     "objectID": "portfolio.html#investment-overview",
     "href": "portfolio.html#investment-overview",
-    "title": "Global Model Portfolio",
+    "title": "Model Portfolio",
     "section": "Investment overview",
     "text": "Investment overview\nThe Global Model Portfolio is an independently managed research portfolio designed to evaluate international investment opportunities through fundamental analysis, quantitative research and systematic risk monitoring.\nThe portfolio is denominated in USD and benchmarked against an S&P 500 ETF proxy.\nInvestment decisions incorporate valuation, market conditions, portfolio diversification and transaction cost considerations.\n\n    Loading verified portfolio data..."
   },
   {
     "objectID": "portfolio.html#methodology",
     "href": "portfolio.html#methodology",
-    "title": "Global Model Portfolio",
+    "title": "Model Portfolio",
     "section": "Methodology",
     "text": "Methodology\nPortfolio performance is calculated using historical net asset values, incorporating modelled transaction costs, corporate actions and currency conversion.\nPerformance and risk statistics are evaluated across daily, weekly and monthly reporting frequencies, subject to sufficient historical observations.\nFactor exposures are estimated using ordinary least squares with Newey-West heteroskedasticity and autocorrelation consistent standard errors."
   },
   {
     "objectID": "portfolio.html#data-and-disclosures",
     "href": "portfolio.html#data-and-disclosures",
-    "title": "Global Model Portfolio",
+    "title": "Model Portfolio",
     "section": "Data and disclosures",
     "text": "Data and disclosures\nPortfolio valuations are based on available market observations and recorded model transactions.\nIntraday valuations and allocation weights are indicative and may differ from completed daily valuations.\nThe portfolio does not represent a brokerage account or externally managed capital. Its results reflect hypothetical investment decisions.\nThe information presented is for research purposes and does not constitute investment advice."
   },
   {
     "objectID": "portfolio.html#disclaimer",
     "href": "portfolio.html#disclaimer",
-    "title": "Global Model Portfolio",
+    "title": "Model Portfolio",
     "section": "Disclaimer",
     "text": "Disclaimer\nThis website is intended for independent financial research and educational purposes. Nothing presented constitutes investment advice or a recommendation to purchase or sell financial instruments."
   }

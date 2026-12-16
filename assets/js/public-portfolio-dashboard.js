@@ -1,9 +1,7 @@
 
 "use strict";
 
-document.addEventListener(
-    "DOMContentLoaded",
-    async () => {
+async function initialisePortfolioDashboard() {
 
     const root = document.getElementById(
         "institutional-dashboard"
@@ -12,6 +10,18 @@ document.addEventListener(
     if (!root) return;
 
     const P = window.PublicPortfolioData;
+
+        if (!P || typeof P.load !== "function") {
+
+        root.textContent =
+            "Portfolio data service could not be loaded.";
+
+        console.error(
+            "PublicPortfolioData is unavailable."
+        );
+
+        return;
+    }
 
     const {
         element,
@@ -1521,4 +1531,17 @@ document.addEventListener(
             )
         );
     }
-});
+}
+
+if (document.readyState === "loading") {
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        initialisePortfolioDashboard,
+        { once: true }
+    );
+
+} else {
+
+    initialisePortfolioDashboard();
+}

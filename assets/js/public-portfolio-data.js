@@ -182,7 +182,8 @@ window.PublicPortfolioData = (() => {
             endpoint,
             {
                 cache: "no-store",
-                credentials: "same-origin"
+                credentials: "same-origin",
+                signal: AbortSignal.timeout(15000)
             }
         );
 
