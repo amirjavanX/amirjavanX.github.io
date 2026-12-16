@@ -58,21 +58,29 @@ document.addEventListener("DOMContentLoaded", async () => {
             "ticker-security"
         );
 
-        const identity = element(
-            "span",
-            "ticker-identity",
-            `${item.name} [${item.ticker}]`
+        entry.append(
+            element(
+                "span",
+                "ticker-identity",
+                `${item.name} [${item.ticker}]`
+            )
         );
 
-        const change = element(
-            "span",
-            changeClass(item.daily_change_pct),
-            changeLabel(item.daily_change_pct)
-        );
+        if ("daily_change_pct" in item) {
 
-        entry.append(identity, change);
+            entry.append(
+                element(
+                    "span",
+                    changeClass(item.daily_change_pct),
+                    changeLabel(item.daily_change_pct)
+                )
+            );
+        }
 
-        if (showWeight) {
+        if (
+            showWeight
+            && "weight_pct" in item
+        ) {
 
             const weight = validNumber(item.weight_pct)
                 ? `${item.weight_pct.toFixed(1)}% wt.`
@@ -95,7 +103,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         return entry;
     }
-
 
     function startMovingTicker(container, track) {
 
@@ -334,7 +341,11 @@ document.addEventListener("DOMContentLoaded", async () => {
             const updated = element(
                 "span",
                 "ticker-update",
-                "Snapshot: " + new Date(
+                (
+                    data.status === "identities_only"
+                        ? "Disclosure: "
+                        : "Snapshot: "
+                ) + new Date(
                     data.generated_at
                 ).toLocaleString("en-GB")
             );

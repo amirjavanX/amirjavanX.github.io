@@ -433,22 +433,19 @@ document.addEventListener(
             ),
             element(
                 "h2",
-                "Awaiting first verified valuation"
+                "Portfolio publication pending"
             ),
             note(
-                "The portfolio is scheduled to begin "
-                + `on ${data.inception_date}. `
-                + "Performance and holdings will be "
-                + "published after accounting verification."
+                `Portfolio inception: ${data.inception_date}. `
+                + "Performance and portfolio analytics "
+                + "are pending public disclosure approval."
+            ),
             ),
             note(
                 "Benchmark: "
                 + data.benchmark.name
                 + " | Base currency: USD"
             ),
-            note(
-                "No synthetic performance is displayed."
-            )
         );
 
         root.append(panel);

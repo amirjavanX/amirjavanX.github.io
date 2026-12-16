@@ -1,8 +1,25 @@
 {
-    "schema_version": 1,
-    "status": "awaiting_public_market_snapshot",
-    "generated_at": null,
-    "weight_basis": "indicative_marked_assets",
-    "holdings": [],
-    "watchlist": []
+  "schema_version": 1,
+  "status": "identities_only",
+  "generated_at": "2026-12-16T01:17:42.248921+00:00",
+  "weight_basis": "not_disclosed",
+  "holdings": [
+    {
+      "security_id": "XNAS:META",
+      "ticker": "META",
+      "name": "Meta Platforms, Inc."
+    },
+    {
+      "security_id": "XNAS:NVDA",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation"
+    }
+  ],
+  "watchlist": [
+    {
+      "security_id": "XNAS:AGLT",
+      "ticker": "AGLT",
+      "name": "Agility Robotics, Inc."
+    }
+  ]
 }

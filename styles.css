@@ -1684,16 +1684,41 @@ main h4 {
 }
 
 
-/* JUSTIFIED EDITORIAL TEXT */
+/* EDITORIAL TEXT ALIGNMENT */
 
-main.content p,
-main.content li,
-.professional-profile p,
-.professional-profile li,
-.quarto-title-block .description {
+main.content p {
     text-align: justify;
     text-justify: inter-word;
     hyphens: auto;
+}
+
+/* Left-align short content and interface elements */
+
+main.content .home-hero p,
+main.content .home-profile p,
+main.content .quarto-listing p,
+main.content .cv-entry p,
+main.content .description,
+main.content figcaption,
+main.content table p,
+main.content #market-ticker p {
+    text-align: left;
+    hyphens: none;
+}
+
+/* Keep lists naturally aligned */
+
+main.content li {
+    text-align: left;
+}
+
+/* Responsive readability */
+
+@media (max-width: 768px) {
+
+    main.content p {
+        text-align: left;
+    }
 }
 
 /* Preserve alignment of interface elements */
