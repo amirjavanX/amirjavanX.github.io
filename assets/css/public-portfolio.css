@@ -224,3 +224,302 @@
         align-items: stretch;
     }
 }
+
+
+/* =========================================================
+   COMPACT PORTFOLIO DASHBOARD
+   ========================================================= */
+
+/* Compact page introduction */
+
+.portfolio-page-heading {
+    margin: 0 0 5px;
+    padding: 0;
+}
+
+main.content .portfolio-page-heading h1 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #142B45;
+    margin: 0 0 3px;
+}
+
+main.content .portfolio-page-heading p {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #64748B;
+    margin: 0;
+    text-align: left;
+    hyphens: none;
+}
+
+
+/* Dashboard container */
+
+#institutional-dashboard {
+    margin: 8px 0 24px;
+    min-width: 0;
+    line-height: 1.4;
+}
+
+#institutional-dashboard .public-dashboard-header {
+    padding: 5px 0 8px;
+    margin: 0;
+    border-bottom: none;
+}
+
+#institutional-dashboard .public-dashboard-meta {
+    color: #64748B;
+    font-size: 11px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* Main analytics tabs */
+
+#institutional-dashboard .public-dashboard-tabs {
+    margin: 0 0 8px;
+    padding: 0;
+    gap: 4px;
+    border-bottom: 1px solid #DCE2E8;
+}
+
+#institutional-dashboard .public-tab {
+    padding: 8px 15px;
+    font-size: 13px;
+    line-height: 1.4;
+    border-bottom-width: 2px;
+}
+
+#institutional-dashboard .public-dashboard-content {
+    padding-top: 4px;
+    min-width: 0;
+}
+
+
+/* Reporting controls */
+
+#institutional-dashboard .public-controls {
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 10px;
+}
+
+#institutional-dashboard .public-control {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    font-size: 12px;
+    color: #52677D;
+}
+
+#institutional-dashboard .public-control select {
+    min-width: 115px;
+    width: auto;
+    font-size: 12px;
+    line-height: 1.3;
+    min-height: 30px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+main.content #institutional-dashboard .public-portfolio-note {
+    text-align: left;
+    hyphens: none;
+}
+
+#institutional-dashboard .public-controls .public-portfolio-note {
+    font-size: 11px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+/* Metric cards */
+
+#institutional-dashboard .public-metric-grid {
+    gap: 10px;
+    margin: 0 0 12px;
+}
+
+#institutional-dashboard .public-performance-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+#institutional-dashboard .public-metric-card {
+    min-height: 0;
+    padding: 10px 13px;
+    border-top-width: 2px;
+}
+
+#institutional-dashboard .public-metric-label {
+    min-height: 0;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+#institutional-dashboard .public-metric-value {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.25;
+    margin-top: 5px;
+}
+
+#institutional-dashboard .public-metric-value.positive-return {
+    color: #167447;
+}
+
+#institutional-dashboard .public-metric-value.negative-return {
+    color: #B42318;
+}
+
+#institutional-dashboard .public-metric-value.neutral-return {
+    color: #64748B;
+}
+
+
+/* Performance chart card */
+
+#institutional-dashboard .public-performance-chart-card {
+    margin: 0 0 12px;
+    padding: 8px 12px 4px;
+    background: #FFFFFF;
+    border: 1px solid #DCE2E8;
+    min-width: 0;
+}
+
+#institutional-dashboard .public-performance-chart-card
+.public-portfolio-chart {
+    min-height: 0;
+    width: 100%;
+}
+
+
+/* Chart-level navigation */
+
+#institutional-dashboard .public-chart-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 4px;
+    padding: 0;
+    border-bottom: 1px solid #E7EBEF;
+}
+
+#institutional-dashboard .public-chart-tab {
+    appearance: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    padding: 7px 3px;
+    cursor: pointer;
+}
+
+#institutional-dashboard .public-chart-tab.active {
+    color: #142B45;
+    border-bottom-color: #286C80;
+}
+
+#institutional-dashboard .public-chart-tab:hover {
+    color: #142B45;
+}
+
+#institutional-dashboard .public-chart-tab:focus-visible {
+    outline: 2px solid #286C80;
+    outline-offset: 2px;
+}
+
+
+/* Compact supporting methodology */
+
+.portfolio-methodology {
+    border-top: 1px solid #DCE2E8;
+    margin-top: 25px;
+    padding-top: 14px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #64748B;
+}
+
+main.content .portfolio-methodology h2 {
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
+main.content .portfolio-methodology p {
+    font-size: 12px;
+    margin: 0 0 8px;
+}
+
+
+/* Responsive portfolio layout */
+
+@media (max-width: 900px) {
+
+    #institutional-dashboard .public-tab {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    #institutional-dashboard .public-metric-value {
+        font-size: 21px;
+    }
+
+    #institutional-dashboard .public-metric-card {
+        padding: 9px 10px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    main.content .portfolio-page-heading h1 {
+        font-size: 22px;
+    }
+
+    #institutional-dashboard .public-performance-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    #institutional-dashboard .public-dashboard-tabs {
+        gap: 0;
+    }
+
+    #institutional-dashboard .public-tab {
+        font-size: 11px;
+        padding: 8px 7px;
+    }
+
+    #institutional-dashboard .public-metric-value {
+        font-size: 20px;
+    }
+
+    #institutional-dashboard .public-metric-label {
+        font-size: 11px;
+    }
+
+    #institutional-dashboard .public-chart-tabs {
+        gap: 8px;
+    }
+
+    #institutional-dashboard .public-chart-tab {
+        font-size: 11px;
+    }
+
+    #institutional-dashboard .public-performance-chart-card {
+        padding: 6px;
+    }
+
+    #institutional-dashboard .public-controls {
+        gap: 8px;
+    }
+}

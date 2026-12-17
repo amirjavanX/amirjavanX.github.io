@@ -40,7 +40,8 @@ async function initialisePortfolioDashboard() {
         light: "#7796B3",
         green: "#167447",
         red: "#B42318",
-        gold: "#B39A60"
+        gold: "#B39A60",
+        benchmark: "#C07A32"
     };
 
     const tabs = [
@@ -55,6 +56,7 @@ async function initialisePortfolioDashboard() {
     const state = {
         tab: "Performance",
         frequency: "daily",
+        performanceChart: "indexed",
         factorModel: "FF6",
         factorSubject: "portfolio",
         rollingWindow: null,
@@ -195,7 +197,23 @@ async function initialisePortfolioDashboard() {
             "public-metric-grid"
         );
 
+        if (state.tab === "Performance") {
+
+            grid.classList.add(
+                "public-performance-metrics"
+            );
+        }
+
+        const signedMetrics = new Set([
+            "cumulative_return",
+            "benchmark_cumulative_return",
+            "cumulative_excess_return",
+            "relative_wealth_return"
+        ]);
+
         for (const key of keys) {
+
+            const value = report().metrics[key];
 
             const card = element(
                 "div",
@@ -203,20 +221,26 @@ async function initialisePortfolioDashboard() {
                 "public-metric-card"
             );
 
+            const metric = element(
+                "div",
+                metricValue(key, value),
+                "public-metric-value"
+            );
+
+            if (signedMetrics.has(key)) {
+
+                metric.classList.add(
+                    returnClass(value)
+                );
+            }
+
             card.append(
                 element(
                     "div",
                     label(key),
                     "public-metric-label"
                 ),
-                element(
-                    "div",
-                    metricValue(
-                        key,
-                        report().metrics[key]
-                    ),
-                    "public-metric-value"
-                )
+                metric
             );
 
             grid.append(card);
@@ -224,7 +248,7 @@ async function initialisePortfolioDashboard() {
 
         content.append(grid);
     }
-
+    
     function table(parent, headers, rows) {
 
         const wrapper = element(
@@ -287,51 +311,100 @@ async function initialisePortfolioDashboard() {
 
         if (!window.Plotly) {
 
-            node.textContent = (
-                "Charting library unavailable."
-            );
+            node.textContent =
+                "Charting library unavailable.";
 
             return;
         }
 
-        Plotly.newPlot(
-            node,
-            traces,
-            {
-                autosize: true,
-                height: 380,
-                paper_bgcolor: "#FFFFFF",
-                plot_bgcolor: "#FFFFFF",
-                font: {
-                    family: "Arial, sans-serif",
-                    size: 12,
-                    color: "#263238"
-                },
-                margin: {
+        const performanceChart = parent.classList.contains(
+            "public-performance-chart-card"
+        );
+
+        const chartHeight = performanceChart
+            ? Math.max(
+                260,
+                Math.min(
+                    360,
+                    Math.round(window.innerHeight * 0.40)
+                )
+            )
+            : 380;
+
+        const baseLayout = {
+            autosize: true,
+            height: chartHeight,
+            paper_bgcolor: "#FFFFFF",
+            plot_bgcolor: "#FFFFFF",
+
+            font: {
+                family: "Arial, sans-serif",
+                size: 11,
+                color: "#263238"
+            },
+
+            margin: performanceChart
+                ? {
+                    l: 60,
+                    r: 20,
+                    t: 12,
+                    b: 55
+                }
+                : {
                     l: 70,
                     r: 25,
                     t: 25,
                     b: 65
                 },
-                legend: {
-                    orientation: "h",
-                    y: -0.18
-                },
-                hovermode: "x unified",
-                xaxis: {
-                    autorange: true,
-                    gridcolor: "#E7EBEF"
-                },
-                yaxis: {
-                    autorange: true,
-                    gridcolor: "#E7EBEF"
-                },
-                ...layout
+
+            legend: {
+                orientation: "h",
+                x: 0,
+                y: -0.18,
+                font: {
+                    size: 11
+                }
             },
+
+            hovermode: "x unified",
+
+            xaxis: {
+                autorange: true,
+                gridcolor: "#E7EBEF",
+                automargin: true
+            },
+
+            yaxis: {
+                autorange: true,
+                gridcolor: "#E7EBEF",
+                automargin: true
+            }
+        };
+
+        const finalLayout = {
+            ...baseLayout,
+            ...layout,
+
+            xaxis: {
+                ...baseLayout.xaxis,
+                ...(layout.xaxis || {})
+            },
+
+            yaxis: {
+                ...baseLayout.yaxis,
+                ...(layout.yaxis || {})
+            }
+        };
+
+        Plotly.newPlot(
+            node,
+            traces,
+            finalLayout,
             {
                 responsive: true,
                 displaylogo: false,
-                scrollZoom: false
+                scrollZoom: false,
+                displayModeBar: false
             }
         ).catch(error => {
 
@@ -340,9 +413,8 @@ async function initialisePortfolioDashboard() {
                 error
             );
 
-            node.textContent = (
-                "Chart temporarily unavailable."
-            );
+            node.textContent =
+                "Chart temporarily unavailable.";
         });
     }
 
@@ -350,25 +422,33 @@ async function initialisePortfolioDashboard() {
         name,
         dates,
         values,
-        colour
+        colour,
+        dash = "solid"
     ) {
+
+        const mode = dates.length <= 10
+            ? "lines+markers"
+            : "lines";
 
         return {
             type: "scatter",
-            mode: dates.length > 1
-                ? "lines"
-                : "markers",
+            mode,
             name,
+
             x: dates,
             y: values,
+
             connectgaps: false,
+
             line: {
                 color: colour,
-                width: 2
+                width: 1.4,
+                dash
             },
+
             marker: {
                 color: colour,
-                size: 7
+                size: 4
             }
         };
     }
@@ -437,25 +517,18 @@ async function initialisePortfolioDashboard() {
 
         panel.append(
             element(
-                "div",
-                "MODEL PORTFOLIO",
-                "section-label"
-            ),
-            element(
                 "h2",
                 "Portfolio publication pending"
             ),
             note(
-                `Portfolio inception: ${data.inception_date}. `
-                + "Performance and portfolio analytics "
-                + "are pending public disclosure approval."
-            ),
+                "Verified portfolio analytics "
+                + "are not currently available."
             ),
             note(
-                "Benchmark: "
-                + data.benchmark.name
+                `Inception: ${data.inception_date}`
                 + " | Base currency: USD"
-            ),
+                + ` | Benchmark: ${data.benchmark.name}`
+            )
         );
 
         root.append(panel);
@@ -467,9 +540,7 @@ async function initialisePortfolioDashboard() {
             "cumulative_return",
             "benchmark_cumulative_return",
             "cumulative_excess_return",
-            "relative_wealth_return",
-            "annualised_return",
-            "annualised_volatility"
+            "relative_wealth_return"
         ]);
 
         const history = data.history;
@@ -478,82 +549,200 @@ async function initialisePortfolioDashboard() {
             row => row.date
         );
 
-        chart(
-            section("Indexed portfolio performance"),
-            [
-                trace(
-                    "Portfolio",
-                    dates,
-                    history.map(
-                        row => row.indexed_nav
-                    ),
-                    colours.navy
-                ),
-                trace(
-                    "Benchmark",
-                    dates,
-                    history.map(
-                        row => row.benchmark_indexed_nav
-                    ),
-                    colours.teal
-                )
-            ],
+        const parent = element(
+            "section",
+            undefined,
+            "public-portfolio-section "
+            + "public-performance-chart-card"
+        );
+
+        content.append(parent);
+
+        const navigation = element(
+            "div",
+            undefined,
+            "public-chart-tabs"
+        );
+
+        navigation.setAttribute(
+            "role",
+            "group"
+        );
+
+        navigation.setAttribute(
+            "aria-label",
+            "Performance chart selection"
+        );
+
+        const chartOptions = [
             {
-                yaxis: {
-                    autorange: true,
-                    title: "Indexed wealth"
-                }
-            }
-        );
-
-        chart(
-            section("Relative wealth performance"),
-            [
-                trace(
-                    "Relative return",
-                    dates,
-                    history.map(
-                        row =>
-                            row.indexed_nav
-                            / row.benchmark_indexed_nav
-                            - 1
-                    ),
-                    colours.navy
-                )
-            ],
+                value: "indexed",
+                label: "Indexed performance"
+            },
             {
-                yaxis: {
-                    tickformat: ".1%",
-                    autorange: true
-                }
+                value: "relative",
+                label: "Relative wealth"
+            },
+            {
+                value: "periodic",
+                label: "Periodic returns"
             }
-        );
+        ];
 
-        const returns = report().period_returns;
+        for (const option of chartOptions) {
 
-        const periodic = section(
-            "Periodic returns"
-        );
-
-        if (!returns.length) {
-
-            periodic.append(
-                note(
-                    "Insufficient completed return observations."
-                )
+            const button = element(
+                "button",
+                option.label,
+                "public-chart-tab"
             );
 
-        } else {
+            button.type = "button";
+
+            const active = (
+                option.value === state.performanceChart
+            );
+
+            button.classList.toggle(
+                "active",
+                active
+            );
+
+            button.setAttribute(
+                "aria-pressed",
+                String(active)
+            );
+
+            button.addEventListener(
+                "click",
+                () => {
+
+                    state.performanceChart = option.value;
+
+                    render();
+                }
+            );
+
+            navigation.append(button);
+        }
+
+        parent.append(navigation);
+
+        const dateAxis = {
+            type: "date",
+            tickformat: "%d %b %Y",
+            hoverformat: "%d %b %Y",
+            nticks: 7,
+            automargin: true
+        };
+
+        if (dates.length <= 10) {
+
+            dateAxis.tickmode = "array";
+            dateAxis.tickvals = dates;
+        }
+
+        if (state.performanceChart === "indexed") {
 
             chart(
-                periodic,
+                parent,
+                [
+                    trace(
+                        "Portfolio",
+                        dates,
+                        history.map(
+                            row => row.indexed_nav
+                        ),
+                        colours.navy
+                    ),
+                    trace(
+                        "Benchmark",
+                        dates,
+                        history.map(
+                            row => row.benchmark_indexed_nav
+                        ),
+                        colours.benchmark,
+                        "dash"
+                    )
+                ],
+                {
+                    xaxis: dateAxis,
+
+                    yaxis: {
+                        autorange: true,
+                        title: {
+                            text: "Indexed wealth",
+                            font: {
+                                size: 11
+                            }
+                        },
+                        tickformat: ".2f"
+                    }
+                }
+            );
+
+        } else if (
+            state.performanceChart === "relative"
+        ) {
+
+            chart(
+                parent,
+                [
+                    trace(
+                        "Relative wealth return",
+                        dates,
+                        history.map(
+                            row =>
+                                row.indexed_nav
+                                / row.benchmark_indexed_nav
+                                - 1
+                        ),
+                        colours.green
+                    )
+                ],
+                {
+                    showlegend: false,
+
+                    xaxis: dateAxis,
+
+                    yaxis: {
+                        tickformat: ".2%",
+                        autorange: true,
+                        zeroline: true,
+                        zerolinecolor: "#B8C3CE"
+                    }
+                }
+            );
+
+        } else if (
+            state.performanceChart === "periodic"
+        ) {
+
+            const returns = report().period_returns;
+
+            if (!returns.length) {
+
+                parent.append(
+                    note(
+                        "Insufficient completed "
+                        + "return observations."
+                    )
+                );
+
+                return;
+            }
+
+            const periodDates = returns.map(
+                row => row.date
+            );
+
+            chart(
+                parent,
                 [
                     {
                         type: "bar",
                         name: "Portfolio",
-                        x: returns.map(
-                            row => row.date
-                        ),
+                        x: periodDates,
                         y: returns.map(
                             row => row.portfolio_return
                         ),
@@ -564,21 +753,28 @@ async function initialisePortfolioDashboard() {
                     {
                         type: "bar",
                         name: "Benchmark",
-                        x: returns.map(
-                            row => row.date
-                        ),
+                        x: periodDates,
                         y: returns.map(
                             row => row.benchmark_return
                         ),
                         marker: {
-                            color: colours.light
+                            color: colours.benchmark
                         }
                     }
                 ],
                 {
                     barmode: "group",
+                    bargap: 0.35,
+
+                    xaxis: {
+                        type: "date",
+                        tickformat: "%d %b %Y",
+                        hoverformat: "%d %b %Y",
+                        nticks: 7
+                    },
+
                     yaxis: {
-                        tickformat: ".1%"
+                        tickformat: ".2%"
                     }
                 }
             );
@@ -588,6 +784,7 @@ async function initialisePortfolioDashboard() {
     function renderRisk() {
 
         metrics([
+            "annualised_return",
             "annualised_volatility",
             "benchmark_annualised_volatility",
             "tracking_error",
@@ -645,7 +842,8 @@ async function initialisePortfolioDashboard() {
                     "Benchmark",
                     dates,
                     benchmarkDrawdowns,
-                    colours.teal
+                    colours.benchmark,
+                    "dash"
                 )
             ],
             {
@@ -1451,21 +1649,11 @@ async function initialisePortfolioDashboard() {
         header.append(
             element(
                 "div",
-                "VERIFIED MODEL PORTFOLIO",
-                "section-label"
-            ),
-            element(
-                "h2",
-                "Portfolio analytics"
-            ),
-            note(
                 `Valuation: ${data.valuation_date}`
                 + ` | Inception: ${data.inception_date}`
-                + " | Base currency: USD"
-            ),
-            note(
-                "Benchmark: "
-                + data.benchmark.name
+                + ` | Currency: ${data.base_currency}`
+                + ` | Benchmark: ${data.benchmark.name}`,
+                "public-dashboard-meta"
             )
         );
 

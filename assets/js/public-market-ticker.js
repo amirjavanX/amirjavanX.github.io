@@ -556,21 +556,39 @@ document.addEventListener("DOMContentLoaded", async () => {
             false
         );
 
-        if (data.generated_at) {
+        const metadata = document.getElementById(
+            "market-ticker-meta"
+        );
 
-            const updated = element(
-                "span",
-                "ticker-update",
-                (
-                    data.status === "identities_only"
-                        ? "Disclosure: "
-                        : "Snapshot: "
-                ) + new Date(
+        if (metadata) {
+
+            metadata.textContent = "";
+
+            if (data.generated_at) {
+
+                const timestamp = new Date(
                     data.generated_at
-                ).toLocaleString("en-GB")
-            );
+                );
 
-            track.append(updated);
+                if (Number.isFinite(timestamp.getTime())) {
+
+                    const formatted = timestamp.toLocaleString(
+                        "en-GB",
+                        {
+                            day: "2-digit",
+                            month: "short",
+                            year: "numeric",
+                            hour: "2-digit",
+                            minute: "2-digit",
+                            hour12: false,
+                            timeZone: "UTC"
+                        }
+                    );
+
+                    metadata.textContent =
+                        "Snapshot: " + formatted + " UTC";
+                }
+            }
         }
 
         startMovingTicker(container, track);
