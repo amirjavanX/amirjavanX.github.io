@@ -88,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-date','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -200,7 +200,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RmluYW5jaWFsJTIwTW9kZWxsaW5n">Financial Modelling <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TW9udGUlMjBDYXJsbw==">Monte Carlo <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U3RhcnR1cHM=">Startups <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
@@ -256,7 +256,34 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="U3RhcnR1cHMlMkNGaW5hbmNpYWwlMjBNb2RlbGxpbmclMkNNb250ZSUyMENhcmxv" data-listing-date-sort="1797465600000" data-listing-file-modified-sort="1797554887000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2305">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/index.html" class="no-external-icon">Tin Can: From Hardware Sales to Recurring Network Economics</a>
+</h3>
+<div class="listing-categories">
 
+<div class="listing-category" onclick="window.quartoListingCategory('U3RhcnR1cHM='); return false;">Startups</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RmluYW5jaWFsJTIwTW9kZWxsaW5n'); return false;">Financial Modelling</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TW9udGUlMjBDYXJsbw=='); return false;">Monte Carlo</div>
+
+</div>
+<div class="listing-description">
+<a href="./publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/index.html" class="no-external-icon">
+<p>A scenario-based assessment of Tin Can’s business model, recurring revenue opportunity, and competitive sustainability</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/index.html" class="no-external-icon">
+<div class="listing-date">
+17 Dec 2026
+</div>
+</a>
+</div>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->

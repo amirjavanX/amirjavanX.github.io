@@ -1,14 +1,18 @@
 [
   {
     "listing": "/research.html",
-    "items": []
-  },
-  {
-    "listing": "/insights.html",
-    "items": []
+    "items": [
+      "/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/index.html"
+    ]
   },
   {
     "listing": "/index.html",
+    "items": [
+      "/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/index.html"
+    ]
+  },
+  {
+    "listing": "/insights.html",
     "items": []
   }
 ]
