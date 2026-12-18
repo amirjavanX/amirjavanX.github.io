@@ -523,3 +523,150 @@ main.content .portfolio-methodology p {
         gap: 8px;
     }
 }
+
+/* =========================================================
+   PORTFOLIO TYPOGRAPHY AND SPACING REFINEMENT
+   ========================================================= */
+
+.portfolio-page-heading {
+    margin: 0 0 4px;
+}
+
+/* Reduce the title's vertical footprint */
+
+main.content .portfolio-page-heading h1 {
+    font-size: 26px;
+    line-height: 1.2;
+    margin: 0 0 4px;
+}
+
+/* Improve subtitle readability */
+
+main.content .portfolio-page-heading p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #334155;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Improve metadata readability */
+
+#institutional-dashboard {
+    margin-top: 6px;
+}
+
+#institutional-dashboard .public-dashboard-header {
+    padding: 3px 0 6px;
+}
+
+#institutional-dashboard .public-dashboard-meta {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #334155;
+}
+
+/* Compact the main navigation */
+
+#institutional-dashboard .public-dashboard-tabs {
+    margin-bottom: 5px;
+}
+
+#institutional-dashboard .public-tab {
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+/* Reduce reporting control spacing */
+
+#institutional-dashboard .public-controls {
+    margin-bottom: 7px;
+}
+
+#institutional-dashboard .public-control select {
+    min-height: 26px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+/* Reduce the four headline KPI cards */
+
+#institutional-dashboard .public-performance-metrics {
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+#institutional-dashboard
+.public-performance-metrics
+.public-metric-card {
+    padding: 6px 12px;
+}
+
+#institutional-dashboard
+.public-performance-metrics
+.public-metric-label {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.25;
+}
+
+#institutional-dashboard
+.public-performance-metrics
+.public-metric-value {
+    font-size: 19px;
+    line-height: 1.15;
+    margin-top: 3px;
+}
+
+/* Compact the chart container */
+
+#institutional-dashboard .public-performance-chart-card {
+    padding: 4px 10px;
+    margin-bottom: 8px;
+}
+
+#institutional-dashboard .public-chart-tab {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* More legible methodology and disclosures */
+
+.portfolio-methodology {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #334155;
+    margin-top: 24px;
+    padding-top: 14px;
+}
+
+main.content .portfolio-methodology h2 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #142B45;
+    margin-bottom: 10px;
+}
+
+main.content .portfolio-methodology p {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.65;
+    margin-bottom: 9px;
+}
+
+@media (max-width: 650px) {
+
+    #institutional-dashboard
+    .public-performance-metrics
+    .public-metric-value {
+        font-size: 18px;
+    }
+
+    #institutional-dashboard .public-dashboard-meta {
+        font-size: 12px;
+    }
+
+    main.content .portfolio-page-heading p {
+        font-size: 13px;
+    }
+}

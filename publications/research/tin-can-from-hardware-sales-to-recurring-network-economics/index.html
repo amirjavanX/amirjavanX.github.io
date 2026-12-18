@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Amir Javan">
-<meta name="dcterms.date" content="2026-12-17">
-<meta name="description" content="A scenario-based assessment of Tin Can’s business model, recurring revenue opportunity, and competitive sustainability">
+<meta name="dcterms.date" content="2026-12-18">
+<meta name="description" content="An assessment of Tin Can’s hardware economics and the long-term potential of its subscription network">
 
-<title>Tin Can: From Hardware Sales to Recurring Network Economics – Amir Javan | Research &amp; Insights</title>
+<title>Tin Can: From Hardware Sales to Recurring Network Economics – Amir Javan</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -121,7 +121,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../../index.html">
-    <span class="navbar-title">Amir Javan | Research &amp; Insights</span>
+    <span class="navbar-title">Amir Javan</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -189,7 +189,7 @@ window.Quarto = {
   <li><a href="#unit-economics-and-customer-lifetime-value" id="toc-unit-economics-and-customer-lifetime-value" class="nav-link" data-scroll-target="#unit-economics-and-customer-lifetime-value">4. Unit economics and customer lifetime value</a>
   <ul class="collapse">
   <li><a href="#analytical-framework" id="toc-analytical-framework" class="nav-link" data-scroll-target="#analytical-framework">4.1 Analytical framework</a></li>
-  <li><a href="#illustrative-tin-can-scenario-analysis" id="toc-illustrative-tin-can-scenario-analysis" class="nav-link" data-scroll-target="#illustrative-tin-can-scenario-analysis">4.2 Illustrative Tin Can scenario analysis</a></li>
+  <li><a href="#tin-can-scenario-analysis" id="toc-tin-can-scenario-analysis" class="nav-link" data-scroll-target="#tin-can-scenario-analysis">4.2 Tin Can scenario analysis</a></li>
   <li><a href="#acquisition-cost-sensitivity" id="toc-acquisition-cost-sensitivity" class="nav-link" data-scroll-target="#acquisition-cost-sensitivity">4.3 Acquisition cost sensitivity</a></li>
   </ul></li>
   <li><a href="#funding-and-implied-ownership-sensitivity" id="toc-funding-and-implied-ownership-sensitivity" class="nav-link" data-scroll-target="#funding-and-implied-ownership-sensitivity">5. Funding and implied ownership sensitivity</a></li>
@@ -216,7 +216,7 @@ window.Quarto = {
 
 <div>
   <div class="description">
-    A scenario-based assessment of Tin Can’s business model, recurring revenue opportunity, and competitive sustainability
+    An assessment of Tin Can’s hardware economics and the long-term potential of its subscription network
   </div>
 </div>
 
@@ -233,7 +233,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">17 December 2026</p>
+      <p class="date">18 December 2026</p>
     </div>
   </div>
   
@@ -280,8 +280,8 @@ Figure&nbsp;1: Tin Can’s screen-free Wi-Fi telephone. Source: Tin Can.
 <p>For a newly acquired device batch over a fixed period, revenue can be expressed as:</p>
 <p><span class="math display">\[Revenue=N(P_h+\alpha P_s M)\]</span></p>
 <p>where <span class="math inline">\(N\)</span> is number of devices sold, <span class="math inline">\(P_h\)</span> is realised hardware revenue per device, <span class="math inline">\(\alpha\)</span> is the share of purchased hardware converting to paid service, <span class="math inline">\(P_s\)</span> is monthly subscription revenue, and <span class="math inline">\(M\)</span> is expected paid months per converted device over the period.</p>
-<p>Holding conversion and paid duration constant, the additional device sales required to offset a lower selling price are:</p>
-<p><span class="math display">\[\frac{N_1}{N_0}-1=\frac{P_{h,0}+\alpha P_s M}{P_{h,1}+\alpha P_s M}-1.\]</span></p>
+<p>Holding conversion and paid duration constant, the additional device sales required to offset a lower selling price, denoted as <span class="math inline">\(N_1\)</span>, are:</p>
+<p><span class="math inline">\(\frac{N_1}{N_0}-1=\frac{P_{h,0}+\alpha P_s M}{P_{h,1}+\alpha P_s M}-1.\)</span></p>
 <p>For example, reducing hardware price from $100 to $80 requires 25% more units to preserve hardware revenue alone. With 50% paid conversion and 11 paid months in the first twelve months, the total batch revenue crossover requires approximately 14.8% more units. This illustrative calculation ignores first-year churn to isolate the price-volume relationship.</p>
 <div id="fig-1" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -305,15 +305,15 @@ Figure&nbsp;2: Sensitivity of the required unit-sales uplift to device price and
 \dfrac{e^{-\lambda t}-e^{-\lambda T}}{1-e^{-\lambda T}},&amp;0\leq t&lt;T,\\
 0,&amp;t\geq T.
 \end{cases}\]</span></p>
-<p><span class="math inline">\(T\)</span> represents the maximum assumed economic life, rather than a physical failure date. For paying users, let <span class="math inline">\(S(t)=\alpha D(t)q^t\)</span>, where <span class="math inline">\(\alpha\)</span> is the paid conversion rate following the free trial and <span class="math inline">\(q\)</span> is annual conditional subscription retention among users whose devices remain active. In implementation, paid billing commences in month two and conditional subscription attrition is measured from the end of the trial. This specification ensures that paid users cannot exceed active devices. It excludes reactivation, delayed conversion and replacement purchases.</p>
-<p>Children may outgrow the product before its hardware fails. A comparable benchmark is Xplora’s children’s smartwatch business: ABG Sundal Collier (2026) estimates approximately three years of average customer life and 34% average annual churn over 2019–2025. This is an imperfect proxy, given differences in the products’ mobility and subscription requirements. Ooma’s reported 99% net dollar subscription retention is a revenue metric for a mixed customer base, not individual customer survival, and is therefore unsuitable for direct calibration.</p>
-<p>With monthly subscription price <span class="math inline">\(P_s\)</span>, paid service contribution margin <span class="math inline">\(m_s\)</span>, monthly variable cost per active free user <span class="math inline">\(c_f\)</span>, hardware cost <span class="math inline">\(C_h\)</span> and annual discount rate <span class="math inline">\(r\)</span>:</p>
+<p><span class="math inline">\(T\)</span> represents the maximum assumed economic life, rather than a physical failure date. For paying users, let <span class="math inline">\(S(t)=\alpha D(t)q^t\)</span>, where <span class="math inline">\(\alpha\)</span> is the paid conversion rate following the free trial and <span class="math inline">\(q\)</span> is annual conditional subscription retention among users whose devices remain active. In implementation, paid billing commences in month two and conditional subscription attrition is measured from the end of the trial. This specification ensures that paid users cannot exceed active devices. This does not assume any ractivation, delayed conversion, and replacement purchases.</p>
+<p>Children may outgrow the product before its hardware fails. A comparable benchmark is Xplora’s children’s smartwatch business: ABG Sundal Collier (2026) estimates approximately three years of average customer life and 34% average annual churn over 2019–2025. This is an imperfect proxy, given differences in the products’ mobility and subscription requirements.</p>
+<p>With monthly subscription price <span class="math inline">\(P_s\)</span>, paid service contribution margin <span class="math inline">\(m_s\)</span>, monthly variable cost per active free user <span class="math inline">\(c_f\)</span>, hardware cost <span class="math inline">\(C_h\)</span>, and annual discount rate <span class="math inline">\(r\)</span>, the customer lifetime value (LTV) is:</p>
 <p><span class="math display">\[LTV=P_h-C_h+
 \sum_{j=1}^{12T}\frac{P_s m_s S(j/12)-c_f[D(j/12)-S(j/12)]}{(1+r)^{j/12}}.\]</span></p>
-<p>The model therefore accounts for both paid subscription economics and the ongoing cost of supporting non-paying users.</p>
+<p>The model therefore accounts for both paid subscription economics and the ongoing cost of supporting non-paying users, like customer service and application mainatenance fees.</p>
 </section>
-<section id="illustrative-tin-can-scenario-analysis" class="level3">
-<h3 class="anchored" data-anchor-id="illustrative-tin-can-scenario-analysis">4.2 Illustrative Tin Can scenario analysis</h3>
+<section id="tin-can-scenario-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="tin-can-scenario-analysis">4.2 Tin Can scenario analysis</h3>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -326,7 +326,7 @@ Figure&nbsp;2: Sensitivity of the required unit-sales uplift to device price and
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>A 20,000-draw simulation per scenario varies paid conversion, economic life and retention parameters. The model uses triangular distributions, specified as minimum, mode and maximum, to express judgement under uncertainty. Their probabilities are assumed rather than estimated from observed Tin Can batch.</p>
+<p>A 20,000-draw simulation per scenario with varying paid conversion, economic life, and retention parameters. The model uses triangular distributions specified as minimum, mode, and maximum, to express judgement under uncertainty. Their probabilities are assumed rather than estimated from an observed sold batch.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -345,21 +345,21 @@ Figure&nbsp;2: Sensitivity of the required unit-sales uplift to device price and
 <tbody>
 <tr class="odd">
 <td>Paid conversion</td>
-<td style="text-align: right;">20/35/50%</td>
-<td style="text-align: right;">35/50/65%</td>
-<td style="text-align: right;">50/65/80%</td>
+<td style="text-align: right;">20-35-50%</td>
+<td style="text-align: right;">35-50-65%</td>
+<td style="text-align: right;">50-65-80%</td>
 </tr>
 <tr class="even">
 <td>Conditional annual paid retention</td>
-<td style="text-align: right;">55/67/80%</td>
-<td style="text-align: right;">70/82/94%</td>
-<td style="text-align: right;">80/90/98%</td>
+<td style="text-align: right;">55-67-80%</td>
+<td style="text-align: right;">70-82-94%</td>
+<td style="text-align: right;">80-90-98%</td>
 </tr>
 <tr class="odd">
 <td>Device life</td>
-<td style="text-align: right;">5–8 years</td>
-<td style="text-align: right;">5–8 years</td>
-<td style="text-align: right;">5–8 years</td>
+<td style="text-align: right;">3–6 years</td>
+<td style="text-align: right;">3–6 years</td>
+<td style="text-align: right;">3–6 years</td>
 </tr>
 </tbody>
 </table>
@@ -559,13 +559,13 @@ Figure&nbsp;2: Sensitivity of the required unit-sales uplift to device price and
   author = {Javan, Amir},
   title = {Tin {Can:} {From} {Hardware} {Sales} to {Recurring} {Network}
     {Economics}},
-  date = {2026-12-17},
+  date = {2026-12-18},
   url = {https://amirjavanx.github.io/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/},
   langid = {en-GB}
 }
 </code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-javan2026" class="csl-entry quarto-appendix-citeas" role="listitem">
 Javan, Amir. 2026. <span>“Tin Can: From Hardware Sales to Recurring
-Network Economics.”</span> December 17. <a href="https://amirjavanx.github.io/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/">https://amirjavanx.github.io/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/</a>.
+Network Economics.”</span> December 18. <a href="https://amirjavanx.github.io/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/">https://amirjavanx.github.io/publications/research/tin-can-from-hardware-sales-to-recurring-network-economics/</a>.
 </div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

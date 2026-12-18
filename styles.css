@@ -1750,21 +1750,21 @@ code,
 /* MARKET TICKER SIZE REFINEMENT */
 
 #market-ticker {
-    min-height: 36px;
-    padding: 5px 12px;
+    min-height: 40px;
+    padding: 5.5px 12px;
     gap: 10px;
     overflow: hidden;
 }
 
 .ticker-viewport {
-    min-height: 26px;
+    min-height: 28px;
     display: flex;
     align-items: center;
 }
 
 .ticker-track {
-    min-height: 26px;
-    font-size: 12px;
+    min-height: 28px;
+    font-size: 13px;
     gap: 20px;
     line-height: 1.4;
 }
@@ -1974,5 +1974,311 @@ main.content .swot-card li {
 @media (max-width: 768px) {
     .swot-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   HOMEPAGE EDITORIAL REFINEMENT
+   ========================================================= */
+
+/* Hide the repeated homepage title only */
+
+main.content:has(.home-hero.home-grid) #title-block-header {
+    display: none;
+}
+
+/* Compact homepage introduction */
+
+.home-hero.home-grid {
+    padding: 12px 0 8px;
+    margin: 6px 0 0;
+    min-height: 0;
+    column-gap: 36px;
+}
+
+.home-hero .hero-title {
+    font-size: clamp(24px, 2.5vw, 32px);
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.home-hero .hero-description {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+}
+
+.home-main p:last-child {
+    margin-bottom: 0;
+}
+
+/* Compact research profile */
+
+.home-profile {
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 24px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.home-profile .profile-name {
+    font-size: 21px;
+    margin: 0 0 6px;
+}
+
+.home-profile p {
+    margin: 0 0 6px;
+}
+
+.home-profile p:last-child {
+    margin-bottom: 0;
+}
+
+/* Bring publications closer to the introduction */
+
+.home-hero + .editorial-section {
+    padding-top: 12px;
+    padding-bottom: 10px;
+    margin-top: 6px;
+    margin-bottom: 8px;
+}
+
+.home-hero + .editorial-section .section-label {
+    margin-bottom: 8px;
+}
+
+#latest-publications {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#latest-publications .quarto-post {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+
+    .home-hero.home-grid {
+        gap: 16px;
+    }
+
+    .home-profile {
+        padding: 12px 0 0;
+    }
+}
+}
+
+/* =========================================================
+   MARKET TICKER FINAL REFINEMENT
+   ========================================================= */
+
+#market-ticker {
+    min-height: 40px;
+    padding: 5.5px 13px;
+    margin-bottom: 8px;
+    gap: 11px;
+}
+
+#market-ticker .ticker-viewport {
+    min-height: 29px;
+}
+
+#market-ticker .ticker-track {
+    min-height: 29px;
+    font-size: 13.2px;
+    line-height: 1.4;
+    gap: 22px;
+
+    animation: none !important;
+    transform: none !important;
+
+    padding-right: 0;
+    flex: 0 0 auto;
+}
+
+#market-ticker .ticker-moving {
+    gap: 0;
+    padding: 0;
+    margin: 0;
+}
+
+#market-ticker .ticker-identity {
+    font-size: 13.2px;
+}
+
+#market-ticker .ticker-group-label {
+    font-size: 13.2px;
+    font-weight: 800;
+    color: #111111;
+    letter-spacing: 0.5px;
+}
+
+#market-ticker .ticker-positive,
+#market-ticker .ticker-negative,
+#market-ticker .ticker-neutral {
+    font-size: 13.2px;
+}
+
+#market-ticker .ticker-weight {
+    font-size: 12.1px;
+    font-weight: 700;
+    color: #17181A;
+}
+
+#market-ticker .ticker-pause {
+    font-size: 12.1px;
+}
+
+#market-ticker .ticker-separator {
+    color: #94A3B8;
+    margin: 0 6px;
+    font-weight: 400;
+}
+
+/* Static market snapshot timestamp */
+
+#market-ticker-meta {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    text-align: right !important;
+
+    font-size: 12px;
+    font-weight: 500;
+    color: #334155;
+    line-height: 1.3;
+
+    padding: 0 2px;
+    margin: 0 0 4px;
+}
+
+#market-ticker-meta:empty {
+    display: none;
+}
+
+/* =========================================================
+   PROFESSIONAL PUBLICATION LISTINGS
+   ========================================================= */
+
+main.content .quarto-listing .quarto-post {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+/* Compact publication metadata */
+
+main.content .quarto-post > .metadata {
+    flex: 0 0 115px;
+    width: 115px;
+    max-width: 115px;
+    min-width: 0;
+    margin: 0;
+    padding: 3px 0 0;
+    order: -1;
+}
+
+/* Maximise space for research content */
+
+main.content .quarto-post > .body {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+main.content .quarto-post .listing-date {
+    font-size: 13px;
+    color: #52677D;
+    line-height: 1.5;
+}
+
+/* Consistent research title typography */
+
+main.content .quarto-post .listing-title {
+    font-family: var(--research-heading-font);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #142B45;
+    margin-top: 0;
+    margin-bottom: 6px;
+}
+
+main.content .quarto-post .listing-title a {
+    color: #142B45;
+}
+
+main.content .quarto-post .listing-title a:hover {
+    color: #286C80;
+}
+
+/* Categories and description */
+
+main.content .quarto-post .listing-categories {
+    margin: 4px 0 7px;
+}
+
+main.content .quarto-post .listing-description {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #334155;
+    margin: 0;
+    text-align: left;
+    hyphens: none;
+}
+
+/* Remove an empty thumbnail column, if present */
+
+main.content .quarto-post > .thumbnail:empty {
+    display: none;
+}
+
+/* Compact homepage publication entries */
+
+#latest-publications .quarto-post {
+    padding: 10px 0;
+}
+
+#latest-publications .quarto-post .listing-title {
+    font-size: 19px;
+}
+
+/* Responsive publication listings */
+
+@media (max-width: 650px) {
+
+    main.content .quarto-listing .quarto-post {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    main.content .quarto-post > .metadata {
+        flex: 0 0 auto;
+        width: auto;
+        max-width: none;
+        padding: 0;
+    }
+
+    main.content .quarto-post > .body {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+    main.content .quarto-post .listing-title {
+        font-size: 19px;
+    }
+
+    main.content .quarto-post .listing-description {
+        font-size: 13px;
     }
 }

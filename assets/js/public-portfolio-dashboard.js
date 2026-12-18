@@ -321,12 +321,17 @@ async function initialisePortfolioDashboard() {
             "public-performance-chart-card"
         );
 
+        const availableHeight =
+            window.innerHeight
+            - node.getBoundingClientRect().top
+            - 24;
+
         const chartHeight = performanceChart
             ? Math.max(
-                260,
+                240,
                 Math.min(
-                    360,
-                    Math.round(window.innerHeight * 0.40)
+                    400,
+                    Math.floor(availableHeight)
                 )
             )
             : 380;
@@ -345,10 +350,10 @@ async function initialisePortfolioDashboard() {
 
             margin: performanceChart
                 ? {
-                    l: 60,
-                    r: 20,
-                    t: 12,
-                    b: 55
+                    l: 55,
+                    r: 16,
+                    t: 8,
+                    b: 45
                 }
                 : {
                     l: 70,
@@ -360,7 +365,7 @@ async function initialisePortfolioDashboard() {
             legend: {
                 orientation: "h",
                 x: 0,
-                y: -0.18,
+                y: -0.16,
                 font: {
                     size: 11
                 }
@@ -642,31 +647,102 @@ async function initialisePortfolioDashboard() {
             dateAxis.tickvals = dates;
         }
 
-        if (state.performanceChart === "indexed") {
+                if (state.performanceChart === "indexed") {
+
+            const chartDates = [
+                `${data.inception_date}T00:00:00Z`,
+                ...dates.map(
+                    date => `${date}T23:59:59Z`
+                )
+            ];
+
+            const portfolioValues = [
+                100,
+                ...history.map(
+                    row => row.indexed_nav
+                )
+            ];
+
+            const benchmarkValues = [
+                100,
+                ...history.map(
+                    row => row.benchmark_indexed_nav
+                )
+            ];
+
+            const observationLabels = [
+                "Initial reference value",
+                ...dates.map(
+                    date => `Closing valuation: ${date}`
+                )
+            ];
+
+            const portfolioTrace = trace(
+                "Portfolio",
+                chartDates,
+                portfolioValues,
+                colours.navy
+            );
+
+            const benchmarkTrace = trace(
+                "Benchmark",
+                chartDates,
+                benchmarkValues,
+                colours.benchmark,
+                "dash"
+            );
+
+            for (
+                const series
+                of [portfolioTrace, benchmarkTrace]
+            ) {
+
+                series.customdata = observationLabels;
+
+                series.hovertemplate =
+                    "%{customdata}<br>"
+                    + "%{y:.2f}"
+                    + "<extra>%{fullData.name}</extra>";
+            }
+
+            const indexedDateAxis = {
+                type: "date",
+                tickformat: "%d %b %Y",
+                hoverformat: "%d %b %Y",
+                nticks: 7,
+                automargin: true
+            };
+
+            if (dates.length <= 10) {
+
+                indexedDateAxis.tickmode = "array";
+
+                indexedDateAxis.tickvals =
+                    chartDates.slice(1);
+
+                indexedDateAxis.ticktext =
+                    dates.map(date =>
+                        new Date(
+                            `${date}T00:00:00Z`
+                        ).toLocaleDateString(
+                            "en-GB",
+                            {
+                                day: "numeric",
+                                month: "short",
+                                timeZone: "UTC"
+                            }
+                        )
+                    );
+            }
 
             chart(
                 parent,
                 [
-                    trace(
-                        "Portfolio",
-                        dates,
-                        history.map(
-                            row => row.indexed_nav
-                        ),
-                        colours.navy
-                    ),
-                    trace(
-                        "Benchmark",
-                        dates,
-                        history.map(
-                            row => row.benchmark_indexed_nav
-                        ),
-                        colours.benchmark,
-                        "dash"
-                    )
+                    portfolioTrace,
+                    benchmarkTrace
                 ],
                 {
-                    xaxis: dateAxis,
+                    xaxis: indexedDateAxis,
 
                     yaxis: {
                         autorange: true,
@@ -677,10 +753,28 @@ async function initialisePortfolioDashboard() {
                             }
                         },
                         tickformat: ".2f"
-                    }
+                    },
+
+                    shapes: [
+                        {
+                            type: "line",
+                            xref: "paper",
+                            x0: 0,
+                            x1: 1,
+                            yref: "y",
+                            y0: 100,
+                            y1: 100,
+                            layer: "below",
+                            line: {
+                                color: "#94A3B8",
+                                width: 0.8,
+                                dash: "dot"
+                            }
+                        }
+                    ]
                 }
             );
-
+            
         } else if (
             state.performanceChart === "relative"
         ) {

@@ -155,11 +155,9 @@ document.addEventListener("DOMContentLoaded", async () => {
             "ticker-moving"
         );
 
-        const duplicate = track.cloneNode(true);
+        const copies = [];
 
-        duplicate.setAttribute("aria-hidden", "true");
-
-        moving.append(track, duplicate);
+        moving.append(track);
         viewport.append(moving);
 
         viewport.tabIndex = 0;
@@ -182,7 +180,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             pauseButton
         );
 
-        const speed = 40;
+        const speed = 38;
 
         let cycleWidth = 0;
         let overflow = false;
@@ -263,20 +261,62 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         function measure() {
 
-            cycleWidth = (
-                track.getBoundingClientRect().width
-            );
+            if (animationId !== null) {
+
+                cancelAnimationFrame(animationId);
+                animationId = null;
+            }
+
+            for (const copy of copies) {
+                copy.remove();
+            }
+
+            copies.length = 0;
+
+            pauseButton.hidden = reducedMotion.matches;
+
+            cycleWidth =
+                track.getBoundingClientRect().width;
+
+            const viewportWidth =
+                viewport.clientWidth;
+
+            if (
+                cycleWidth <= 0
+                || viewportWidth <= 0
+            ) {
+
+                overflow = false;
+                return;
+            }
+
+            if (!reducedMotion.matches) {
+
+                const requiredCopies = Math.ceil(
+                    viewportWidth / cycleWidth
+                ) + 1;
+
+                for (
+                    let i = 0;
+                    i < requiredCopies;
+                    i++
+                ) {
+
+                    const copy = track.cloneNode(true);
+
+                    copy.setAttribute(
+                        "aria-hidden",
+                        "true"
+                    );
+
+                    copies.push(copy);
+                    moving.append(copy);
+                }
+            }
 
             overflow = (
-                cycleWidth > viewport.clientWidth
-            );
-
-            duplicate.hidden = (
-                !overflow || reducedMotion.matches
-            );
-
-            pauseButton.hidden = (
-                !overflow || reducedMotion.matches
+                !reducedMotion.matches
+                || cycleWidth > viewportWidth
             );
 
             viewport.classList.toggle(
@@ -284,22 +324,24 @@ document.addEventListener("DOMContentLoaded", async () => {
                 overflow
             );
 
-            position = overflow
-                ? normalise(viewport.scrollLeft)
-                : 0;
+            position = reducedMotion.matches
+                ? Math.min(
+                    viewport.scrollLeft,
+                    Math.max(
+                        0,
+                        cycleWidth - viewportWidth
+                    )
+                )
+                : normalise(viewport.scrollLeft);
 
             viewport.scrollLeft = position;
 
             lastTime = null;
 
-            if (animationId !== null) {
-
-                cancelAnimationFrame(animationId);
-
-                animationId = null;
-            }
-
-            if (overflow && !reducedMotion.matches) {
+            if (
+                overflow
+                && !reducedMotion.matches
+            ) {
 
                 animationId = requestAnimationFrame(
                     animate
@@ -554,6 +596,14 @@ document.addEventListener("DOMContentLoaded", async () => {
             "WATCHLIST",
             data.watchlist,
             false
+        );
+
+        track.append(
+            element(
+                "span",
+                "ticker-separator",
+                " | "
+            )
         );
 
         const metadata = document.getElementById(
