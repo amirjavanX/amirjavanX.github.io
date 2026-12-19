@@ -2282,3 +2282,47 @@ main.content .quarto-post > .thumbnail:empty {
         font-size: 13px;
     }
 }
+
+/* Reusable SWOT analysis component */
+.swot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.swot-card {
+    padding: 18px;
+    border-radius: 5px;
+    border-top: 4px solid;
+    color: #263238;
+}
+
+main.content .swot-card p,
+main.content .swot-card li {
+    text-align: left;
+    hyphens: none;
+}
+
+.swot-card > p:first-child {
+    font-size: 1.1rem;
+    margin: 0 0 12px;
+}
+
+.swot-card ul {
+    margin-bottom: 0;
+    padding-left: 20px;
+}
+
+.swot-card li {
+    margin-bottom: 6px;
+}
+
+.swot-strengths { background: #eaf5ee; border-color: #388e5b; }
+.swot-weaknesses { background: #fbeeee; border-color: #b94b4b; }
+.swot-opportunities { background: #eaf1fa; border-color: #4779b8; }
+.swot-threats { background: #fcf3e3; border-color: #c28a32; }
+
+@media (max-width: 768px) {
+    .swot-grid { grid-template-columns: 1fr; }
+}
