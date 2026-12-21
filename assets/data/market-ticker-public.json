@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "status": "market_snapshot",
-  "generated_at": "2026-12-21T12:00:38.457004+00:00",
+  "generated_at": "2026-12-21T16:00:15.341967+00:00",
   "weight_basis": "indicative_marked_assets",
   "holdings": [
     {
       "security_id": "XNAS:META",
       "name": "Meta Platforms, Inc.",
       "ticker": "META",
-      "daily_change_pct": 2.4998,
-      "quote_timestamp": "2026-12-21T12:00:28+00:00",
-      "weight_pct": 14.25894
+      "daily_change_pct": 2.2808,
+      "quote_timestamp": "2026-12-21T16:00:00+00:00",
+      "weight_pct": 14.251174
     },
     {
       "security_id": "XNAS:NVDA",
       "name": "NVIDIA Corporation",
       "ticker": "NVDA",
-      "daily_change_pct": 1.9686,
-      "quote_timestamp": "2026-12-21T12:00:37+00:00",
-      "weight_pct": 14.058412
+      "daily_change_pct": 1.0345,
+      "quote_timestamp": "2026-12-21T16:00:00+00:00",
+      "weight_pct": 13.951848
     }
   ],
   "watchlist": [
@@ -26,15 +26,15 @@
       "security_id": "XNAS:AGLT",
       "name": "Agility Robotics, Inc.",
       "ticker": "AGLT",
-      "daily_change_pct": 7.1045,
-      "quote_timestamp": "2026-12-21T12:00:30+00:00"
+      "daily_change_pct": 9.9059,
+      "quote_timestamp": "2026-12-21T16:00:00+00:00"
     },
     {
       "security_id": "XNAS:ANT",
       "name": "Anthropic, PBC",
       "ticker": "ANT",
-      "daily_change_pct": -2.6956,
-      "quote_timestamp": "2026-12-21T12:00:37+00:00"
+      "daily_change_pct": -9.2716,
+      "quote_timestamp": "2026-12-21T16:00:00+00:00"
     }
   ]
 }
