@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Amir Javan">
+<meta name="dcterms.date" content="2026-12-21">
+<meta name="description" content="An assessment of robo-advisory business models, investor behaviour, portfolio construction, and the economics of automated investment management.">
+
+<title>Revolutionising Finance: Robo-Advisors – Amir Javan</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-2640f5f1ad7aa6543c6a4a99042fb286.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-e54b7f46f79f9326daf4f45a2165705a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../assets/css/public-portfolio.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Amir Javan</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../insights.html"> 
+<span class="menu-text">Insights</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../portfolio.html"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/amirjavanX"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/amirhossein-javanmardi/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">1. Introduction</a></li>
+  <li><a href="#how-do-robo-advisors-work" id="toc-how-do-robo-advisors-work" class="nav-link" data-scroll-target="#how-do-robo-advisors-work">2. How do robo-advisors work?</a>
+  <ul class="collapse">
+  <li><a href="#investor-profiling-and-portfolio-assignment" id="toc-investor-profiling-and-portfolio-assignment" class="nav-link" data-scroll-target="#investor-profiling-and-portfolio-assignment">2.1. Investor profiling and portfolio assignment</a></li>
+  <li><a href="#portfolio-construction-and-ongoing-management" id="toc-portfolio-construction-and-ongoing-management" class="nav-link" data-scroll-target="#portfolio-construction-and-ongoing-management">2.2. Portfolio construction and ongoing management</a></li>
+  </ul></li>
+  <li><a href="#academic-review" id="toc-academic-review" class="nav-link" data-scroll-target="#academic-review">3. Academic Review</a>
+  <ul class="collapse">
+  <li><a href="#financial-inclusion-and-investor-participation" id="toc-financial-inclusion-and-investor-participation" class="nav-link" data-scroll-target="#financial-inclusion-and-investor-participation">3.1. Financial inclusion and investor participation</a></li>
+  <li><a href="#behavioural-finance-and-investment-discipline" id="toc-behavioural-finance-and-investment-discipline" class="nav-link" data-scroll-target="#behavioural-finance-and-investment-discipline">3.2. Behavioural finance and investment discipline</a></li>
+  <li><a href="#portfolio-construction-and-algorithmic-transparency" id="toc-portfolio-construction-and-algorithmic-transparency" class="nav-link" data-scroll-target="#portfolio-construction-and-algorithmic-transparency">3.3. Portfolio construction and algorithmic transparency</a></li>
+  </ul></li>
+  <li><a href="#impact-on-the-financial-services-industry" id="toc-impact-on-the-financial-services-industry" class="nav-link" data-scroll-target="#impact-on-the-financial-services-industry">4. Impact on the financial services industry</a>
+  <ul class="collapse">
+  <li><a href="#accessibility-and-hybrid-advice" id="toc-accessibility-and-hybrid-advice" class="nav-link" data-scroll-target="#accessibility-and-hybrid-advice">4.1. Accessibility and hybrid advice</a></li>
+  <li><a href="#conflicts-of-interest-and-regulation" id="toc-conflicts-of-interest-and-regulation" class="nav-link" data-scroll-target="#conflicts-of-interest-and-regulation">4.2. Conflicts of interest and regulation</a></li>
+  <li><a href="#market-infrastructure-and-operational-risk" id="toc-market-infrastructure-and-operational-risk" class="nav-link" data-scroll-target="#market-infrastructure-and-operational-risk">4.3. Market infrastructure and operational risk</a></li>
+  </ul></li>
+  <li><a href="#market-insights" id="toc-market-insights" class="nav-link" data-scroll-target="#market-insights">5. Market insights</a>
+  <ul class="collapse">
+  <li><a href="#industry-structure-and-consolidation" id="toc-industry-structure-and-consolidation" class="nav-link" data-scroll-target="#industry-structure-and-consolidation">5.1. Industry structure and consolidation</a></li>
+  <li><a href="#selected-us-and-uk-providers" id="toc-selected-us-and-uk-providers" class="nav-link" data-scroll-target="#selected-us-and-uk-providers">5.2. Selected US and UK providers</a></li>
+  <li><a href="#business-model-economics" id="toc-business-model-economics" class="nav-link" data-scroll-target="#business-model-economics">5.3. Business model economics</a></li>
+  </ul></li>
+  <li><a href="#empirical-evidence-on-portfolio-recommendations" id="toc-empirical-evidence-on-portfolio-recommendations" class="nav-link" data-scroll-target="#empirical-evidence-on-portfolio-recommendations">6. Empirical evidence on portfolio recommendations</a>
+  <ul class="collapse">
+  <li><a href="#cross-provider-allocation-differences" id="toc-cross-provider-allocation-differences" class="nav-link" data-scroll-target="#cross-provider-allocation-differences">6.1. Cross-provider allocation differences</a></li>
+  <li><a href="#implications-for-comparative-assessment" id="toc-implications-for-comparative-assessment" class="nav-link" data-scroll-target="#implications-for-comparative-assessment">6.2. Implications for comparative assessment</a></li>
+  </ul></li>
+  <li><a href="#quantitative-case-study-the-economic-value-of-automation" id="toc-quantitative-case-study-the-economic-value-of-automation" class="nav-link" data-scroll-target="#quantitative-case-study-the-economic-value-of-automation">7. Quantitative case study: the economic value of automation</a>
+  <ul class="collapse">
+  <li><a href="#effective-fees-and-the-accessibility-paradox" id="toc-effective-fees-and-the-accessibility-paradox" class="nav-link" data-scroll-target="#effective-fees-and-the-accessibility-paradox">7.1. Effective fees and the accessibility paradox</a></li>
+  <li><a href="#long-term-fee-drag" id="toc-long-term-fee-drag" class="nav-link" data-scroll-target="#long-term-fee-drag">7.2. Long-term fee drag</a></li>
+  <li><a href="#break-even-behavioural-and-service-benefits" id="toc-break-even-behavioural-and-service-benefits" class="nav-link" data-scroll-target="#break-even-behavioural-and-service-benefits">7.3. Break-even behavioural and service benefits</a></li>
+  </ul></li>
+  <li><a href="#limitations-and-risks-of-robo-advisory-services" id="toc-limitations-and-risks-of-robo-advisory-services" class="nav-link" data-scroll-target="#limitations-and-risks-of-robo-advisory-services">8. Limitations and risks of robo-advisory services</a>
+  <ul class="collapse">
+  <li><a href="#investor-profiling-and-changing-circumstances" id="toc-investor-profiling-and-changing-circumstances" class="nav-link" data-scroll-target="#investor-profiling-and-changing-circumstances">8.1. Investor profiling and changing circumstances</a></li>
+  <li><a href="#financial-literacy-and-digital-inclusion" id="toc-financial-literacy-and-digital-inclusion" class="nav-link" data-scroll-target="#financial-literacy-and-digital-inclusion">8.2. Financial literacy and digital inclusion</a></li>
+  <li><a href="#market-and-currency-risk" id="toc-market-and-currency-risk" class="nav-link" data-scroll-target="#market-and-currency-risk">8.3. Market and currency risk</a></li>
+  </ul></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">9. Conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Revolutionising Finance: <strong>Robo-Advisors</strong></h1>
+<p class="subtitle lead">An introduction to automated investment management</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">Portfolio Management</div>
+    <div class="quarto-category">FinTech</div>
+    <div class="quarto-category">Wealth Management</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    An assessment of robo-advisory business models, investor behaviour, portfolio construction, and the economics of automated investment management.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Amir Javan </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">21 December 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Originally written on 31 October 2024; revised and updated on 22 December 2026.</em></p>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">1. Introduction</h2>
+<p>The growth of passive investing and the digitalisation of financial services have made diversified investment portfolios more accessible to retail investors. At the end of 2025, passively managed funds accounted for approximately $19.4 trillion, or 55% of US fund assets (<a href="#ref-morningstar-us">Morningstar, 2026a</a>). Passive strategies also remained an important source of European fund inflows in the third quarter of 2026 (<a href="#ref-morningstar-europe">Morningstar, 2026b</a>). However, exchange-traded funds (ETFs) are not necessarily passive, and access to inexpensive financial instruments does not eliminate the challenges of asset allocation, risk management, or portfolio rebalancing.</p>
+<p>These challenges have created opportunities for direct-to-consumer financial advisory firms. Robo-advisors (RAs) are digital investment platforms that automate some or all of the advisory and portfolio management process. Their investment portfolios frequently consist of low-cost ETFs, although the allocation between those instruments may be actively managed. By standardising parts of the investment process, these firms can provide services to customers whose investable assets may not justify the cost of comprehensive traditional financial advice.</p>
+<p>This article examines the economic and behavioural implications of robo-advisory services, the development of their business models, and the limitations of automated portfolio recommendations. A numerical case study illustrates how fee structures and investor behaviour affect the economic value of automation.</p>
+</section>
+<section id="how-do-robo-advisors-work" class="level2">
+<h2 class="anchored" data-anchor-id="how-do-robo-advisors-work">2. How do robo-advisors work?</h2>
+<section id="investor-profiling-and-portfolio-assignment" class="level3">
+<h3 class="anchored" data-anchor-id="investor-profiling-and-portfolio-assignment">2.1. Investor profiling and portfolio assignment</h3>
+<p>The first stage generally involves establishing the individual’s financial circumstances, investment objectives, time horizon, knowledge of financial markets, and attitude towards risk through a digital questionnaire (<a href="#fig-moneyfarm" class="quarto-xref">Figure&nbsp;1</a>). The platform translates these responses into a risk assessment and recommends a corresponding investment portfolio. Some providers assign customers to predetermined risk categories, while others offer greater personalisation.</p>
+<p>Risk tolerance, or willingness to accept uncertainty, must be distinguished from risk capacity, or the financial ability to absorb losses. A customer may be comfortable taking significant investment risk while being unable to withstand a drawdown because of near-term expenditure commitments. A suitable investment recommendation must account for both dimensions.</p>
+<p>Moneyfarm provides an example of this process through its digital suitability assessment and managed investment service. Clients can select different management styles and investment themes, with varying levels of human support (<a href="#ref-moneyfarm-service">Moneyfarm, 2026a</a>). Where a platform presents projected portfolio values, these should be understood as conditional expected illustrations.</p>
+<div id="fig-moneyfarm" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-moneyfarm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/Moneyfarm’s questionnaire.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-moneyfarm-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Moneyfarm’s investor profiling questionnaire snippet
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="portfolio-construction-and-ongoing-management" class="level3">
+<h3 class="anchored" data-anchor-id="portfolio-construction-and-ongoing-management">2.2. Portfolio construction and ongoing management</h3>
+<p>Once a portfolio is established, the service monitors its composition and, where appropriate, rebalances the underlying investments. The objective of rebalancing is to restore or adjust the intended asset allocation as markets move or investment policies change. Some platforms provide additional services such as tax-loss harvesting in eligible taxable accounts.</p>
+<div id="Asset_breakdown" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="figures/Asset breakdown.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Asset breakdown and expected performance of Moneyfarm robo-advisor</figcaption>
+</figure>
+</div>
+<p>A simplified representation of the investment process is:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Stage</th>
+<th style="text-align: left;">Function</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Client assessment</td>
+<td style="text-align: left;">Establish objectives, financial circumstances, and risk characteristics</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Portfolio assignment</td>
+<td style="text-align: left;">Translate the suitability assessment into an investment strategy</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Portfolio construction</td>
+<td style="text-align: left;">Select instruments and determine asset weights</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Implementation</td>
+<td style="text-align: left;">Execute orders and arrange custody</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Monitoring</td>
+<td style="text-align: left;">Review portfolio drift, suitability, and relevant client changes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rebalancing</td>
+<td style="text-align: left;">Restore target exposures or implement revised allocations</td>
+</tr>
+</tbody>
+</table>
+<p>For novice investors, delegating these functions can reduce the operational burden of managing a portfolio. The economic attractiveness of doing so depends on the quality of the service relative to its total cost.</p>
+</section>
+</section>
+<section id="academic-review" class="level2">
+<h2 class="anchored" data-anchor-id="academic-review">3. Academic Review</h2>
+<section id="financial-inclusion-and-investor-participation" class="level3">
+<h3 class="anchored" data-anchor-id="financial-inclusion-and-investor-participation">3.1. Financial inclusion and investor participation</h3>
+<p>Algorithmic investment management predates the emergence of consumer-facing robo-advisors. The distinctive development is the delivery of automated investment services to retail customers at relatively low minimum investment levels.</p>
+<p>Hayes (<a href="#ref-hayes">2021</a>) examines how digital investment platforms construct a form of passive investor participation. Instead of selecting securities individually, customers delegate investment decisions to an intermediary whose methodology embeds assumptions about appropriate financial behaviour. Tan (<a href="#ref-tan">2020</a>) similarly identifies a tension between financial inclusion and the reduced involvement of customers in managing their own investments.</p>
+<p>This delegation is also central to the economic proposition of robo-advisory services. Standardised portfolios and automated processes can reduce the marginal cost of serving an additional customer. Nevertheless, extensive standardisation may limit the ability of a platform to accommodate unusual financial circumstances. The challenge is to maintain scalability without sacrificing suitability.</p>
+</section>
+<section id="behavioural-finance-and-investment-discipline" class="level3">
+<h3 class="anchored" data-anchor-id="behavioural-finance-and-investment-discipline">3.2. Behavioural finance and investment discipline</h3>
+<p>Behavioural biases can undermine household investment decisions. Automation has the potential to reduce emotionally motivated portfolio changes and encourage a more systematic investment process.</p>
+<p>D’Acunto, Prabhala, and Rossi (<a href="#ref-dacunto">2019</a>) examine the introduction of a robo-advisory tool and identify changes in portfolio diversification and investor behaviour. Benefits were particularly evident among previously undiversified investors. The authors also document reductions in the disposition effect, trend chasing, and the rank effect. The <em>disposition effect</em> describes investors’ tendency to realise gains more readily than losses; <em>trend chasing</em> involves purchasing investments following recent price appreciation; and the <em>rank effect</em> concerns a disproportionate tendency to sell extreme-performing holdings.</p>
+<p>These findings do not imply that automation eliminates behavioural biases. Previously well-diversified investors responded differently from undiversified investors, including increased trading activity following adoption. Moreover, customers can override a recommendation, redeem investments during a downturn, or provide inaccurate responses to a risk questionnaire.</p>
+<p>The relevant economic question is therefore whether a robo-advisory service improves realised investor outcomes after costs, rather than simply whether it automates investment decisions.</p>
+</section>
+<section id="portfolio-construction-and-algorithmic-transparency" class="level3">
+<h3 class="anchored" data-anchor-id="portfolio-construction-and-algorithmic-transparency">3.3. Portfolio construction and algorithmic transparency</h3>
+<p>Modern Portfolio Theory (MPT) provides an important foundation for robo-advisory portfolio construction. Beketov, Lehmann, and Wittke (<a href="#ref-beketov">2018</a>) examined 219 robo-advisors internationally and identified mean–variance-based approaches as a central methodological framework. Their research also observed an association between more sophisticated methodologies and higher assets under management (AUM), although this does not establish a causal relationship.</p>
+<p>A conventional <em>mean–variance optimisation</em> problem can be expressed as:</p>
+<p><span class="math display">\[
+\max_{\mathbf{w}} \quad \mathbf{w}^{\top}\boldsymbol{\mu} - \frac{\lambda}{2}\mathbf{w}^{\top}\boldsymbol{\Sigma}\mathbf{w}
+\]</span></p>
+<p>subject to</p>
+<p><span class="math display">\[
+\mathbf{1}^{\top}\mathbf{w}=1,\qquad w_i\geq 0.
+\]</span></p>
+<p>Here, <span class="math inline">\(\mathbf{w}\)</span> represents portfolio weights, <span class="math inline">\(\boldsymbol{\mu}\)</span> expected asset returns, <span class="math inline">\(\boldsymbol{\Sigma}\)</span> the covariance matrix, and <span class="math inline">\(\lambda\)</span> a risk-aversion parameter. The long-only and fully invested constraints are illustrative; users may impose additional allocation limits and incorporate transaction costs or other objectives.</p>
+<p>Even when two firms use the same theoretical framework, different estimates of expected returns, correlations, and risk aversion may produce substantially different portfolio weights. Some providers also incorporate macroeconomic information into their allocation process. StashAway, for example, describes its proprietary Economic Regime-based Asset Allocation (ERAA) framework as incorporating economic conditions into portfolio construction (<a href="#ref-stashaway">StashAway</a>).</p>
+<p>Proprietary algorithms can make it difficult to assess the assumptions underlying a recommendation. Complete disclosure of source code is not necessary for meaningful investor protection, but the rationale for the investment strategy, its principal exposures, and the conditions under which it may perform poorly should be understandable.</p>
+</section>
+</section>
+<section id="impact-on-the-financial-services-industry" class="level2">
+<h2 class="anchored" data-anchor-id="impact-on-the-financial-services-industry">4. Impact on the financial services industry</h2>
+<section id="accessibility-and-hybrid-advice" class="level3">
+<h3 class="anchored" data-anchor-id="accessibility-and-hybrid-advice">4.1. Accessibility and hybrid advice</h3>
+<p>Digital distribution enables investment managers to reach customers who may previously have relied on self-directed brokerage accounts or remained outside the investment market. This expands the potential market for managed investment services, although broader accessibility does not by itself establish increased market efficiency or improved household outcomes.</p>
+<p>Hybrid services combine digital portfolio management with access to human professionals. Human interaction can help customers understand investment risk, review changing financial circumstances, and maintain a long-term investment strategy during volatile markets. Depending on the service, the professional may also recommend a different strategy or provide wider financial planning. The scope of this intervention varies considerably between providers.</p>
+<p>The distinction between traditional advice and robo-advice is consequently becoming less clear. Some digital platforms now provide comprehensive wealth management, while incumbent financial institutions increasingly distribute investment services through automated channels.</p>
+</section>
+<section id="conflicts-of-interest-and-regulation" class="level3">
+<h3 class="anchored" data-anchor-id="conflicts-of-interest-and-regulation">4.2. Conflicts of interest and regulation</h3>
+<p>Automation changes the form of agency conflicts rather than removing them. A platform may have an incentive to select affiliated investment funds, allocate assets to revenue-generating cash arrangements, or favour products that improve its own profitability.</p>
+<p>An important example is the SEC’s 2022 enforcement action involving Charles Schwab’s Intelligent Portfolios service. The regulator found that disclosures concerning portfolio cash allocations did not adequately reflect their economic consequences for customers or the provider’s incentives. Three subsidiaries agreed to a settlement of approximately $187 million (<a href="#ref-sec-2022">SEC, 2022</a>). Cash can serve a legitimate portfolio management function; the issue in this case concerned the incentives and disclosures surrounding its allocation.</p>
+<p>In the UK, FCA Handbook COBS makes clear that firms providing automated or semi-automated investment advice or portfolio management remain responsible for suitability assessments within the scope of the rule (<a href="#ref-fca">FCA, 2026</a>). In the US, the SEC has also issued guidance concerning the obligations of registered investment advisers using digital advisory models (<a href="#ref-sec-2017">SEC, 2017</a>).</p>
+</section>
+<section id="market-infrastructure-and-operational-risk" class="level3">
+<h3 class="anchored" data-anchor-id="market-infrastructure-and-operational-risk">4.3. Market infrastructure and operational risk</h3>
+<p>Robo-advisors continue to rely on established financial market infrastructure, including trading venues, brokers, custodians, and settlement systems. Customer assets may be held through affiliated or independent custodians, often using nominee or omnibus arrangements. The precise ownership and protection arrangements depend on the jurisdiction and account structure.</p>
+<p>Segregation of client assets and applicable investor compensation arrangements address certain intermediary failures; they do not protect investors against ordinary market losses. Digital platforms also introduce operational dependencies, including software reliability, cybersecurity, and the continuity of outsourced services.</p>
+</section>
+</section>
+<section id="market-insights" class="level2">
+<h2 class="anchored" data-anchor-id="market-insights">5. Market insights</h2>
+<section id="industry-structure-and-consolidation" class="level3">
+<h3 class="anchored" data-anchor-id="industry-structure-and-consolidation">5.1. Industry structure and consolidation</h3>
+<p>The industry’s development illustrates the interaction between financial technology firms and established financial institutions. Incumbents possess existing customer relationships and distribution networks, while specialist digital firms can differentiate themselves through the quality of their technology and customer experience.</p>
+<p>The acquisition of Personal Capital by Empower in 2020 illustrates the integration of digital investment technology with broader financial planning services (<a href="#ref-empower-acquisition">Empower, 2020</a>). In the UK, JPMorgan Chase acquired Nutmeg in 2021 and subsequently introduced the J.P. Morgan Personal Investing brand in November 2025 (<a href="#ref-jpm-brand">J.P. Morgan Personal Investing, 2025</a>). These developments suggest that robo-advisory technology can function both as an independent business model and as a distribution channel within a larger financial institution.</p>
+</section>
+<section id="selected-us-and-uk-providers" class="level3">
+<h3 class="anchored" data-anchor-id="selected-us-and-uk-providers">5.2. Selected US and UK providers</h3>
+<p>Table 1 compares four services with different customer segments and pricing arrangements. The comparison describes selected investment products.</p>
+<p><strong>Table 1. Selected robo-advisory and digital wealth management services (December 2026)</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Provider</th>
+<th style="text-align: left;">Market</th>
+<th style="text-align: left;">Selected service and customer segment</th>
+<th style="text-align: left;">Minimum / qualifying balance</th>
+<th style="text-align: left;">Selected advisory or platform charges</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Betterment</td>
+<td style="text-align: left;">US</td>
+<td style="text-align: left;">Digital portfolio management; automated rebalancing, and eligible tax tools</td>
+<td style="text-align: left;">No minimum balance for standard digital investing; $24,000 balance or $200 monthly recurring deposits qualifies for percentage pricing</td>
+<td style="text-align: left;">$5/month or 0.25% annually under qualifying conditions; higher-balance discounts apply</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Empower (formerly Personal Capital)</td>
+<td style="text-align: left;">US</td>
+<td style="text-align: left;">Personal Strategy; hybrid wealth management</td>
+<td style="text-align: left;">$100,000</td>
+<td style="text-align: left;">0.89% annually for investment services and wealth management below $1 million; other tiers apply</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Moneyfarm</td>
+<td style="text-align: left;">UK</td>
+<td style="text-align: left;">Managed portfolios, including active and fixed-allocation styles; tiered human support</td>
+<td style="text-align: left;">Product-dependent</td>
+<td style="text-align: left;">At £20,000, the active pricing example shows 0.70% platform and management charges, with estimated total costs up to 0.91%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">J.P. Morgan Personal Investing (formerly Nutmeg)</td>
+<td style="text-align: left;">UK</td>
+<td style="text-align: left;">Fully managed, fixed allocation, and other investment styles</td>
+<td style="text-align: left;">£500 for standard managed ISA, GIA, or pension</td>
+<td style="text-align: left;">Fully managed: 0.75% on the first £100,000 and 0.35% on the portion above; underlying costs additional</td>
+</tr>
+</tbody>
+</table>
+<p><em>Sources: <a href="#ref-betterment">Betterment, 2026</a>; <a href="#ref-empower-pricing">Empower, 2026</a>; <a href="#ref-moneyfarm-pricing">Moneyfarm, 2026b</a>; <a href="#ref-jpm-fees">J.P. Morgan Personal Investing, 2026a</a>, <a href="#ref-jpm-minimum">2026b</a>. Prices and eligibility conditions can change. The providers serve different markets and the charges are not directly comparable without accounting for product scope and underlying costs.</em></p>
+</section>
+<section id="business-model-economics" class="level3">
+<h3 class="anchored" data-anchor-id="business-model-economics">5.3. Business model economics</h3>
+<p>Asset-based fees create a direct relationship between managed assets and provider revenue. In a simplified model, annual advisory revenue is <span class="math inline">\(R=fA\)</span>, where <span class="math inline">\(A\)</span> represents average AUM and <span class="math inline">\(f\)</span> the effective annual fee rate. At a fee of 0.25%, an account with $10,000 in assets generates $25 of annual advisory revenue before operating costs.</p>
+<p>Fixed subscription fees can improve the economics of servicing small accounts, but they also increase the effective percentage cost borne by those customers. Hybrid models can generate higher revenue per customer through more comprehensive services, at the expense of additional personnel and operating costs. Scale, customer acquisition costs, retention, and average account size are therefore important determinants of commercial viability.</p>
+</section>
+</section>
+<section id="empirical-evidence-on-portfolio-recommendations" class="level2">
+<h2 class="anchored" data-anchor-id="empirical-evidence-on-portfolio-recommendations">6. Empirical evidence on portfolio recommendations</h2>
+<section id="cross-provider-allocation-differences" class="level3">
+<h3 class="anchored" data-anchor-id="cross-provider-allocation-differences">6.1. Cross-provider allocation differences</h3>
+<p>Torno and Schildmann (<a href="#ref-torno">2020</a>) examined 36 robo-advisors using six hypothetical customer profiles, generating 216 portfolio recommendations (<span class="citation" data-cites="investor-profile">@investor-profile</span>). The profiles differed in risk appetite and investment horizon. The study found that recommended allocations responded to risk preferences, but the separation between portfolios for different investment horizons was less pronounced. Some short-horizon recommendations retained substantial equity exposures.</p>
+<div id="investor-profile" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="figures/investor profile.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Six types of investor profile used by Torno and Schildmann (<a href="#ref-torno">2020</a>)</figcaption>
+</figure>
+</div>
+<p>The dispersion in asset allocation across providers illustrates how the translation of client characteristics into portfolio weights depends on the design of the advisory process. It does not establish that one allocation is necessarily inefficient: the appropriate portfolio also depends on its investment universe, constraints, risk assumptions, and the customer’s wider financial position.</p>
+<p>Scherer and Lehner (<a href="#ref-scherer">2023</a>) extend this line of the theory through a study of 16 German robo-advisors and approximately 243,000 combinations of client characteristics and portfolio recommendations. They find limited individualisation, particularly with respect to financial exposures outside the managed portfolio and the characteristics of human capital.</p>
+<p>Together, these studies highlight the difference between diversified portfolio construction and comprehensive household-level suitability. Owning more securities, or using more than one robo-advisor, does not necessarily resolve the latter problem.</p>
+</section>
+<section id="implications-for-comparative-assessment" class="level3">
+<h3 class="anchored" data-anchor-id="implications-for-comparative-assessment">6.2. Implications for comparative assessment</h3>
+<p>Comparing the historical performance of two portfolios described as ‘moderate risk’ may be misleading when their equity allocation, currency exposure, or interest-rate sensitivity differ. Comparative analysis should consider net returns alongside volatility, drawdown, underlying exposures, and the suitability of the assigned portfolio for its intended horizon. Portfolio risk labels should not be treated as standardised across providers.</p>
+</section>
+</section>
+<section id="quantitative-case-study-the-economic-value-of-automation" class="level2">
+<h2 class="anchored" data-anchor-id="quantitative-case-study-the-economic-value-of-automation">7. Quantitative case study: the economic value of automation</h2>
+<section id="effective-fees-and-the-accessibility-paradox" class="level3">
+<h3 class="anchored" data-anchor-id="effective-fees-and-the-accessibility-paradox">7.1. Effective fees and the accessibility paradox</h3>
+<p>A fixed subscription charge can make the nominal price of a robo-advisory service appear low while imposing a relatively high cost on small accounts. Using Betterment’s published standard digital pricing as an example, the annualised advisory charge for a constant balance <span class="math inline">\(A\)</span> is</p>
+<p><span class="math display">\[
+f_{\mathrm{eff}}(A)=\begin{cases}
+60/A, &amp; A&lt;24{,}000 \text{ and monthly qualifying deposits}&lt;200,\\
+0.0025, &amp; \text{otherwise, within the standard pricing tier.}
+\end{cases}
+\]</span></p>
+<p>The model excludes underlying investment expenses and assumes that the account does not qualify through another eligible balance or promotional arrangement. The following values are snapshots, not forecasts of fees on a growing account.</p>
+<p><strong>Table 2. Effective annual digital advisory fee at selected balances</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Constant account balance</th>
+<th style="text-align: right;">Annual fee without qualifying recurring deposits</th>
+<th style="text-align: right;">Effective annual fee</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">$1,000</td>
+<td style="text-align: right;">$60</td>
+<td style="text-align: right;">6.00%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$5,000</td>
+<td style="text-align: right;">$60</td>
+<td style="text-align: right;">1.20%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$10,000</td>
+<td style="text-align: right;">$60</td>
+<td style="text-align: right;">0.60%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">$20,000</td>
+<td style="text-align: right;">$60</td>
+<td style="text-align: right;">0.30%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">$24,000</td>
+<td style="text-align: right;">$60</td>
+<td style="text-align: right;">0.25%</td>
+</tr>
+</tbody>
+</table>
+<pre><code>*Source: author's calculations using [Betterment's published pricing](#ref-betterment).*</code></pre>
+<p>The flat fee is equivalent to the percentage fee at $24,000. Below this threshold, customers without qualifying deposits pay a higher effective rate. This demonstrates a tension between commercial sustainability and the objective of offering inexpensive investment management to customers with limited capital.</p>
+</section>
+<section id="long-term-fee-drag" class="level3">
+<h3 class="anchored" data-anchor-id="long-term-fee-drag">7.2. Long-term fee drag</h3>
+<p>Consider an illustrative UK investor with an initial investment of £20,000, no additional contributions, and a constant gross annual return of 6%. To isolate fee effects, four hypothetical cost structures are evaluated against identical gross investment performance.</p>
+<p>Terminal wealth is approximated by</p>
+<p><span class="math display">\[
+V_T=V_0(1+r-c)^T,
+\]</span></p>
+<p>where <span class="math inline">\(r\)</span> is the annual gross return and <span class="math inline">\(c\)</span> is the constant annual all-in cost as a proportion of assets. The additive fee convention is a simplifying approximation to actual daily or periodic charging practices.</p>
+<p><strong>Table 3. Terminal wealth under alternative annual cost assumptions</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Annual all-in cost</th>
+<th style="text-align: right;">10 years</th>
+<th style="text-align: right;">20 years</th>
+<th style="text-align: right;">30 years</th>
+<th style="text-align: right;">30-year shortfall vs.&nbsp;0.20%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0.20%</td>
+<td style="text-align: right;">£35,147</td>
+<td style="text-align: right;">£61,765</td>
+<td style="text-align: right;">£108,543</td>
+<td style="text-align: right;">£0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.45%</td>
+<td style="text-align: right;">£34,325</td>
+<td style="text-align: right;">£58,911</td>
+<td style="text-align: right;">£101,106</td>
+<td style="text-align: right;">£7,437</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0.95%</td>
+<td style="text-align: right;">£32,733</td>
+<td style="text-align: right;">£53,574</td>
+<td style="text-align: right;">£87,682</td>
+<td style="text-align: right;">£20,861</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1.30%</td>
+<td style="text-align: right;">£31,659</td>
+<td style="text-align: right;">£50,115</td>
+<td style="text-align: right;">£79,329</td>
+<td style="text-align: right;">£29,214</td>
+</tr>
+</tbody>
+</table>
+<p>An annual cost difference of 75 basis points between the 0.20% and 0.95% scenarios reduces terminal wealth by approximately £20,900 over 30 years. This illustrates the compounding opportunity cost of fees rather than an argument that the least expensive service is necessarily the most suitable.</p>
+</section>
+<section id="break-even-behavioural-and-service-benefits" class="level3">
+<h3 class="anchored" data-anchor-id="break-even-behavioural-and-service-benefits">7.3. Break-even behavioural and service benefits</h3>
+<p>The additional cost of a managed investment service may be justified if it improves investment implementation or reduces costly investor errors. Let <span class="math inline">\(b\)</span> represent the annual gross-return-equivalent benefit of automation relative to a self-managed portfolio. Under the simplified model above, the managed service breaks even when</p>
+<p><span class="math display">\[
+1+r+b-c_{RA}=1+r-c_{DIY},
+\]</span></p>
+<p>which implies</p>
+<p><span class="math display">\[
+b^*=c_{RA}-c_{DIY}.
+\]</span></p>
+<p>For example, relative to a self-managed portfolio costing 0.20% annually, an automated service costing 0.95% requires an annual benefit equivalent to 75 basis points to produce the same terminal wealth, assuming identical underlying risk exposures. A service costing 0.45% has a corresponding hurdle of 25 basis points.</p>
+<p>The benefits could arise through improved diversification, reduced trading errors, or more efficient implementation. Access to human advice and time savings may also have value independently of measured portfolio returns.</p>
+</section>
+</section>
+<section id="limitations-and-risks-of-robo-advisory-services" class="level2">
+<h2 class="anchored" data-anchor-id="limitations-and-risks-of-robo-advisory-services">8. Limitations and risks of robo-advisory services</h2>
+<section id="investor-profiling-and-changing-circumstances" class="level3">
+<h3 class="anchored" data-anchor-id="investor-profiling-and-changing-circumstances">8.1. Investor profiling and changing circumstances</h3>
+<p>The profile-matching approach may struggle to capture the evolving financial circumstances of households. Employment risk, liabilities, near-term expenditure commitments, and assets held outside the platform can affect an individual’s capacity to bear portfolio losses.</p>
+<p>With appropriate consent and privacy safeguards, information on savings and expenditure could complement questionnaire responses. Such data may improve the assessment of liquidity needs and financial capacity, but spending patterns alone cannot reliably establish an individual’s willingness to accept investment risk.</p>
+</section>
+<section id="financial-literacy-and-digital-inclusion" class="level3">
+<h3 class="anchored" data-anchor-id="financial-literacy-and-digital-inclusion">8.2. Financial literacy and digital inclusion</h3>
+<p>The accessibility of automated investing does not necessarily improve financial literacy. Delegating portfolio decisions can reduce the incentive for an investor to understand the underlying assets or the nature of market risk. Tan (<a href="#ref-tan">2020</a>) identifies this tension in the context of Singapore’s robo-advisory industry.</p>
+<p>Digital interfaces may also create barriers for customers who are less comfortable using technology. Educational resources and accessible human support can complement automation without requiring every customer to become an active portfolio manager.</p>
+</section>
+<section id="market-and-currency-risk" class="level3">
+<h3 class="anchored" data-anchor-id="market-and-currency-risk">8.3. Market and currency risk</h3>
+<p>Robo-advised portfolios remain exposed to systematic market risk. International investments may also create currency exposures that affect returns in the investor’s home currency. The currency in which an ETF is traded does not necessarily determine its underlying economic currency exposure.</p>
+<p>Historical correlations may change during periods of market stress, creating a risk that diversification benefits weaken when they are most needed. The extent of these risks depends on the asset allocation and any hedging policy adopted by the provider, rather than on whether portfolio management is automated.</p>
+</section>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">9. Conclusion</h2>
+<p>Robo-advisors represent an important development in the distribution of investment management services. They can reduce the operational complexity of investing and offer diversified managed portfolios to customers who may not have access to comprehensive traditional financial advice. Empirical research also suggests that automation can improve certain aspects of investment behaviour.</p>
+<p>Their value, however, is not determined by automation alone. Differences in risk assessment and portfolio construction can produce materially different outcomes for customers with apparently similar characteristics. Fee structures, conflicts of interest, and the quality of the suitability process remain central considerations. The numerical case study further demonstrates that low headline fees do not necessarily translate into low effective costs, particularly for small investment balances.</p>
+<p>The industry’s consolidation and the development of hybrid services indicate that digital technology and human financial advice are not necessarily substitutes. A significant opportunity lies in combining scalable investment management with appropriate personalisation and transparent economic incentives.</p>
+<p>Further research could evaluate the consistency of contemporary portfolio recommendations using standardised investor profiles across global providers. Comparing underlying exposures and risk-adjusted net performance, while controlling for investment horizon and fee structure, would provide a more direct assessment of the economic value of current robo-advisory services.</p>
+<hr>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ul>
+<li><span id="ref-beketov"></span> Beketov, M., Lehmann, K., and Wittke, M. (2018). ‘Robo Advisors: quantitative methods inside the robots’. <em>Journal of Asset Management</em>, 19, pp.&nbsp;363–370. <a href="https://doi.org/10.1057/s41260-018-0092-9">DOI</a>.</li>
+<li><span id="ref-betterment"></span> Betterment (2026). <em>Pricing and fee disclosure</em>. <a href="https://www.betterment.com/pricing">Pricing</a>.</li>
+<li><span id="ref-dacunto"></span> D’Acunto, F., Prabhala, N., and Rossi, A.G. (2019). ‘The Promises and Pitfalls of Robo-Advising’. <em>Review of Financial Studies</em>, 32(5), pp.&nbsp;1983–2020. <a href="https://doi.org/10.1093/rfs/hhz014">DOI</a>.</li>
+<li><span id="ref-empower-acquisition"></span> Empower (2020). <em>Empower Retirement closes acquisition of Personal Capital</em>. 18 August. <a href="https://www.empower.com/press-center/empower-retirement-completes-personal-capital-acquisition">Available online</a>.</li>
+<li><span id="ref-empower-pricing"></span> Empower (2026). <em>Personal Strategy</em>. <a href="https://www.empower.com/products-solutions/personal-strategy">Available online</a>.</li>
+<li><span id="ref-fca"></span> Financial Conduct Authority (FCA) (2026). <em>COBS 9A.2: Assessing suitability: the obligations</em>. <a href="https://handbook.fca.org.uk/handbook/cobs9a/cobs9as2">FCA Handbook</a>.</li>
+<li><span id="ref-hayes"></span> Hayes, A.S. (2021). ‘The active construction of passive investors: roboadvisors and algorithmic “low-finance”’. <em>Socio-Economic Review</em>, 19(1), pp.&nbsp;83–110. <a href="https://doi.org/10.1093/ser/mwz046">DOI</a>.</li>
+<li><span id="ref-jpm-brand"></span> J.P. Morgan Personal Investing (2025). <em>Introducing J.P. Morgan Personal Investing</em>. <a href="https://www.personalinvesting.jpmorgan.com/insights/introducing-jpmorgan-personal-investing">Available online</a>.</li>
+<li><span id="ref-jpm-fees"></span> J.P. Morgan Personal Investing (2026a). <em>Our fees</em>. <a href="https://www.personalinvesting.jpmorgan.com/about/our-fee">Available online</a>.</li>
+<li><span id="ref-jpm-minimum"></span> J.P. Morgan Personal Investing (2026b). <em>Frequently asked questions</em>. <a href="https://www.personalinvesting.jpmorgan.com/faq/">Available online</a>.</li>
+<li><span id="ref-moneyfarm-service"></span> Moneyfarm (2026a). <em>Our service</em>. <a href="https://www.moneyfarm.com/uk/our-service/">Available online</a>.</li>
+<li><span id="ref-moneyfarm-pricing"></span> Moneyfarm (2026b). <em>Pricing: fee and benefits</em>. <a href="https://www.moneyfarm.com/uk/pricing/">Available online</a>.</li>
+<li><span id="ref-morningstar-us"></span> Morningstar (2026a). <em>Why Bonds Are a Bright Spot for Actively Managed Funds</em>. <a href="https://www.morningstar.com/funds/bright-spot-actively-managed-funds-amid-dire-picture">Available online</a>.</li>
+<li><span id="ref-morningstar-europe"></span> Morningstar (2026b). <em>Europe ETF Flows: What’s Happening in 2026?</em> <a href="https://www.morningstar.com/en-us/business/insights/blog/european-asset-flows">Available online</a>.</li>
+<li><span id="ref-scherer"></span> Scherer, B., and Lehner, S. (2023). ‘Trust me, I am a Robo-advisor’. <em>Journal of Asset Management</em>, 24, pp.&nbsp;85–96. <a href="https://doi.org/10.1057/s41260-022-00284-y">DOI</a>.</li>
+<li><span id="ref-sec-2017"></span> Securities and Exchange Commission (SEC) (2017). <em>SEC Staff Issues Guidance Update and Investor Bulletin on Robo-Advisers</em>. 23 February. <a href="https://www.sec.gov/newsroom/press-releases/2017-52">Available online</a>.</li>
+<li><span id="ref-sec-2022"></span> Securities and Exchange Commission (SEC) (2022). <em>Schwab Subsidiaries Misled Robo-Adviser Clients about Absence of Hidden Fees</em>. 13 June. <a href="https://www.sec.gov/newsroom/press-releases/2022-104">Available online</a>.</li>
+<li><span id="ref-stashaway"></span> StashAway. <em>Our Dynamic Asset Allocation Method</em>. <a href="https://www.stashaway.sg/stashaways-asset-allocation-framework">Available online</a>.</li>
+<li><span id="ref-tan"></span> Tan, G.K.S. (2020). ‘Robo-advisors and the financialization of lay investors’. <em>Geoforum</em>, 117, pp.&nbsp;46–60. <a href="https://doi.org/10.1016/j.geoforum.2020.09.004">DOI</a>.</li>
+<li><span id="ref-torno"></span> Torno, A., and Schildmann, S. (2020). ‘What Do Robo-Advisors Recommend? An Analysis of Portfolio Structure, Performance and Risk’. In Clapham, B., and Koch, J.-A. (eds), <em>Enterprise Applications, Markets and Services in the Finance Industry</em>. Lecture Notes in Business Information Processing, 401, pp.&nbsp;92–108. Springer. <a href="https://doi.org/10.1007/978-3-030-64466-6_6">DOI</a>.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/amirjavanx\.github\.io");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
