@@ -614,30 +614,72 @@ document.addEventListener("DOMContentLoaded", async () => {
 
             metadata.textContent = "";
 
-            if (data.generated_at) {
+            const items = [
+                ...data.holdings,
+                ...data.watchlist
+            ];
 
-                const timestamp = new Date(
-                    data.generated_at
+            const timestamps = items
+                .filter(item => item.quote_timestamp)
+                .map(item =>
+                    new Date(item.quote_timestamp)
+                )
+                .filter(timestamp =>
+                    Number.isFinite(timestamp.getTime())
                 );
 
-                if (Number.isFinite(timestamp.getTime())) {
+            function formatTimestamp(timestamp) {
 
-                    const formatted = timestamp.toLocaleString(
-                        "en-GB",
-                        {
-                            day: "2-digit",
-                            month: "short",
-                            year: "numeric",
-                            hour: "2-digit",
-                            minute: "2-digit",
-                            hour12: false,
-                            timeZone: "UTC"
-                        }
+                return timestamp.toLocaleString(
+                    "en-GB",
+                    {
+                        day: "2-digit",
+                        month: "short",
+                        year: "numeric",
+                        hour: "2-digit",
+                        minute: "2-digit",
+                        hour12: false,
+                        timeZone: "UTC"
+                    }
+                ) + " UTC";
+            }
+
+            if (timestamps.length) {
+
+                const latest = new Date(
+                    Math.max(
+                        ...timestamps.map(
+                            timestamp => timestamp.getTime()
+                        )
+                    )
+                );
+
+                metadata.textContent =
+                    "Latest quote: "
+                    + formatTimestamp(latest);
+
+                if (data.generated_at) {
+
+                    const generated = new Date(
+                        data.generated_at
                     );
 
-                    metadata.textContent =
-                        "Snapshot: " + formatted + " UTC";
+                    if (
+                        Number.isFinite(
+                            generated.getTime()
+                        )
+                    ) {
+
+                        metadata.title =
+                            "Snapshot prepared: "
+                            + formatTimestamp(generated);
+                    }
                 }
+
+            } else {
+
+                metadata.textContent =
+                    "Market observations unavailable";
             }
         }
 

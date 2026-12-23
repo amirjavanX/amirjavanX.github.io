@@ -2326,3 +2326,81 @@ main.content .swot-card li {
 @media (max-width: 768px) {
     .swot-grid { grid-template-columns: 1fr; }
 }
+
+/* Website beta edition */
+
+.navbar-brand::after {
+    content: "BETA";
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 9px;
+    padding: 2px 5px;
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 3px;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    line-height: 1.2;
+
+    color: #E2E8F0;
+}
+
+.website-last-updated {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    padding-top: 10px;
+
+    border-top: 1px solid #DCE2E8;
+
+    font-size: 12px;
+    font-weight: 400;
+    color: #52677D;
+    text-align: right;
+    line-height: 1.4;
+}
+
+/* Research publication category tags */
+
+.quarto-post .listing-category,
+.quarto-title .quarto-category,
+#title-block-header .quarto-category {
+    display: inline-block;
+
+    background: #E7EEF3 !important;
+    border: 1px solid #B9CBD7 !important;
+    border-radius: 3px !important;
+
+    color: #234C65 !important;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.25px;
+
+    padding: 3px 7px;
+    margin-right: 4px;
+    margin-bottom: 4px;
+
+    line-height: 1.4;
+    text-decoration: none;
+
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
+}
+
+.quarto-post .listing-category:hover,
+.quarto-title .quarto-category:hover,
+#title-block-header .quarto-category:hover {
+    background: #286C80 !important;
+    border-color: #286C80 !important;
+    color: #FFFFFF !important;
+}
+
+.quarto-post .listing-category a,
+.quarto-title .quarto-category a {
+    color: inherit !important;
+    text-decoration: none;
+}
