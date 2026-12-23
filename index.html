@@ -210,37 +210,19 @@ window.Quarto = {
 </header>
 
 
+<div class="homepage-marker"></div>
+
 <div id="market-ticker-meta" class="market-ticker-meta"></div>
+
 <div id="market-ticker" class="market-strip">
-    Loading model portfolio...
+    Loading market observations...
 </div>
-
-<script src="assets/js/public-portfolio-data.js" defer=""></script>
-<script src="assets/js/public-market-ticker.js" defer=""></script>
-
-<div class="home-hero home-grid">
-<div class="home-main">
-<div class="hero-title">
-<p>Independent research. Informed perspectives.</p>
-</div>
-<div class="hero-description">
-<p>Investment research with a focus on asset valuation, portfolio management and global capital markets.</p>
-</div>
-</div>
-<div class="home-profile">
-<div class="profile-name">
-<p>Amir Javan</p>
-</div>
-<p>MSc Sustainable Finance &amp; FinTech<br>
-Distinction · CFA Level I passed</p>
-<p>Research interests: asset pricing, portfolio construction, private markets and sustainable finance.</p>
-<p><a href="./about.html">About</a> · <a href="./cv.html">CV</a></p>
-</div>
-</div>
-<div class="editorial-section">
-<div class="section-label">
-<p>Latest Publications</p>
-</div>
+<div class="homepage-research-grid">
+<div class="homepage-publications">
+<section id="latest-publications" class="level2 homepage-section-heading">
+<h2 class="anchored" data-anchor-id="latest-publications">Latest publications</h2>
+<p><a href="./research.html">View all research</a></p>
+</section>
 <div id="listing-latest-publications" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="UG9ydGZvbGlvJTIwTWFuYWdlbWVudCUyQ0ZpblRlY2glMkNXZWFsdGglMjBNYW5hZ2VtZW50" data-listing-date-sort="1797984000000" data-listing-file-modified-sort="1798026936705" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3535">
@@ -332,27 +314,72 @@ Distinction · CFA Level I passed</p>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-<p><a href="./research.html">Explore research</a> · <a href="./insights.html">Explore insights</a></p>
 </div>
-<div class="editorial-section">
-<div class="section-label">
-<p>Explore by Topic</p>
+<div class="homepage-portfolio">
+<section id="model-portfolio" class="level2 homepage-section-heading">
+<h2 class="anchored" data-anchor-id="model-portfolio">Model portfolio</h2>
+</section>
+<div id="homepage-portfolio-summary">
+
+    <div class="homepage-portfolio-card">
+
+        <nav class="homepage-portfolio-tabs" aria-label="Portfolio summary">
+
+            <button type="button" data-summary-tab="performance" aria-pressed="true" class="active">
+                Performance
+            </button>
+
+            <button type="button" data-summary-tab="analytics" aria-pressed="false">
+                Analytics
+            </button>
+
+            <button type="button" data-summary-tab="holdings" aria-pressed="false">
+                Holdings
+            </button>
+
+        </nav>
+
+        <div id="homepage-portfolio-date" class="homepage-portfolio-date">
+        </div>
+
+        <div id="homepage-portfolio-content" aria-live="polite">
+
+            Loading verified portfolio data...
+
+        </div>
+
+        <div class="homepage-portfolio-footer">
+            <a href="portfolio.html">
+                Full portfolio analysis →
+            </a>
+        </div>
+
+    </div>
+
+    <div class="homepage-portfolio-basis">
+        Hypothetical model portfolio
+    </div>
+
 </div>
-<div class="topic-grid">
-<p><a href="./research.html#category=Equities" class="topic-card">Equities</a></p>
-<p><a href="./research.html#category=Fixed Income" class="topic-card">Fixed Income</a></p>
-<p><a href="./research.html#category=Private Equity" class="topic-card">Private Equity</a></p>
-<p><a href="./research.html#category=Private Credit" class="topic-card">Private Credit</a></p>
-<p><a href="./research.html#category=Quantitative Finance" class="topic-card">Quantitative Finance</a></p>
-<p><a href="./research.html#category=Derivatives" class="topic-card">Derivatives</a></p>
-<p><a href="./research.html#category=Portfolio Management" class="topic-card">Portfolio Management</a></p>
-<p><a href="./research.html#category=Sustainable Finance" class="topic-card">Sustainable Finance</a></p>
-<p><a href="./insights.html#category=Macro %26 Markets" class="topic-card">Macro &amp; Markets</a></p>
+</div>
+</div>
+<div class="homepage-author">
+<div class="homepage-author-details">
+<p><strong>Amir Javan</strong></p>
+<p>MSc Sustainable Finance &amp; FinTech · Distinction · CFA Level I passed</p>
+</div>
+<div class="homepage-author-links">
+<p><a href="./about.html">About</a> · <a href="./cv.html">CV</a></p>
 </div>
 </div>
 <div class="website-last-updated">
-<pre><code>Website last updated: 23 December 2026</code></pre>
+    Website last updated: 23 December 2026
 </div>
+
+<script src="assets/vendor/plotly.min.js" defer=""></script>
+<script src="assets/js/public-portfolio-data.js" defer=""></script>
+<script src="assets/js/public-market-ticker.js" defer=""></script>
+<script src="assets/js/homepage-portfolio-summary.js" defer=""></script>
 
 
 

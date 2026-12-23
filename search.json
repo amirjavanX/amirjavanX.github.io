@@ -91,11 +91,18 @@
     "text": "Methodology and disclosures\nPortfolio and benchmark values are indexed to 100 at inception. The first completed daily valuation incorporates inception-day performance. Portfolio performance is calculated from historical net asset values, incorporating modelled transaction costs, corporate actions and currency conversion.\nThe benchmark is a gross total-return proxy constructed from regular-session closing prices and distributions. Distributions are assumed to be reinvested at the closing price on the ex-dividend date.\nRisk statistics and factor exposures are estimated subject to sufficient historical observations. Factor regressions use Newey-West heteroskedasticity and autocorrelation consistent standard errors. Intraday valuations and allocation weights are indicative and may differ from completed daily valuations."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
+    "objectID": "index.html#latest-publications",
+    "href": "index.html#latest-publications",
     "title": "Research & Insights",
-    "section": "",
-    "text": "Loading model portfolio...\n\n\n\n\n\n\n\n\nIndependent research. Informed perspectives.\n\n\nInvestment research with a focus on asset valuation, portfolio management and global capital markets.\n\n\n\n\nAmir Javan\n\nMSc Sustainable Finance & FinTech\nDistinction · CFA Level I passed\nResearch interests: asset pricing, portfolio construction, private markets and sustainable finance.\nAbout · CV\n\n\n\n\nLatest Publications\n\n\n\n\n\n\nRevolutionising Finance: Robo-Advisors\n\n\n\nPortfolio Management\n\nFinTech\n\nWealth Management\n\n\n\n\nAn assessment of robo-advisory business models, investor behaviour, portfolio construction, and the economics of automated investment management.\n\n\n\n\n\n\n23 Dec 2026\n\n\n\n\n\n\n\nBeyond Underwriting Fees: The Economics and Valuation of Over-Allotment Options in Mega-IPOs\n\n\n\nEquities\n\nDerivatives\n\nFinancial Modelling\n\nMacro & Markets\n\n\n\n\nA comparative analysis of SpaceX and Anthropic, extending established over-allotment valuation frameworks to zero-commission underwriting contracts.\n\n\n\n\n\n\n19 Dec 2026\n\n\n\n\n\n\n\nTin Can: From Hardware Sales to Recurring Network Economics\n\n\n\nStartups\n\nFinancial Modelling\n\nMonte Carlo\n\n\n\n\nAn assessment of Tin Can’s hardware business and the long-term potential of its subscription network (+ An exercise in quantitative modelling under uncertainty)\n\n\n\n\n\n\n18 Dec 2026\n\n\n\n\n\nNo matching items\n\nExplore research · Explore insights\n\n\n\nExplore by Topic\n\n\nEquities\nFixed Income\nPrivate Equity\nPrivate Credit\nQuantitative Finance\nDerivatives\nPortfolio Management\nSustainable Finance\nMacro & Markets\n\n\n\nWebsite last updated: 23 December 2026"
+    "section": "Latest publications",
+    "text": "Latest publications\nView all research"
+  },
+  {
+    "objectID": "index.html#model-portfolio",
+    "href": "index.html#model-portfolio",
+    "title": "Research & Insights",
+    "section": "Model portfolio",
+    "text": "Model portfolio"
   },
   {
     "objectID": "about.html",

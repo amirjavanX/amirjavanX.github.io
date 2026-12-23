@@ -2404,3 +2404,694 @@ main.content .swot-card li {
     color: inherit !important;
     text-decoration: none;
 }
+
+/* =========================================================
+   HOMEPAGE RESEARCH AND PORTFOLIO WORKSPACE
+   ========================================================= */
+
+
+/* Remove the redundant homepage title */
+
+main:has(.homepage-marker) #title-block-header {
+    display: none !important;
+}
+
+main:has(.homepage-marker) {
+    padding-top: 10px;
+}
+
+.homepage-marker {
+    display: none;
+}
+
+
+/* Main 70/30 homepage structure */
+
+.homepage-research-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 7fr)
+        minmax(0, 3fr);
+
+    align-items: start;
+
+    gap: 26px;
+
+    margin-top: 18px;
+    margin-bottom: 20px;
+}
+
+.homepage-publications,
+.homepage-portfolio {
+    min-width: 0;
+}
+
+
+/* Section headings */
+
+.homepage-section-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding-bottom: 7px;
+    margin-bottom: 12px;
+
+    border-bottom: 1px solid #142B45;
+}
+
+main.content .homepage-section-heading h2 {
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.3;
+
+    color: #142B45;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.homepage-section-heading p {
+    margin: 0;
+}
+
+.homepage-section-heading a {
+    font-size: 12px;
+    color: #286C80;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+
+/* Homepage publication listing */
+
+.homepage-publications #latest-publications {
+    margin: 0;
+    padding: 0;
+}
+
+.homepage-publications
+#latest-publications
+.quarto-post {
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 4px;
+
+    padding: 12px 0 16px;
+    margin: 0;
+
+    border-bottom: 1px solid #DCE2E8;
+}
+
+.homepage-publications
+#latest-publications
+.quarto-post:first-child {
+    padding-top: 2px;
+}
+
+.homepage-publications
+#latest-publications
+.quarto-post > .metadata {
+
+    order: -1;
+
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+
+    flex: 0 0 auto;
+
+    padding: 0;
+    margin: 0;
+
+    text-align: left;
+}
+
+.homepage-publications
+#latest-publications
+.quarto-post > .body {
+
+    width: 100%;
+    max-width: none;
+
+    flex: 1 1 auto;
+
+    padding: 0;
+    margin: 0;
+}
+
+.homepage-publications
+#latest-publications
+.quarto-post > .thumbnail {
+    display: none;
+}
+
+.homepage-publications
+#latest-publications
+.listing-date {
+
+    font-size: 11px;
+    font-weight: 500;
+
+    color: #64748B;
+
+    text-transform: uppercase;
+    letter-spacing: 0.35px;
+}
+
+.homepage-publications
+#latest-publications
+.listing-title {
+
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.3;
+
+    margin: 2px 0 7px;
+
+    color: #142B45;
+}
+
+.homepage-publications
+#latest-publications
+.listing-title a {
+
+    color: #142B45;
+    text-decoration: none;
+}
+
+.homepage-publications
+#latest-publications
+.listing-title a:hover {
+
+    color: #286C80;
+    text-decoration: underline;
+}
+
+.homepage-publications
+#latest-publications
+.listing-categories {
+
+    margin: 3px 0 7px;
+}
+
+.homepage-publications
+#latest-publications
+.listing-category {
+
+    font-size: 10px;
+    padding: 2px 5px;
+    margin-bottom: 3px;
+}
+
+.homepage-publications
+#latest-publications
+.listing-description {
+
+    color: #334155;
+
+    font-size: 14px;
+    line-height: 1.55;
+
+    margin: 0 0 5px;
+
+    text-align: left;
+    hyphens: none;
+}
+
+.homepage-read-research {
+    display: inline-block;
+
+    margin-top: 5px;
+
+    color: #286C80;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    text-decoration: none;
+}
+
+.homepage-read-research:hover {
+    text-decoration: underline;
+}
+
+
+/* Portfolio summary card */
+
+.homepage-portfolio-card {
+
+    background: #FFFFFF;
+
+    border: 1px solid #DCE2E8;
+
+    padding: 10px 12px;
+
+    min-width: 0;
+
+    font-size: 12px;
+}
+
+.homepage-portfolio-tabs {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: flex-start;
+
+    gap: 12px;
+
+    padding: 0;
+
+    margin: 0 0 8px;
+
+    border-bottom: 1px solid #DCE2E8;
+}
+
+.homepage-portfolio-tabs button {
+
+    appearance: none;
+
+    background: transparent;
+
+    border: 0;
+    border-bottom: 2px solid transparent;
+
+    padding: 4px 0 7px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    color: #64748B;
+
+    cursor: pointer;
+}
+
+.homepage-portfolio-tabs button.active {
+
+    color: #142B45;
+
+    font-weight: 600;
+
+    border-bottom-color: #286C80;
+}
+
+.homepage-portfolio-tabs button:hover {
+    color: #142B45;
+}
+
+.homepage-portfolio-tabs button:focus-visible {
+
+    outline: 2px solid #286C80;
+    outline-offset: 2px;
+}
+
+.homepage-portfolio-date {
+
+    margin: 0 0 10px;
+
+    font-size: 11px;
+    color: #52677D;
+}
+
+#homepage-portfolio-content {
+
+    min-height: 260px;
+    min-width: 0;
+}
+
+
+/* Performance statistics */
+
+.homepage-summary-metrics {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    column-gap: 10px;
+    row-gap: 10px;
+}
+
+.homepage-summary-metric {
+    min-width: 0;
+}
+
+.homepage-summary-label {
+
+    font-size: 11px;
+    color: #52677D;
+
+    line-height: 1.4;
+}
+
+.homepage-summary-value {
+
+    font-size: 19px;
+    line-height: 1.25;
+
+    font-weight: 600;
+
+    font-variant-numeric: tabular-nums;
+
+    margin-top: 3px;
+
+    color: #142B45;
+}
+
+.homepage-summary-value.positive-return {
+    color: #167447;
+}
+
+.homepage-summary-value.negative-return {
+    color: #B42318;
+}
+
+.homepage-summary-value.neutral-return {
+    color: #64748B;
+}
+
+.homepage-summary-chart {
+
+    width: 100%;
+    min-width: 0;
+
+    margin-top: 8px;
+}
+
+
+/* Analytics summary */
+
+.homepage-analytics-list {
+    margin: 0;
+    padding: 0;
+}
+
+.homepage-analytics-row {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 8px 0;
+
+    border-bottom: 1px solid #E7EBEF;
+
+    font-size: 12px;
+    line-height: 1.3;
+
+    color: #334155;
+}
+
+.homepage-analytics-row strong {
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #142B45;
+
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* Holdings summary */
+
+.homepage-holdings-list {
+
+    max-height: 240px;
+    overflow-y: auto;
+
+    padding-right: 3px;
+}
+
+.homepage-holding {
+    margin-bottom: 13px;
+}
+
+.homepage-holding-heading {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-bottom: 5px;
+
+    font-size: 12px;
+
+    color: #142B45;
+}
+
+.homepage-holding-heading strong {
+
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.homepage-allocation-track {
+
+    height: 7px;
+
+    background: #EDF0F3;
+
+    overflow: hidden;
+}
+
+.homepage-allocation-bar {
+
+    height: 100%;
+
+    background: #142B45;
+}
+
+.homepage-allocation-bar.cash {
+    background: #9BAFBE;
+}
+
+.homepage-allocation-bar.receivables {
+    background: #B39A60;
+}
+
+
+/* Supporting information */
+
+main.content .homepage-summary-note {
+
+    font-size: 11px;
+    line-height: 1.5;
+
+    color: #64748B;
+
+    text-align: left;
+
+    margin: 10px 0 0;
+}
+
+.homepage-summary-unavailable {
+
+    padding: 15px 0;
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: #64748B;
+}
+
+.homepage-portfolio-footer {
+
+    padding-top: 10px;
+    margin-top: 8px;
+
+    border-top: 1px solid #DCE2E8;
+}
+
+.homepage-portfolio-footer a {
+
+    font-size: 12px;
+
+    color: #286C80;
+
+    text-decoration: none;
+}
+
+.homepage-portfolio-footer a:hover {
+    text-decoration: underline;
+}
+
+.homepage-portfolio-basis {
+
+    font-size: 10px;
+
+    color: #64748B;
+
+    line-height: 1.5;
+
+    margin-top: 7px;
+}
+
+
+/* Compact author profile */
+
+.homepage-author {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border-top: 1px solid #DCE2E8;
+
+    padding: 12px 0 0;
+    margin: 14px 0 0;
+
+    font-size: 12px;
+
+    color: #52677D;
+}
+
+.homepage-author-details p {
+
+    margin: 0 0 3px;
+
+    text-align: left;
+}
+
+.homepage-author-details strong {
+
+    font-size: 14px;
+    color: #142B45;
+}
+
+.homepage-author-links p {
+
+    white-space: nowrap;
+
+    margin: 0;
+}
+
+.homepage-author-links a {
+    color: #286C80;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+
+    .homepage-research-grid {
+
+        grid-template-columns:
+            minmax(0, 7fr)
+            minmax(280px, 3fr);
+
+        gap: 18px;
+    }
+}
+
+@media (max-width: 800px) {
+
+    .homepage-research-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 22px;
+    }
+
+    .homepage-portfolio-tabs {
+
+        gap: 20px;
+    }
+
+    .homepage-publications
+    #latest-publications
+    .listing-title {
+
+        font-size: 20px;
+    }
+
+    .homepage-author {
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 8px;
+    }
+}
+
+/* =========================================================
+   PUBLICATION TYPOGRAPHY REFINEMENT
+   ========================================================= */
+
+/* Move categories slightly below the title */
+
+main.content .quarto-post .listing-categories {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+/* Increase publication description readability */
+
+main.content .quarto-post .listing-description {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Homepage-specific publication adjustments */
+
+.homepage-publications
+#latest-publications
+.listing-categories {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.homepage-publications
+#latest-publications
+.listing-description {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Move the publication date slightly right */
+
+.homepage-publications
+#latest-publications
+.listing-date {
+    position: relative;
+    left: 6px;
+}
+
+/* Align the research and portfolio section headings */
+
+.homepage-section-heading {
+    min-height: 34px;
+    box-sizing: border-box;
+    align-items: baseline;
+}
+
+@media (max-width: 800px) {
+
+    .homepage-publications
+    #latest-publications
+    .listing-date {
+        left: 0;
+    }
+
+    .homepage-publications
+    #latest-publications
+    .listing-description {
+        font-size: 14px;
+    }
+}
