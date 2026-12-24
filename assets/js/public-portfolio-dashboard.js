@@ -145,7 +145,7 @@ async function initialisePortfolioDashboard() {
             || key === "annualised_excess_return"
         ) {
 
-            return percentagePoints(value);
+            return percent(value);
         }
 
         if (percentMetrics.has(key)) {
@@ -545,7 +545,6 @@ async function initialisePortfolioDashboard() {
             "cumulative_return",
             "benchmark_cumulative_return",
             "cumulative_excess_return",
-            "relative_wealth_return"
         ]);
 
         const history = data.history;
@@ -1745,8 +1744,8 @@ async function initialisePortfolioDashboard() {
                 "div",
                 `Valuation: ${data.valuation_date}`
                 + ` | Inception: ${data.inception_date}`
-                + ` | Currency: ${data.base_currency}`
-                + ` | Benchmark: ${data.benchmark.name}`,
+                + ` | ${data.base_currency}`
+                + " | SPY total-return benchmark",
                 "public-dashboard-meta"
             )
         );

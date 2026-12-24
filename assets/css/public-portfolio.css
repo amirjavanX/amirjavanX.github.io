@@ -670,3 +670,55 @@ main.content .portfolio-methodology p {
         font-size: 13px;
     }
 }
+
+/* Three principal performance metrics */
+
+#institutional-dashboard .public-performance-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 650px) {
+
+    #institutional-dashboard .public-performance-metrics {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Compact portfolio page heading */
+
+main:has(.portfolio-page-heading) {
+    padding-top: 10px;
+}
+
+.portfolio-page-heading {
+    padding: 0;
+    margin: 0;
+}
+
+main.content .portfolio-page-heading h1 {
+    font-size: 23px;
+    line-height: 1.2;
+    margin: 0 0 5px;
+}
+
+#institutional-dashboard {
+    margin-top: 3px;
+}
+
+#institutional-dashboard .public-dashboard-header {
+    padding: 0 0 5px;
+    margin: 0;
+}
+
+#institutional-dashboard .public-dashboard-meta {
+    font-size: 12px;
+    color: #334155;
+}
+
+#institutional-dashboard .public-dashboard-tabs {
+    margin-bottom: 4px;
+}
+
+#institutional-dashboard .public-dashboard-content {
+    padding-top: 2px;
+}

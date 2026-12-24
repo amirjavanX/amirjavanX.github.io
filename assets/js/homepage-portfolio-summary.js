@@ -139,12 +139,6 @@ async function initialiseHomepagePortfolio() {
             metricCard(
                 "Excess return",
                 m.cumulative_excess_return,
-                P.percentagePoints
-            ),
-
-            metricCard(
-                "Relative wealth",
-                m.relative_wealth_return,
                 P.percent
             )
         );

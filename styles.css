@@ -3095,3 +3095,19 @@ main.content .quarto-post .listing-description {
         font-size: 14px;
     }
 }
+
+/* Compact homepage performance metrics */
+
+.homepage-summary-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 8px;
+    row-gap: 6px;
+}
+
+.homepage-summary-label {
+    font-size: 10px;
+}
+
+.homepage-summary-value {
+    font-size: 17px;
+}
