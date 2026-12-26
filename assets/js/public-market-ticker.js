@@ -51,8 +51,8 @@ document.addEventListener("DOMContentLoaded", async () => {
             : "ticker-negative";
     }
 
-    function renderSecurity(item, showWeight) {
-
+    function renderSecurity(item, showWeight, metadata) {
+    
         const entry = element(
             "span",
             "ticker-security"
@@ -82,17 +82,70 @@ document.addEventListener("DOMContentLoaded", async () => {
             && "weight_pct" in item
         ) {
 
-            const weight = validNumber(item.weight_pct)
+            const available = validNumber(
+                item.weight_pct
+            );
+
+            const weight = available
                 ? `${item.weight_pct.toFixed(1)}% wt.`
                 : "Wt. N/A";
 
-            entry.append(
-                element(
-                    "span",
-                    "ticker-weight",
-                    weight
-                )
+            const weightNode = element(
+                "span",
+                "ticker-weight",
+                weight
             );
+
+            if (available && metadata?.weight_as_of) {
+
+                const basis =
+                    metadata.weight_basis;
+
+                const timestamp = new Date(
+                    metadata.weight_as_of
+                );
+
+                const date = timestamp.toLocaleDateString(
+                    "en-GB",
+                    {
+                        day: "numeric",
+                        month: "short",
+                        year: "numeric",
+                        timeZone: "UTC"
+                    }
+                );
+
+                if (basis === "verified_accounting") {
+
+                    weightNode.title =
+                        "Verified accounting allocation: "
+                        + date;
+
+                    weightNode.textContent += (
+                        ` (${timestamp.toLocaleDateString(
+                            "en-GB",
+                            {
+                                day: "numeric",
+                                month: "short",
+                                timeZone: "UTC"
+                            }
+                        )})`
+                    );
+
+                } else {
+
+                    weightNode.title =
+                        "Indicative marked allocation. "
+                        + "Calculated: "
+                        + timestamp.toLocaleString(
+                            "en-GB",
+                            { timeZone: "UTC" }
+                        )
+                        + " UTC";
+                }
+            }
+
+            entry.append(weightNode);
         }
 
         if (item.quote_timestamp) {
@@ -524,7 +577,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
 
-    function renderGroup(track, label, items, showWeight) {
+    function renderGroup(track, label, items, showWeight, metadata) {
 
         track.append(
             element("span", "ticker-group-label", label)
@@ -546,7 +599,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         for (const item of items) {
 
             track.append(
-                renderSecurity(item, showWeight)
+                renderSecurity(item, showWeight, metadata)
             );
         }
     }
@@ -584,7 +637,8 @@ document.addEventListener("DOMContentLoaded", async () => {
             track,
             "MODEL PORTFOLIO",
             data.holdings,
-            true
+            true,
+            data
         );
 
         track.append(
@@ -595,7 +649,8 @@ document.addEventListener("DOMContentLoaded", async () => {
             track,
             "WATCHLIST",
             data.watchlist,
-            false
+            false,
+            data
         );
 
         track.append(

@@ -131,6 +131,45 @@ async function initialisePortfolioDashboard() {
     let data;
     let content;
     let tabBar;
+    let marketObservations = new Map();
+
+    function marketObservation(row) {
+
+        const observation = marketObservations.get(
+            row.security_id
+        );
+
+        if (
+            !observation
+            || observation.ticker !== row.ticker
+            || observation.name !== row.name
+        ) {
+
+            return {};
+        }
+
+        return observation;
+    }
+
+    function marketObservationDate(observation) {
+
+        if (!observation.quote_timestamp) {
+
+            return "N/A";
+        }
+
+        return new Date(
+            observation.quote_timestamp
+        ).toLocaleDateString(
+            "en-GB",
+            {
+                day: "2-digit",
+                month: "short",
+                year: "numeric",
+                timeZone: "UTC"
+            }
+        );
+    }
 
     function label(key) {
 
@@ -1553,23 +1592,38 @@ async function initialisePortfolioDashboard() {
                 "Daily move",
                 "Price date"
             ],
-            holdings.map(row => [
-                row.ticker,
-                row.name,
-                percent(row.weight),
-                row.addition_date,
-                finite(row.entry_price)
-                    ? `${number(row.entry_price)} `
-                        + row.entry_price_currency
-                    : "N/A",
-                percent(
-                    row.price_return_since_addition
-                ),
-                dailyChange(
-                    row.daily_change_pct
-                ),
-                row.market_as_of
-            ])
+            holdings.map(row => {
+
+                const observation =
+                    marketObservation(row);
+
+                return [
+                    row.ticker,
+
+                    row.name,
+
+                    percent(row.weight),
+
+                    row.addition_date,
+
+                    finite(row.entry_price)
+                        ? `${number(row.entry_price)} `
+                            + row.entry_price_currency
+                        : "N/A",
+
+                    percent(
+                        row.price_return_since_addition
+                    ),
+
+                    dailyChange(
+                        observation.daily_change_pct
+                    ),
+
+                    marketObservationDate(
+                        observation
+                    )
+                ];
+            })
         );
 
         parent.append(
@@ -1610,15 +1664,40 @@ async function initialisePortfolioDashboard() {
                 "Security",
                 "Currency",
                 "Date added",
+                "Daily move",
+                "Price date",
                 "Status"
             ],
-            items.map(row => [
-                row.ticker,
-                row.name,
-                row.currency,
-                row.date_added,
-                row.status.replaceAll("_", " ")
-            ])
+            items.map(row => {
+
+                const observation =
+                    marketObservation(row);
+
+                return [
+                    row.ticker,
+                    row.name,
+                    row.currency,
+                    row.date_added,
+
+                    dailyChange(
+                        observation.daily_change_pct
+                    ),
+
+                    marketObservationDate(
+                        observation
+                    ),
+
+                    row.status.replaceAll("_", " ")
+                ];
+            })
+        );
+
+        parent.append(
+            note(
+                "Price movements reflect the latest "
+                + "available market observations and "
+                + "may precede the current date."
+            )
         );
     }
 
@@ -1712,7 +1791,10 @@ async function initialisePortfolioDashboard() {
 
     try {
 
-        data = await P.load();
+        [data, marketObservations] = await Promise.all([
+            P.load(),
+            P.loadMarketObservations()
+        ]);
 
         if (
             data.data_mode === "unavailable"

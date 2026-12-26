@@ -263,7 +263,7 @@ async function initialiseHomepagePortfolio() {
                 }
             ],
             {
-                height: 180,
+                height: 320,
                 autosize: true,
 
                 paper_bgcolor: "#FFFFFF",
@@ -620,7 +620,7 @@ async function initialiseHomepagePortfolio() {
         if (basis) {
 
             basis.textContent =
-                "Hypothetical model portfolio"
+                "Model portfolio"
                 + " | "
                 + data.base_currency
                 + " | SPY benchmark";

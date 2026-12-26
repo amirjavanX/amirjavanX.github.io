@@ -199,6 +199,100 @@ window.PublicPortfolioData = (() => {
         );
     }
 
+    async function loadMarketObservations() {
+
+        try {
+
+            const response = await fetch(
+                "assets/data/market-ticker-public.json",
+                {
+                    cache: "no-store",
+                    credentials: "same-origin",
+                    signal: AbortSignal.timeout(15000)
+                }
+            );
+
+            if (!response.ok) {
+
+                throw new Error(
+                    "Market observations unavailable."
+                );
+            }
+
+            const payload = await response.json();
+
+            if (
+                payload.schema_version !== 1
+                || !Array.isArray(payload.holdings)
+                || !Array.isArray(payload.watchlist)
+            ) {
+
+                throw new Error(
+                    "Invalid market observation dataset."
+                );
+            }
+
+            const observations = new Map();
+
+            for (const row of [
+                ...payload.holdings,
+                ...payload.watchlist
+            ]) {
+
+                if (
+                    typeof row.security_id !== "string"
+                    || !finite(row.daily_change_pct)
+                    || row.daily_change_pct < -100
+                    || typeof row.quote_timestamp !== "string"
+                ) {
+
+                    continue;
+                }
+
+                const timestamp = new Date(
+                    row.quote_timestamp
+                );
+
+                if (
+                    !Number.isFinite(timestamp.getTime())
+                    || timestamp.getTime() > Date.now()
+                ) {
+
+                    continue;
+                }
+
+                const existing = observations.get(
+                    row.security_id
+                );
+
+                if (
+                    !existing
+                    || timestamp.getTime()
+                        > new Date(
+                            existing.quote_timestamp
+                        ).getTime()
+                ) {
+
+                    observations.set(
+                        row.security_id,
+                        row
+                    );
+                }
+            }
+
+            return observations;
+
+        } catch (error) {
+
+            console.warn(
+                "Market observation service:",
+                error
+            );
+
+            return new Map();
+        }
+    }
+
     function number(value, decimals = 2) {
 
         return finite(value)
@@ -281,7 +375,8 @@ window.PublicPortfolioData = (() => {
         percentagePoints,
         dailyChange,
         returnClass,
-        element
+        element,
+        loadMarketObservations,
     });
 
 })();
