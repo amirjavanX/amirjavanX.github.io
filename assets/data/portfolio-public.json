@@ -4,9 +4,9 @@
   "portfolio_name": "Global Model Portfolio",
   "portfolio_type": "model",
   "base_currency": "USD",
-  "generated_at": "2026-12-25T17:57:25.685479+00:00",
+  "generated_at": "2026-12-26T08:01:11.906873+00:00",
   "inception_date": "2026-12-14",
-  "valuation_date": "2026-12-24",
+  "valuation_date": "2026-12-25",
   "history": [
     {
       "date": "2026-12-14",
@@ -90,6 +90,14 @@
     },
     {
       "date": "2026-12-24",
+      "indexed_nav": 102.34517551788537,
+      "benchmark_indexed_nav": 105.29119320794524,
+      "cumulative_return": 0.02345175517885356,
+      "benchmark_cumulative_return": 0.05291193207945244,
+      "relative_wealth_return": -0.027979716064586935
+    },
+    {
+      "date": "2026-12-25",
       "indexed_nav": 102.34517551788537,
       "benchmark_indexed_nav": 105.29119320794524,
       "cumulative_return": 0.02345175517885356,
@@ -412,7 +420,7 @@
     "cumulative_excess_return": -0.029460176900599544
   },
   "composition": {
-    "valuation_date": "2026-12-24",
+    "valuation_date": "2026-12-25",
     "holdings_count": 2,
     "equity_weight": 0.28258098468960224,
     "cash_weight": 0.7174190153103976,
