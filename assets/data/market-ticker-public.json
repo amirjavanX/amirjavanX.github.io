@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
   "status": "market_snapshot",
-  "generated_at": "2026-12-29T16:01:18.845931+00:00",
+  "generated_at": "2026-12-29T22:00:45.287375+00:00",
   "weight_basis": "indicative_marked_assets",
   "holdings": [
     {
       "security_id": "XNAS:META",
       "name": "Meta Platforms, Inc.",
       "ticker": "META",
-      "daily_change_pct": -0.5568,
-      "quote_timestamp": "2026-12-29T16:00:00+00:00",
-      "weight_pct": 14.215427
+      "daily_change_pct": -1.0863,
+      "quote_timestamp": "2026-12-29T21:55:00+00:00",
+      "weight_pct": 14.174467
     },
     {
       "security_id": "XNAS:NVDA",
       "name": "NVIDIA Corporation",
       "ticker": "NVDA",
-      "daily_change_pct": -0.4371,
-      "quote_timestamp": "2026-12-29T16:00:00+00:00",
-      "weight_pct": 13.844871
+      "daily_change_pct": -1.1985,
+      "quote_timestamp": "2026-12-29T22:00:22+00:00",
+      "weight_pct": 13.772733
     },
     {
       "security_id": "XNYS:ORCL",
       "name": "Oracle Corporation",
       "ticker": "ORCL",
-      "daily_change_pct": -1.6184,
-      "quote_timestamp": "2026-12-29T16:00:00+00:00",
-      "weight_pct": 11.352442
+      "daily_change_pct": -2.1677,
+      "quote_timestamp": "2026-12-29T22:00:22+00:00",
+      "weight_pct": 11.316774
     }
   ],
   "watchlist": [
@@ -34,16 +34,16 @@
       "security_id": "XNAS:AGLT",
       "name": "Agility Robotics, Inc.",
       "ticker": "AGLT",
-      "daily_change_pct": -6.3367,
-      "quote_timestamp": "2026-12-29T16:00:00+00:00"
+      "daily_change_pct": -6.4943,
+      "quote_timestamp": "2026-12-29T21:55:00+00:00"
     },
     {
       "security_id": "XNAS:ANT",
       "name": "Anthropic, PBC",
       "ticker": "ANT",
-      "daily_change_pct": 2.1114,
-      "quote_timestamp": "2026-12-29T16:01:00+00:00"
+      "daily_change_pct": -1.7905,
+      "quote_timestamp": "2026-12-29T22:00:16+00:00"
     }
   ],
-  "weight_as_of": "2026-12-29T16:01:03.993518+00:00"
+  "weight_as_of": "2026-12-29T22:00:29.695958+00:00"
 }
