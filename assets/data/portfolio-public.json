@@ -4,9 +4,9 @@
   "portfolio_name": "Global Model Portfolio",
   "portfolio_type": "model",
   "base_currency": "USD",
-  "generated_at": "2026-12-29T08:01:35.345792+00:00",
+  "generated_at": "2026-12-30T08:01:17.095995+00:00",
   "inception_date": "2026-12-14",
-  "valuation_date": "2026-12-28",
+  "valuation_date": "2026-12-29",
   "history": [
     {
       "date": "2026-12-14",
@@ -127,19 +127,27 @@
       "cumulative_return": 0.021915753591939646,
       "benchmark_cumulative_return": 0.05056500453668478,
       "relative_wealth_return": -0.02727032674896679
+    },
+    {
+      "date": "2026-12-29",
+      "indexed_nav": 101.78279080540736,
+      "benchmark_indexed_nav": 104.72792365231038,
+      "cumulative_return": 0.017827908054073527,
+      "benchmark_cumulative_return": 0.04727923652310384,
+      "relative_wealth_return": -0.028121753436845198
     }
   ],
   "reports": {
     "daily": {
       "frequency": "daily",
-      "statistical_observations": 9,
+      "statistical_observations": 10,
       "metrics": {
-        "cumulative_return": 0.021915753591939646,
-        "benchmark_cumulative_return": 0.05056500453668478,
-        "cumulative_excess_return": -0.02864925094474513,
-        "relative_wealth_return": -0.02727032674896679,
-        "sample_cumulative_return": 0.032559630106169746,
-        "sample_benchmark_return": 0.062404795817873664,
+        "cumulative_return": 0.017827908054073527,
+        "benchmark_cumulative_return": 0.04727923652310384,
+        "cumulative_excess_return": -0.029451328469030313,
+        "relative_wealth_return": -0.028121753436845198,
+        "sample_cumulative_return": 0.028429207161153144,
+        "sample_benchmark_return": 0.05908199743747942,
         "annualised_return": null,
         "benchmark_annualised_return": null,
         "annualised_excess_return": null,
@@ -161,10 +169,10 @@
         "historical_expected_shortfall": null,
         "skewness": null,
         "excess_kurtosis": null,
-        "mean_period_return": 0.00359147867598153,
+        "mean_period_return": 0.0028323129474689514,
         "best_period_return": 0.01980454603663162,
         "worst_period_return": -0.004732797142239509,
-        "positive_period_ratio": 0.6666666666666666
+        "positive_period_ratio": 0.6
       },
       "metric_availability": {
         "cumulative_return": "available",
@@ -253,6 +261,12 @@
           "portfolio_return": -0.0015008050737531,
           "benchmark_return": -0.0022289875071817,
           "active_return": 0.0007281824334285998
+        },
+        {
+          "date": "2026-12-29",
+          "portfolio_return": -0.0040001786091442,
+          "benchmark_return": -0.0031276198991894,
+          "active_return": -0.0008725587099548005
         }
       ],
       "factors": {
@@ -272,10 +286,10 @@
       "frequency": "weekly",
       "statistical_observations": 1,
       "metrics": {
-        "cumulative_return": 0.021915753591939646,
-        "benchmark_cumulative_return": 0.05056500453668478,
-        "cumulative_excess_return": -0.02864925094474513,
-        "relative_wealth_return": -0.02727032674896679,
+        "cumulative_return": 0.017827908054073527,
+        "benchmark_cumulative_return": 0.04727923652310384,
+        "cumulative_excess_return": -0.029451328469030313,
+        "relative_wealth_return": -0.028121753436845198,
         "sample_cumulative_return": 0.005399055030568478,
         "sample_benchmark_return": 0.017652106245255927,
         "annualised_return": null,
@@ -362,10 +376,10 @@
       "frequency": "monthly",
       "statistical_observations": 0,
       "metrics": {
-        "cumulative_return": 0.021915753591939646,
-        "benchmark_cumulative_return": 0.05056500453668478,
-        "cumulative_excess_return": -0.02864925094474513,
-        "relative_wealth_return": -0.02727032674896679,
+        "cumulative_return": 0.017827908054073527,
+        "benchmark_cumulative_return": 0.04727923652310384,
+        "cumulative_excess_return": -0.029451328469030313,
+        "relative_wealth_return": -0.028121753436845198,
         "annualised_return": null,
         "benchmark_annualised_return": null,
         "annualised_excess_return": null,
@@ -435,7 +449,7 @@
     "summary": [
       {
         "effect": "gross_security_pnl",
-        "linked_contribution": 0.0237840042
+        "linked_contribution": 0.0197260071
       },
       {
         "effect": "economic_dividend_income",
@@ -443,13 +457,13 @@
       },
       {
         "effect": "transaction_cost_drag",
-        "linked_contribution": -0.0018682506
+        "linked_contribution": -0.001898099
       }
     ],
     "relative_summary": [
       {
         "effect": "gross_security_pnl",
-        "linked_contribution": 0.0238678119
+        "linked_contribution": 0.0196681699
       },
       {
         "effect": "economic_dividend_income",
@@ -457,22 +471,22 @@
       },
       {
         "effect": "transaction_cost_drag",
-        "linked_contribution": -0.001956823
+        "linked_contribution": -0.0019801178
       },
       {
         "effect": "benchmark_return_offset",
-        "linked_contribution": -0.0505602399
+        "linked_contribution": -0.0471393806
       }
     ],
-    "portfolio_cumulative_return": 0.021915753591939202,
-    "benchmark_cumulative_return": 0.050565004536685,
-    "cumulative_excess_return": -0.028649250944745797
+    "portfolio_cumulative_return": 0.017827908054073305,
+    "benchmark_cumulative_return": 0.04727923652310406,
+    "cumulative_excess_return": -0.029451328469030758
   },
   "composition": {
-    "valuation_date": "2026-12-28",
-    "holdings_count": 2,
-    "equity_weight": 0.28150266023660714,
-    "cash_weight": 0.7184973397633927,
+    "valuation_date": "2026-12-29",
+    "holdings_count": 3,
+    "equity_weight": 0.3927815311880667,
+    "cash_weight": 0.6072184688119334,
     "receivables_weight": 0.0,
     "holdings": [
       {
@@ -480,7 +494,7 @@
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
         "currency": "USD",
-        "weight": 0.14269473443164138,
+        "weight": 0.14188449768580286,
         "addition_date": "2026-12-14",
         "entry_price": 686.6229583566794,
         "entry_price_currency": "USD",
@@ -494,9 +508,23 @@
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
         "currency": "USD",
-        "weight": 0.13880792580496576,
+        "weight": 0.13765588416436703,
         "addition_date": "2026-12-14",
         "entry_price": 128.43165791055273,
+        "entry_price_currency": "USD",
+        "price_return_since_addition": null,
+        "daily_change_pct": null,
+        "market_as_of": null,
+        "market_data_status": "unavailable"
+      },
+      {
+        "security_id": "XNYS:ORCL",
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "currency": "USD",
+        "weight": 0.11324114933789682,
+        "addition_date": "2026-12-29",
+        "entry_price": 116.19984657546352,
         "entry_price_currency": "USD",
         "price_return_since_addition": null,
         "daily_change_pct": null,
