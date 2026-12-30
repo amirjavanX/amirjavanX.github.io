@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
   "status": "market_snapshot",
-  "generated_at": "2026-12-30T08:01:15.888244+00:00",
+  "generated_at": "2026-12-30T12:01:07.428561+00:00",
   "weight_basis": "indicative_marked_assets",
   "holdings": [
     {
       "security_id": "XNAS:META",
       "name": "Meta Platforms, Inc.",
       "ticker": "META",
-      "daily_change_pct": -1.126,
-      "quote_timestamp": "2026-12-30T00:55:00+00:00",
-      "weight_pct": 14.176104
+      "daily_change_pct": -0.4104,
+      "quote_timestamp": "2026-12-30T12:00:20+00:00",
+      "weight_pct": 14.121771
     },
     {
       "security_id": "XNAS:NVDA",
       "name": "NVIDIA Corporation",
       "ticker": "NVDA",
-      "daily_change_pct": -1.417,
-      "quote_timestamp": "2026-12-30T00:55:00+00:00",
-      "weight_pct": 13.749381
+      "daily_change_pct": 0.333,
+      "quote_timestamp": "2026-12-30T12:00:42+00:00",
+      "weight_pct": 13.803173
     },
     {
       "security_id": "XNYS:ORCL",
       "name": "Oracle Corporation",
       "ticker": "ORCL",
-      "daily_change_pct": -2.3023,
-      "quote_timestamp": "2026-12-30T00:55:00+00:00",
-      "weight_pct": 11.307057
+      "daily_change_pct": 0.6377,
+      "quote_timestamp": "2026-12-30T12:00:35+00:00",
+      "weight_pct": 11.389514
     }
   ],
   "watchlist": [
@@ -34,16 +34,16 @@
       "security_id": "XNAS:AGLT",
       "name": "Agility Robotics, Inc.",
       "ticker": "AGLT",
-      "daily_change_pct": -8.0706,
-      "quote_timestamp": "2026-12-30T00:55:00+00:00"
+      "daily_change_pct": -0.5438,
+      "quote_timestamp": "2026-12-30T12:00:00+00:00"
     },
     {
       "security_id": "XNAS:ANT",
       "name": "Anthropic, PBC",
       "ticker": "ANT",
-      "daily_change_pct": -1.9785,
-      "quote_timestamp": "2026-12-30T00:55:00+00:00"
+      "daily_change_pct": 1.5498,
+      "quote_timestamp": "2026-12-30T12:00:42+00:00"
     }
   ],
-  "weight_as_of": "2026-12-30T08:01:03.745970+00:00"
+  "weight_as_of": "2026-12-30T12:00:45.999583+00:00"
 }
