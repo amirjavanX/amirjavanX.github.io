@@ -1,32 +1,40 @@
 {
   "schema_version": 1,
   "status": "market_snapshot",
-  "generated_at": "2026-12-31T16:00:34.395702+00:00",
+  "generated_at": "2027-01-01T09:39:23.692308+00:00",
   "weight_basis": "indicative_marked_assets",
   "holdings": [
+    {
+      "security_id": "XNAS:ESLT",
+      "name": "Elbit Systems Ltd.",
+      "ticker": "ESLT",
+      "daily_change_pct": -1.5197,
+      "quote_timestamp": "2026-12-31T21:00:00+00:00",
+      "weight_pct": 8.366965
+    },
     {
       "security_id": "XNAS:META",
       "name": "Meta Platforms, Inc.",
       "ticker": "META",
-      "daily_change_pct": -0.9586,
-      "quote_timestamp": "2026-12-31T16:00:00+00:00",
-      "weight_pct": 13.914819
+      "daily_change_pct": -0.4842,
+      "quote_timestamp": "2027-01-01T00:55:00+00:00",
+      "weight_pct": 13.993967
     },
     {
       "security_id": "XNAS:NVDA",
       "name": "NVIDIA Corporation",
       "ticker": "NVDA",
-      "daily_change_pct": -1.0279,
-      "quote_timestamp": "2026-12-31T16:00:00+00:00",
-      "weight_pct": 13.474432
+      "daily_change_pct": -1.6243,
+      "quote_timestamp": "2027-01-01T00:55:00+00:00",
+      "weight_pct": 13.40521
     },
     {
       "security_id": "XNYS:ORCL",
       "name": "Oracle Corporation",
       "ticker": "ORCL",
-      "daily_change_pct": -2.2483,
-      "quote_timestamp": "2026-12-31T16:00:00+00:00",
-      "weight_pct": 11.044314
+      "daily_change_pct": -2.7508,
+      "quote_timestamp": "2027-01-01T00:55:00+00:00",
+      "weight_pct": 10.997357
     }
   ],
   "watchlist": [
@@ -34,16 +42,16 @@
       "security_id": "XNAS:AGLT",
       "name": "Agility Robotics, Inc.",
       "ticker": "AGLT",
-      "daily_change_pct": 2.2564,
-      "quote_timestamp": "2026-12-31T16:00:00+00:00"
+      "daily_change_pct": 7.3684,
+      "quote_timestamp": "2027-01-01T00:55:00+00:00"
     },
     {
       "security_id": "XNAS:ANT",
       "name": "Anthropic, PBC",
       "ticker": "ANT",
-      "daily_change_pct": -5.3356,
-      "quote_timestamp": "2026-12-31T16:00:00+00:00"
+      "daily_change_pct": -6.7549,
+      "quote_timestamp": "2027-01-01T00:55:00+00:00"
     }
   ],
-  "weight_as_of": "2026-12-31T16:00:13.681098+00:00"
+  "weight_as_of": "2027-01-01T09:39:07.654702+00:00"
 }
