@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "market_snapshot",
-  "generated_at": "2027-01-01T09:39:23.692308+00:00",
+  "generated_at": "2027-01-01T12:48:36.868743+00:00",
   "weight_basis": "indicative_marked_assets",
   "holdings": [
     {
@@ -53,5 +53,5 @@
       "quote_timestamp": "2027-01-01T00:55:00+00:00"
     }
   ],
-  "weight_as_of": "2027-01-01T09:39:07.654702+00:00"
+  "weight_as_of": "2027-01-01T12:48:23.349821+00:00"
 }

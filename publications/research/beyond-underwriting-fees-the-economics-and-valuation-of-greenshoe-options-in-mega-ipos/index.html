@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Amir Javan">
-<meta name="dcterms.date" content="2026-12-19">
+<meta name="dcterms.date" content="2026-12-31">
 <meta name="description" content="A comparative analysis of SpaceX and Anthropic, extending established over-allotment valuation frameworks to zero-commission underwriting contracts.">
 
 <title>Beyond Underwriting Fees: The Economics and Valuation of Over-Allotment Options in Mega-IPOs – Amir Javan</title>
@@ -184,59 +184,54 @@ window.Quarto = {
    
   <ul>
   <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Abstract</a></li>
-  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#the-oao-as-a-financial-engineering-mechanism" id="toc-the-oao-as-a-financial-engineering-mechanism" class="nav-link" data-scroll-target="#the-oao-as-a-financial-engineering-mechanism">The OAO as a financial engineering mechanism</a>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">1. Introduction</a></li>
+  <li><a href="#the-oao-as-a-financial-engineering-mechanism" id="toc-the-oao-as-a-financial-engineering-mechanism" class="nav-link" data-scroll-target="#the-oao-as-a-financial-engineering-mechanism">2. The OAO as a financial engineering mechanism</a>
   <ul class="collapse">
-  <li><a href="#contract-and-transaction-sequence" id="toc-contract-and-transaction-sequence" class="nav-link" data-scroll-target="#contract-and-transaction-sequence">Contract and transaction sequence</a></li>
-  <li><a href="#regulatory-boundaries-and-residual-risks" id="toc-regulatory-boundaries-and-residual-risks" class="nav-link" data-scroll-target="#regulatory-boundaries-and-residual-risks">Regulatory boundaries and residual risks</a></li>
+  <li><a href="#contract-and-transaction-sequence" id="toc-contract-and-transaction-sequence" class="nav-link" data-scroll-target="#contract-and-transaction-sequence">2.1. Contract and transaction sequence</a></li>
+  <li><a href="#regulatory-boundaries-and-residual-risks" id="toc-regulatory-boundaries-and-residual-risks" class="nav-link" data-scroll-target="#regulatory-boundaries-and-residual-risks">2.2. Regulatory boundaries and residual risks</a></li>
   </ul></li>
-  <li><a href="#literature-review-and-underwriting-incentives" id="toc-literature-review-and-underwriting-incentives" class="nav-link" data-scroll-target="#literature-review-and-underwriting-incentives">Literature review and underwriting incentives</a>
+  <li><a href="#literature-review-and-underwriting-incentives" id="toc-literature-review-and-underwriting-incentives" class="nav-link" data-scroll-target="#literature-review-and-underwriting-incentives">3. Literature review and underwriting incentives</a>
   <ul class="collapse">
-  <li><a href="#evidence-on-stabilisation-and-short-positions" id="toc-evidence-on-stabilisation-and-short-positions" class="nav-link" data-scroll-target="#evidence-on-stabilisation-and-short-positions">Evidence on stabilisation and short positions</a></li>
-  <li><a href="#market-making-and-underwriting-profitability" id="toc-market-making-and-underwriting-profitability" class="nav-link" data-scroll-target="#market-making-and-underwriting-profitability">Market making and underwriting profitability</a></li>
-  <li><a href="#pricing-incentives-and-the-possibility-of-conflicting-objectives" id="toc-pricing-incentives-and-the-possibility-of-conflicting-objectives" class="nav-link" data-scroll-target="#pricing-incentives-and-the-possibility-of-conflicting-objectives">Pricing incentives and the possibility of conflicting objectives</a></li>
-  <li><a href="#clinical-evidence-on-retaining-optionality" id="toc-clinical-evidence-on-retaining-optionality" class="nav-link" data-scroll-target="#clinical-evidence-on-retaining-optionality">Clinical evidence on retaining optionality</a></li>
-  <li><a href="#economic-value-and-issuer-benefits" id="toc-economic-value-and-issuer-benefits" class="nav-link" data-scroll-target="#economic-value-and-issuer-benefits">Economic value and issuer benefits</a></li>
-  <li><a href="#opportunities-for-further-research" id="toc-opportunities-for-further-research" class="nav-link" data-scroll-target="#opportunities-for-further-research">Opportunities for further research</a></li>
+  <li><a href="#stabilisation-through-short-covering" id="toc-stabilisation-through-short-covering" class="nav-link" data-scroll-target="#stabilisation-through-short-covering">3.1. Stabilisation through short covering</a></li>
+  <li><a href="#pricing-incentives-and-distribution-risk" id="toc-pricing-incentives-and-distribution-risk" class="nav-link" data-scroll-target="#pricing-incentives-and-distribution-risk">3.2. Pricing incentives and distribution risk</a></li>
+  <li><a href="#exercise-timing-and-the-value-of-retaining-flexibility" id="toc-exercise-timing-and-the-value-of-retaining-flexibility" class="nav-link" data-scroll-target="#exercise-timing-and-the-value-of-retaining-flexibility">3.3. Exercise timing and the value of retaining flexibility</a></li>
+  <li><a href="#embedded-option-economics-and-issuer-bargaining-power" id="toc-embedded-option-economics-and-issuer-bargaining-power" class="nav-link" data-scroll-target="#embedded-option-economics-and-issuer-bargaining-power">3.4. Embedded option economics and issuer bargaining power</a></li>
   </ul></li>
-  <li><a href="#mathematical-foundations-of-valuation" id="toc-mathematical-foundations-of-valuation" class="nav-link" data-scroll-target="#mathematical-foundations-of-valuation">Mathematical foundations of valuation</a>
+  <li><a href="#mathematical-foundations-of-valuation" id="toc-mathematical-foundations-of-valuation" class="nav-link" data-scroll-target="#mathematical-foundations-of-valuation">4. Mathematical foundations of valuation</a>
   <ul class="collapse">
-  <li><a href="#phase-i-general-payoff-and-european-style-option-framework" id="toc-phase-i-general-payoff-and-european-style-option-framework" class="nav-link" data-scroll-target="#phase-i-general-payoff-and-european-style-option-framework">Phase I: General payoff and European-style option framework</a></li>
-  <li><a href="#expected-compensation-and-comparative-statics" id="toc-expected-compensation-and-comparative-statics" class="nav-link" data-scroll-target="#expected-compensation-and-comparative-statics">Expected compensation and comparative statics</a></li>
-  <li><a href="#blackscholesmerton-derivation" id="toc-blackscholesmerton-derivation" class="nav-link" data-scroll-target="#blackscholesmerton-derivation">Black–Scholes–Merton derivation</a></li>
-  <li><a href="#specialisation-to-spacex-and-anthropic" id="toc-specialisation-to-spacex-and-anthropic" class="nav-link" data-scroll-target="#specialisation-to-spacex-and-anthropic">Specialisation to SpaceX and Anthropic</a></li>
-  <li><a href="#risk-and-fee-sensitivities" id="toc-risk-and-fee-sensitivities" class="nav-link" data-scroll-target="#risk-and-fee-sensitivities">Risk and fee sensitivities</a></li>
+  <li><a href="#phase-i-general-payoff-and-european-style-option-framework" id="toc-phase-i-general-payoff-and-european-style-option-framework" class="nav-link" data-scroll-target="#phase-i-general-payoff-and-european-style-option-framework">4.1. Phase I: General payoff and European-style option framework</a></li>
+  <li><a href="#expected-compensation-and-comparative-statics" id="toc-expected-compensation-and-comparative-statics" class="nav-link" data-scroll-target="#expected-compensation-and-comparative-statics">4.2. Expected compensation and comparative statics</a></li>
+  <li><a href="#blackscholesmerton-derivation" id="toc-blackscholesmerton-derivation" class="nav-link" data-scroll-target="#blackscholesmerton-derivation">4.3. Black–Scholes–Merton derivation</a></li>
+  <li><a href="#specialisation-to-spacex-and-anthropic" id="toc-specialisation-to-spacex-and-anthropic" class="nav-link" data-scroll-target="#specialisation-to-spacex-and-anthropic">4.4. Specialisation to SpaceX and Anthropic</a></li>
+  <li><a href="#risk-and-fee-sensitivities" id="toc-risk-and-fee-sensitivities" class="nav-link" data-scroll-target="#risk-and-fee-sensitivities">4.5. Risk and fee sensitivities</a></li>
   </ul></li>
-  <li><a href="#phase-ii-funding-adjusted-valuation-and-ex-ante-calibration" id="toc-phase-ii-funding-adjusted-valuation-and-ex-ante-calibration" class="nav-link" data-scroll-target="#phase-ii-funding-adjusted-valuation-and-ex-ante-calibration">Phase II: Funding-adjusted valuation and ex-ante calibration</a>
+  <li><a href="#phase-ii-funding-adjusted-valuation-and-ex-ante-calibration" id="toc-phase-ii-funding-adjusted-valuation-and-ex-ante-calibration" class="nav-link" data-scroll-target="#phase-ii-funding-adjusted-valuation-and-ex-ante-calibration">5. Phase II: Funding-adjusted valuation and ex-ante calibration</a>
   <ul class="collapse">
-  <li><a href="#incremental-financing-and-execution-costs" id="toc-incremental-financing-and-execution-costs" class="nav-link" data-scroll-target="#incremental-financing-and-execution-costs">Incremental financing and execution costs</a></li>
-  <li><a href="#calibration-without-look-ahead-bias" id="toc-calibration-without-look-ahead-bias" class="nav-link" data-scroll-target="#calibration-without-look-ahead-bias">Calibration without look-ahead bias</a></li>
+  <li><a href="#incremental-financing-and-execution-costs" id="toc-incremental-financing-and-execution-costs" class="nav-link" data-scroll-target="#incremental-financing-and-execution-costs">5.1. Incremental financing and execution costs</a></li>
+  <li><a href="#calibration-without-look-ahead-bias" id="toc-calibration-without-look-ahead-bias" class="nav-link" data-scroll-target="#calibration-without-look-ahead-bias">5.2. Calibration without look-ahead bias</a></li>
   </ul></li>
-  <li><a href="#phase-iii-dynamic-exercise-and-covering-decisions" id="toc-phase-iii-dynamic-exercise-and-covering-decisions" class="nav-link" data-scroll-target="#phase-iii-dynamic-exercise-and-covering-decisions">Phase III: Dynamic exercise and covering decisions</a>
+  <li><a href="#phase-iii-dynamic-exercise-and-covering-decisions" id="toc-phase-iii-dynamic-exercise-and-covering-decisions" class="nav-link" data-scroll-target="#phase-iii-dynamic-exercise-and-covering-decisions">6. Phase III: Dynamic exercise and covering decisions</a>
   <ul class="collapse">
-  <li><a href="#exercise-at-the-opening-and-endogenous-prices" id="toc-exercise-at-the-opening-and-endogenous-prices" class="nav-link" data-scroll-target="#exercise-at-the-opening-and-endogenous-prices">Exercise at the opening and endogenous prices</a></li>
-  <li><a href="#binomial-model" id="toc-binomial-model" class="nav-link" data-scroll-target="#binomial-model">Binomial model</a></li>
-  <li><a href="#bellman-recursion" id="toc-bellman-recursion" class="nav-link" data-scroll-target="#bellman-recursion">Bellman recursion</a></li>
+  <li><a href="#exercise-at-the-opening-and-endogenous-prices" id="toc-exercise-at-the-opening-and-endogenous-prices" class="nav-link" data-scroll-target="#exercise-at-the-opening-and-endogenous-prices">6.1. Exercise at the opening and endogenous prices</a></li>
+  <li><a href="#binomial-model" id="toc-binomial-model" class="nav-link" data-scroll-target="#binomial-model">6.2. Binomial model</a></li>
+  <li><a href="#bellman-recursion" id="toc-bellman-recursion" class="nav-link" data-scroll-target="#bellman-recursion">6.3. Bellman recursion</a></li>
   </ul></li>
-  <li><a href="#phase-iv-opening-jumps-and-jump-diffusion" id="toc-phase-iv-opening-jumps-and-jump-diffusion" class="nav-link" data-scroll-target="#phase-iv-opening-jumps-and-jump-diffusion">Phase IV: Opening jumps and jump-diffusion</a>
+  <li><a href="#phase-iv-opening-jumps-and-jump-diffusion" id="toc-phase-iv-opening-jumps-and-jump-diffusion" class="nav-link" data-scroll-target="#phase-iv-opening-jumps-and-jump-diffusion">7. Phase IV: Opening jumps and jump-diffusion</a>
   <ul class="collapse">
-  <li><a href="#initial-price-discovery" id="toc-initial-price-discovery" class="nav-link" data-scroll-target="#initial-price-discovery">Initial price discovery</a></li>
-  <li><a href="#post-listing-discontinuities" id="toc-post-listing-discontinuities" class="nav-link" data-scroll-target="#post-listing-discontinuities">Post-listing discontinuities</a></li>
-  <li><a href="#dynamic-cash-flow-valuation" id="toc-dynamic-cash-flow-valuation" class="nav-link" data-scroll-target="#dynamic-cash-flow-valuation">Dynamic cash-flow valuation</a></li>
+  <li><a href="#initial-price-discovery" id="toc-initial-price-discovery" class="nav-link" data-scroll-target="#initial-price-discovery">7.1. Initial price discovery</a></li>
+  <li><a href="#post-listing-discontinuities" id="toc-post-listing-discontinuities" class="nav-link" data-scroll-target="#post-listing-discontinuities">7.2. Post-listing discontinuities</a></li>
+  <li><a href="#dynamic-cash-flow-valuation" id="toc-dynamic-cash-flow-valuation" class="nav-link" data-scroll-target="#dynamic-cash-flow-valuation">7.3. Dynamic cash-flow valuation</a></li>
   </ul></li>
-  <li><a href="#case-studies-spacex-and-anthropic" id="toc-case-studies-spacex-and-anthropic" class="nav-link" data-scroll-target="#case-studies-spacex-and-anthropic">Case studies: SpaceX and Anthropic</a>
+  <li><a href="#case-studies-spacex-and-anthropic" id="toc-case-studies-spacex-and-anthropic" class="nav-link" data-scroll-target="#case-studies-spacex-and-anthropic">8. Case studies: SpaceX and Anthropic</a>
   <ul class="collapse">
-  <li><a href="#contractual-economics" id="toc-contractual-economics" class="nav-link" data-scroll-target="#contractual-economics">Contractual economics</a></li>
-  <li><a href="#why-accept-zero-incremental-commission" id="toc-why-accept-zero-incremental-commission" class="nav-link" data-scroll-target="#why-accept-zero-incremental-commission">Why accept zero incremental commission?</a></li>
-  <li><a href="#aftermarket-behaviour-and-the-exercise-decision" id="toc-aftermarket-behaviour-and-the-exercise-decision" class="nav-link" data-scroll-target="#aftermarket-behaviour-and-the-exercise-decision">Aftermarket behaviour and the exercise decision</a></li>
-  <li><a href="#planned-case-specific-quantitative-comparisons" id="toc-planned-case-specific-quantitative-comparisons" class="nav-link" data-scroll-target="#planned-case-specific-quantitative-comparisons">Planned case-specific quantitative comparisons</a></li>
-  <li><a href="#issuer-dilution-and-aftermarket-support" id="toc-issuer-dilution-and-aftermarket-support" class="nav-link" data-scroll-target="#issuer-dilution-and-aftermarket-support">Issuer dilution and aftermarket support</a></li>
+  <li><a href="#contractual-economics" id="toc-contractual-economics" class="nav-link" data-scroll-target="#contractual-economics">8.1. Contractual economics</a></li>
+  <li><a href="#why-accept-zero-incremental-commission" id="toc-why-accept-zero-incremental-commission" class="nav-link" data-scroll-target="#why-accept-zero-incremental-commission">8.2. Why accept zero incremental commission?</a></li>
+  <li><a href="#aftermarket-behaviour-and-the-exercise-decision" id="toc-aftermarket-behaviour-and-the-exercise-decision" class="nav-link" data-scroll-target="#aftermarket-behaviour-and-the-exercise-decision">8.3. Aftermarket behaviour and the exercise decision</a></li>
+  <li><a href="#case-specific-quantitative-comparisons" id="toc-case-specific-quantitative-comparisons" class="nav-link" data-scroll-target="#case-specific-quantitative-comparisons">8.4. Case-specific quantitative comparisons</a></li>
+  <li><a href="#issuer-dilution-and-aftermarket-support" id="toc-issuer-dilution-and-aftermarket-support" class="nav-link" data-scroll-target="#issuer-dilution-and-aftermarket-support">8.5. Issuer dilution and aftermarket support</a></li>
   </ul></li>
-  <li><a href="#conclusion-and-future-research" id="toc-conclusion-and-future-research" class="nav-link" data-scroll-target="#conclusion-and-future-research">Conclusion and future research</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a>
-  <ul class="collapse">
-  <li><a href="#regulatory-and-transaction-sources" id="toc-regulatory-and-transaction-sources" class="nav-link" data-scroll-target="#regulatory-and-transaction-sources">Regulatory and transaction sources</a></li>
-  </ul></li>
+  <li><a href="#conclusion-and-future-research" id="toc-conclusion-and-future-research" class="nav-link" data-scroll-target="#conclusion-and-future-research">9. Conclusion and future research</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   <li><a href="#symbols-and-notation" id="toc-symbols-and-notation" class="nav-link" data-scroll-target="#symbols-and-notation">Symbols and notation</a></li>
   </ul>
 </nav>
@@ -274,7 +269,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">19 December 2026</p>
+      <p class="date">31 December 2026</p>
     </div>
   </div>
   
@@ -286,23 +281,15 @@ window.Quarto = {
 </header>
 
 
-<!-- Notes on the text:
-- consider the deleted texts as redundant and revise the article fully. 
-- for figure 1, create a detailed flowchart that exhibits the process from negotiations to end of underwriting process.
-- Formal stabilising bids - what constitutes a formal stabilising bid? 
-- ### Market making and underwriting profitability - what is the goal of writing the formula in this part?
-- ### Pricing incentives and the possibility of conflicting objectives : need to add in appropriate place what IPO filling is. what are some of the more important assumptions
-- do not use "need not" - feels unnatural, I would not use it personally, use alternative professional substitutes 
--->
 <section id="abstract" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="abstract">Abstract</h2>
-<p>The <em>Over-Allotment Option (OAO)</em> embeds derivative-based risk management into equity issuance. The mechanism enables underwriting syndicates to accommodate excess demand while retaining flexibility over the final quantity of shares issued. Historically, exercising the option has also generated incremental underwriting compensation. The 2026 initial public offerings of SpaceX and Anthropic depart from this convention: both syndicates received no incremental commission on additional shares, despite full exercise facilitating approximately $23.45 billion in additional equity issuance. This study examines the economics of these arrangements through a comparative case study and develops an analytical valuation framework building on established research. The general formulation accommodates both covered and uncovered short positions, separates base underwriting fees from OAO commissions, and introduces incremental funding costs. A discrete-time optimisation framework and a proposed jump-diffusion extension address early exercise and uncertainty around the opening market price. The study distinguishes theoretical economic value from realised underwriting profits and utilises publicly observable transaction terms.</p>
+<p>The <em>Over-Allotment Option (OAO)</em> embeds derivative-based risk management into equity issuance. The mechanism enables underwriting syndicates to accommodate excess demand while retaining flexibility over the final quantity of shares issued. Historically, exercising the option has also generated incremental underwriting compensation. The 2026 initial public offerings of SpaceX and Anthropic depart from this convention: both syndicates received no incremental commission on additional shares, despite full exercise facilitating approximately $23.45 billion in additional equity issuance. This study examines the economics of these arrangements through a comparative case study and develops an analytical valuation framework building on established research. The general formulation accommodates both covered and uncovered short positions, separates base underwriting fees from OAO commissions, and introduces incremental funding costs. A discrete-time optimisation framework and a jump-diffusion scenario extension address early exercise and uncertainty around the opening market price. The study distinguishes theoretical economic value from realised underwriting profits and combines observed transaction terms with comparable-IPO opening jumps and volatility.</p>
 </section>
 <section id="introduction" class="level2">
-<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
-<p>The expansion of private tech companies has created a distinctive segment of the equity capital markets in which issuers can raise tens of billions of dollars in a single transaction. SpaceX’s June 2026 and Anthropic’s November 2026 listings exemplify this development. Their combined base offerings amounted to $156.34 billion, with approximately $23.45 billion of further issuance through their OAOs. Yet the syndicates received no additional underwriting commission on those shares (Reuters, 2026a). The economic significance of these transactions extends beyond their scale: they illustrate the capacity of prominent issuers to renegotiate the distribution of compensation within a financial instrument.</p>
-<p>The Over-Allotment Option (OAO), also called the greenshoe option, is conventionally granted by the issuer or selling shareholder to the underwriting syndicate. Its function is closely connected to an initial short position established during IPO allocation. The syndicate can acquire shares at a contractual price or purchase existing shares in the aftermarket. The arrangement reduces the risk of covering an initial short at elevated prices, while preserving an opportunity to repurchase at lower prices. The value of the arrangement is therefore not exhausted by the commission earned when the contractual call is exercised.</p>
-<p>Earlier research provides a substantial foundation for analysing this mechanism. Aggarwal (2000) and Ellis, Michaely and O’Hara (2000) examine actual underwriting and aftermarket trading behaviour. Fishe (2002) models the interaction between investor demand, IPO pricing, and the underwriter’s exercise policy. Boehmer and Fishe (2004) offer a transaction-level case study of dynamic short covering. Bajo, Barbi, and Petrella (2017) quantify the put-equivalent value of the overallotment arrangement, while Jiao, Kutsuna, and Smith (2017) investigate the benefits accruing to issuers.</p>
+<h2 class="anchored" data-anchor-id="introduction">1. Introduction</h2>
+<p>The expansion of private tech companies has created a distinctive segment of the equity capital markets in which issuers can raise tens of billions of dollars in a single transaction. SpaceX’s June 2026 and Anthropic’s November 2026 listings exemplify this development. Their combined base offerings amounted to $156.34 billion, with approximately $23.45 billion of further issuance through their OAOs. Yet the syndicates received no additional underwriting commission on those shares (<a href="#ref-reuters-a">Reuters, 2026a</a>). The economic significance of these transactions extends beyond their scale: they illustrate the capacity of prominent issuers to renegotiate the distribution of compensation within a financial instrument.</p>
+<p>The Over-Allotment Option (OAO), also called the <em>greenshoe option</em>, is conventionally granted by the issuer or selling shareholder to the underwriting syndicate. Its function is closely connected to an initial short position established during IPO allocation. The syndicate can acquire shares at a contractual price or purchase existing shares in the aftermarket. The arrangement reduces the risk of covering an initial short at elevated prices, while preserving an opportunity to repurchase at lower prices. The value of the arrangement is therefore not exhausted by the commission earned when the contractual call is exercised.</p>
+<p>Earlier research provides a substantial foundation for analysing this mechanism. <a href="#ref-aggarwal">Aggarwal (2000)</a> and <a href="#ref-ellis">Ellis, Michaely, and O’Hara (2000)</a> examine actual underwriting and aftermarket trading behaviour. <a href="#ref-fishe">Fishe (2002)</a> models the interaction between investor demand, IPO pricing, and the underwriter’s exercise policy. <a href="#ref-boehmer">Boehmer and Fishe (2004)</a> offer a transaction-level case study of dynamic short covering. <a href="#ref-bajo">Bajo, Barbi, and Petrella (2017)</a> quantify the put-equivalent value of the overallotment arrangement, while <a href="#ref-jiao">Jiao, Kutsuna, and Smith (2017)</a> investigate the benefits accruing to issuers.</p>
 <p>The present study builds on these contributions. Its principal questions are:</p>
 <ol type="1">
 <li>Why could SpaceX and Anthropic negotiate zero incremental OAO commission, and why could the syndicates accept it?</li>
@@ -311,244 +298,242 @@ window.Quarto = {
 <li>When is immediate exercise economically preferable to retaining covering flexibility?</li>
 <li>How do the observed outcomes of the two IPOs relate to the theoretical tension between underwriting profitability and aftermarket support?</li>
 </ol>
-<p>The empirical scope is restricted to the two IPOs. Historical academic findings provide context rather than a dataset to be replicated.</p>
+<p>The analysis centres on the two transactions; comparable IPOs supply pre-listing calibration proxies rather than a separate historical study.</p>
 </section>
 <section id="the-oao-as-a-financial-engineering-mechanism" class="level2">
-<h2 class="anchored" data-anchor-id="the-oao-as-a-financial-engineering-mechanism">The OAO as a financial engineering mechanism</h2>
+<h2 class="anchored" data-anchor-id="the-oao-as-a-financial-engineering-mechanism">2. The OAO as a financial engineering mechanism</h2>
 <section id="contract-and-transaction-sequence" class="level3">
-<h3 class="anchored" data-anchor-id="contract-and-transaction-sequence">Contract and transaction sequence</h3>
-<p>In a firm-commitment initial offering, the syndicate purchases the base shares at the offering price less an agreed underwriting discount. Denote the offer price by <span class="math inline">\(P_0\)</span>, the base share quantity by <span class="math inline">\(Q_0\)</span>, and the base commission rate by <span class="math inline">\(g_0\)</span>. The gross base fee is <span class="math inline">\(Q_0P_0g_0\)</span>, assuming the full base offering is distributed. The OAO grants a right to acquire up to <span class="math inline">\(Q_g=\alpha Q_0\)</span> additional shares, where <span class="math inline">\(\alpha\)</span> is the contractual fraction. In this study the option is assumed to be restricted to covering eligible overallotments; its unused capacity is not treated as a freely tradeable call.</p>
-<p>The syndicate may allocate <span class="math inline">\(Q_0+Q_s\)</span> shares at the IPO price, where <span class="math inline">\(Q_s\)</span> is the initial short position. This sale occurs as part of the distribution, not necessarily at secondary-market prices. The short position can subsequently be closed by exercising OAO, open-market repurchases, or a combination of those. Settlement and lending arrangements determine the timing of cash availability and share delivery. The contractual acquisition price is</p>
+<h3 class="anchored" data-anchor-id="contract-and-transaction-sequence">2.1. Contract and transaction sequence</h3>
+<p>In a firm-commitment initial offering, the syndicate purchases the base shares at the offering price less an agreed underwriting discount. Denote the offer price by <span class="math inline">\(P_0\)</span>, the base share quantity by <span class="math inline">\(Q_0\)</span>, and the base commission rate by <span class="math inline">\(g_0\)</span>. The gross base fee is <span class="math inline">\(Q_0P_0g_0\)</span>, assuming the full base offering is distributed. The OAO grants a right to acquire up to <span class="math inline">\(Q_g=\alpha Q_0\)</span> additional shares, where <span class="math inline">\(\alpha\)</span> is the contractual fraction. In this study, the option is assumed to be restricted to covering eligible overallotments; its unused capacity is not treated as a freely tradeable call.</p>
+<p>During bookbuilding, the syndicate solicits indications of demand within an indicative prospectus filing range, which may be revised before final pricing. The syndicate may allocate <span class="math inline">\(Q_0+Q_s\)</span> shares at the IPO price, where <span class="math inline">\(Q_s\)</span> is the initial short position. This sale occurs as part of the distribution, not necessarily at secondary-market prices. The short position can subsequently be closed by exercising OAO, open-market repurchases, or a combination of those. Settlement and lending arrangements determine the timing of cash availability and share delivery. The contractual acquisition price is</p>
 <p><span id="eq-strike"><span class="math display">\[K=P_0(1-g_g), \qquad f_g=P_0g_g, \tag{1}\]</span></span></p>
 <p>where <span class="math inline">\(g_g\)</span> is the OAO commission rate and <span class="math inline">\(f_g\)</span> is the corresponding per-share discount. There is no requirement for the two commission rates to be equal. When <span class="math inline">\(g_g=0\)</span>, the strike equals the offering price.</p>
 <p>If additional shares are newly issued, exercising the option is a primary issuance even though public trading may already have begun. Purchases of existing shares in the aftermarket, by contrast, are secondary-market transactions. The option thus functions as a contingent issuance-size adjustment alongside the hedge against higher covering costs.</p>
-<p><strong>[Figure placeholder 1: Transaction sequence from IPO allocation to exercise or aftermarket covering; distinguish primary from secondary cash flows.]</strong></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-1.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1. Transaction sequence from negotiation to short closure.</figcaption>
+</figure>
+</div>
 </section>
 <section id="regulatory-boundaries-and-residual-risks" class="level3">
-<h3 class="anchored" data-anchor-id="regulatory-boundaries-and-residual-risks">Regulatory boundaries and residual risks</h3>
-<p>FINRA Rule 5110(g)(9) identifies a firm-commitment overallotment option exceeding 15% of the base offering as a prohibited underwriting arrangement, subject to the rule’s scope and applicable exemptions. SEC Regulation M Rule 104 separately governs stabilising activities and syndicate covering transactions. Formal stabilisation and market making are distinct activities: the former supports an orderly distribution under specific rules, while the latter generally provides ongoing liquidity. Syndicate covering can provide buying support without constituting a formal stabilising bid.</p>
+<h3 class="anchored" data-anchor-id="regulatory-boundaries-and-residual-risks">2.2. Regulatory boundaries and residual risks</h3>
+<p><a href="#ref-finra">FINRA Rule 5110(g)(9)</a> identifies a firm-commitment overallotment option exceeding 15% of the base offering as a prohibited underwriting arrangement, subject to the rule’s scope and applicable exemptions. <a href="#ref-sec">SEC Regulation M Rule 104</a> separately governs stabilising activities and syndicate covering transactions. A formal stabilising bid is an order placed for the purpose of pegging, fixing, or maintaining the price of a security during a distribution, subject to Rule 104’s conditions, including price limitations and applicable notice requirements. Ordinary market making supplies ongoing two-sided liquidity; a syndicate covering transaction purchases securities to reduce a short position created in the distribution. The latter may provide buying support without constituting a formal stabilising bid.</p>
 <p>The cap on the contractual option does not establish a cap on all syndicate shorts. Let <span class="math inline">\(\gamma=Q_s/Q_0\)</span> denote the initial overallotment fraction. Covered and uncovered quantities are</p>
 <p><span id="eq-coverage"><span class="math display">\[Q_c=\min(Q_s,Q_g)=Q_0\min(\gamma,\alpha),\qquad Q_n=(Q_s-Q_g)^+=Q_0(\gamma-\alpha)^+, \tag{2}\]</span></span></p>
 <p>For <span class="math inline">\(Q_s&gt;0\)</span>, the covered fraction is <span class="math inline">\(\omega=Q_c/Q_s\)</span>. If <span class="math inline">\(\gamma&gt;\alpha\)</span>, the uncovered portion retains exposure to increasing market prices. The contractual hedge does not eliminate financing, operational, or execution costs. The underwriting commitment on the base offering can separately generate unsold inventory risk.</p>
 </section>
 </section>
 <section id="literature-review-and-underwriting-incentives" class="level2">
-<h2 class="anchored" data-anchor-id="literature-review-and-underwriting-incentives">Literature review and underwriting incentives</h2>
-<section id="evidence-on-stabilisation-and-short-positions" class="level3">
-<h3 class="anchored" data-anchor-id="evidence-on-stabilisation-and-short-positions">Evidence on stabilisation and short positions</h3>
-<p>Aggarwal (2000) analyses detailed records for 114 US IPOs in 1997. Formal stabilising bids were absent from the sample, while aftermarket short covering was widespread. The mean initial short position was 17.08% of base shares, exceeding the conventional 15% option capacity. Among offerings involving aftermarket repurchases, the reported mean quantity covered was 10.75% of base shares, across approximately 22 transactions and 16.6 days; the reported covering loss averaged 3.61% of underwriting fees.</p>
-<p>Table II in Aggarwal reveals how the covering strategy differs with initial returns. Of the 42 IPOs with first-day returns of at most 5%, 33 involved aftermarket covering, against 28 of 72 IPOs with stronger initial returns. In the two covering groups, the mean initial short was 21.55% and 18.81%, respectively. Mean aftermarket covering gains were 1.25% of gross underwriting spread for the weaker group, while the stronger group recorded a 9.78% loss. The corresponding mean covering periods were 14.21 and 19.58 days. These findings show why it is useful to retain uncovered exposure in the general valuation, but they do not establish that every IPO requires such a position.</p>
-<p>Table III further relates covering to the final price relative to the amended filing range: aftermarket covering occurred in 34.48% of above-range offerings and 80.95% of below-range offerings. Table V documents selective use of penalty bids, while Table VI relates covering and exercise quantities to subsequent returns. The estimated association between exercise quantity and cumulative market-adjusted returns is positive; the association with aftermarket covering is negative and weaker when exercise is included. These relationships are consistent with the syndicate responding to the strength of the IPO, rather than demonstrating that exercise independently causes appreciation. Endogeneity is especially important when interpreting the two contemporary cases.</p>
+<h2 class="anchored" data-anchor-id="literature-review-and-underwriting-incentives">3. Literature review and underwriting incentives</h2>
+<section id="stabilisation-through-short-covering" class="level3">
+<h3 class="anchored" data-anchor-id="stabilisation-through-short-covering">3.1. Stabilisation through short covering</h3>
+<p>The initial short position provides the operational link between IPO allocation and aftermarket stabilisation. <a href="#ref-aggarwal">Aggarwal (2000)</a> finds that US underwriters frequently relied on syndicate short covering rather than formal stabilising bids. The average initial short in the historical sample was 17.08% of the base offering, exceeding the conventional 15% contractual capacity. Short covering was more common in weaker offerings and in deals priced below the amended filing range. It was not necessarily profitable: underwriters sometimes incurred covering losses, demonstrating that aftermarket intervention cannot be explained solely by the pursuit of immediate trading gains.</p>
+<p>These observations motivate the separation of covered and uncovered exposures in the present framework. The covered short benefits from a contractual acquisition ceiling, whereas a naked short retains sensitivity to increasing aftermarket prices. Stabilisation can therefore involve both a reduction in downside price pressure and material risk to the syndicate.</p>
+<p><a href="#ref-ellis">Ellis, Michaely, and O’Hara (2000)</a> document the importance of lead underwriters in providing aftermarket liquidity and identify underwriting fees as the dominant compensation component in their historical sample. Market-making income is economically distinct from the proceeds of OAO-related covering. This distinction is central to the two zero-commission transactions.</p>
 </section>
-<section id="market-making-and-underwriting-profitability" class="level3">
-<h3 class="anchored" data-anchor-id="market-making-and-underwriting-profitability">Market making and underwriting profitability</h3>
-<p>Ellis, Michaelyو and O’Hara (2000) study 306 Nasdaq IPOs from 1996–1997. Their analysis shows that lead underwriters provided substantial aftermarket liquidity and that underwriting fees remained the principal compensation source in their historical sample. The distinction between dealer profits and syndicate covering profits is critical: a bank can earn trading spreads on transactions unrelated to the OAO.</p>
-<p>Their inventory accounting separates changes in overnight inventory value from the value of net trades, and adjusts for the short arising from the initial overallotment. A compact general cash-flow identity for a dealer with signed inventory <span class="math inline">\(I_{t-1}\)</span>, signed trade quantities <span class="math inline">\(\Delta I_{tj}\)</span> at execution prices <span class="math inline">\(X_{tj}\)</span>, and closing mark <span class="math inline">\(M_t\)</span> is</p>
-<p><span id="eq-inventory"><span class="math display">\[\Delta\Pi_{\mathrm{dealer},t}=I_{t-1}(M_t-M_{t-1})+\sum_j\Delta I_{tj}(M_t-X_{tj}). \tag{3}\]</span></span></p>
-<p>This is an independently stated accounting identity, not a reproduction of their exact attribution convention. It includes intraday round trips, so a separately reported trading profit must not be added to it again. For example, their Market Makers’ Profits reports mean lead-underwriter cumulative inventory profit of $80,000 and trading profit of $208,000 at day 60, totalling $288,000. They justify separating base compensation, OAO covering cash flows and other trading income. The present model excludes unrelated proprietary activity.</p>
+<section id="pricing-incentives-and-distribution-risk" class="level3">
+<h3 class="anchored" data-anchor-id="pricing-incentives-and-distribution-risk">3.2. Pricing incentives and distribution risk</h3>
+<p><a href="#ref-fishe">Fishe (2002)</a> connects offer pricing and covering decisions to anticipated demand and share flipping. IPO flipping is the resale in the aftermarket of shares obtained through the original IPO allocation, typically within a short period after listing. Flipping creates supply that can reduce aftermarket prices and affect the syndicate’s ability to close its short.</p>
+<p><a href="#ref-fishe">Fishe’s</a> model assumes a demand schedule that depends on the offer price, anticipated supply from flippers, and a profit-maximising underwriter. Let <span class="math inline">\(D(P)\)</span> denote anticipated demand and <span class="math inline">\(D_f(P)\)</span> anticipated flipping at candidate price <span class="math inline">\(P\)</span>. Cold offerings have demand below the base issue, weak offerings have insufficient excess demand to absorb flipping, and hot offerings have excess demand greater than expected flipping. In the oversold scenario, an adaptation of the profit function allowing separate base and OAO spreads is</p>
+<p><span id="eq-fishe"><span class="math display">\[\Pi(P)=g_0PQ_0+(P-S)[D(P)-Q_0]+C\big(P(1-g_g)\big)\min(D(P)-Q_0,\alpha Q_0). \tag{3}\]</span></span></p>
+<p>Here <span class="math inline">\(S\)</span> is an aftermarket valuation input and <span class="math inline">\(C(K)\)</span> the per-share contractual call value. The formulation applies to excess demand; the undersold scenario also involves inventory risk on the base commitment. It motivates modelling the short separately from the contractual hedge.</p>
+<p>The model indicates that the OAO can encourage lower offer pricing under particular demand and flipping assumptions. The underwriter nevertheless faces competing incentives: higher offer prices increase fee income at a fixed commission rate, while lower prices can improve distribution certainty and reduce inventory exposure. A covered short can also benefit from a price decline through cheaper market purchases. These relationships establish a theoretical conflict of interest without implying that underpricing or withholding support is universally optimal.</p>
 </section>
-<section id="pricing-incentives-and-the-possibility-of-conflicting-objectives" class="level3">
-<h3 class="anchored" data-anchor-id="pricing-incentives-and-the-possibility-of-conflicting-objectives">Pricing incentives and the possibility of conflicting objectives</h3>
-<p>Fishe (2002) models the underwriter’s choice of IPO price given demand and expected stock flipping. If <span class="math inline">\(D(P)\)</span> denotes anticipated demand at offer price <span class="math inline">\(P\)</span> and <span class="math inline">\(D_f(P)\)</span> denotes the quantity expected to be flipped, the model distinguishes cold offerings with <span class="math inline">\(D(P)&lt;Q_0\)</span>, weak offerings where <span class="math inline">\(D(P)\ge Q_0\)</span> but flipping exceeds excess demand, and hot offerings where <span class="math inline">\(D(P)&gt;Q_0+D_f(P)\)</span>. Its theoretical results include a tendency towards lower offer prices in the presence of the OAO under the paper’s assumptions, and a relationship between demand elasticity and optimal pricing.</p>
-<p>In the oversold scenario of Fishe’s profit function, separating the two contractual spreads, <em>gross economic compensation</em> has the form</p>
-<p><span id="eq-fishe"><span class="math display">\[\Pi(P)=g_0PQ_0+(P-S)[D(P)-Q_0]+C\big(P(1-g_g)\big)\min(D(P)-Q_0,\alpha Q_0). \tag{4}\]</span></span></p>
-<p>Here <span class="math inline">\(S\)</span> is an aftermarket valuation input and <span class="math inline">\(C(K)\)</span> is the per-share contractual call value. This adaptation applies to the oversold scenario only; Fishe’s undersold scenario includes losses or gains on unsold base inventory. It provides the conceptual basis for modelling covered and naked shorts jointly.</p>
-<p>The underwriter’s incentives are not identical to those of the issuer. A lower offer price can facilitate distribution and reduce base inventory risk, while a higher offer price increases gross proceeds and, for a given fee rate, base fees. The combined covered position may generate additional profits from a decline in the aftermarket price. Fishe’s optimisation results depend on demand elasticity and the expected supply from stock flippers. They should not be interpreted as an unconditional prediction that every OAO produces deliberate IPO underpricing. Neither public offering provides the proprietary demand curve required to estimate an optimal offer price.</p>
+<section id="exercise-timing-and-the-value-of-retaining-flexibility" class="level3">
+<h3 class="anchored" data-anchor-id="exercise-timing-and-the-value-of-retaining-flexibility">3.3. Exercise timing and the value of retaining flexibility</h3>
+<p><a href="#ref-boehmer">Boehmer and Fishe (2004)</a> examine proprietary syndicate transactions for a large NYSE IPO. Despite initial appreciation of approximately 15%, the underwriter retained the OAO and eventually covered the initial short through market purchases. The covering gain amounted to 52% of their US gross underwriting spread, compared with approximately 15% obtainable through conventional exercise. This shows that a favourable opening does not, by itself, establish immediate exercise as the economically optimal action.</p>
+<p>The study also links covering decisions to profitability, liquidity, and recent price movements. Purchases can provide liquidity during periods of selling pressure, while delaying closure preserves the opportunity to acquire shares at lower prices. A profitable covering opportunity can disappear before the entire short is closed. The interaction between time, funding, execution, and the remaining optionality motivates a dynamic decision framework rather than a static exercise threshold.</p>
 </section>
-<section id="clinical-evidence-on-retaining-optionality" class="level3">
-<h3 class="anchored" data-anchor-id="clinical-evidence-on-retaining-optionality">Clinical evidence on retaining optionality</h3>
-<p>Boehmer and Fishe (2004) provide a particularly relevant precedent for this comparative research. The authors examine a large anonymous NYSE IPO with proprietary records of the lead underwriter’s short-covering trades. The initial short position was 15.01% of global offering shares, against an OAO capacity of 15%. The share price initially rose by approximately 15%, but the syndicate retained the option rather than exercising. It subsequently covered the entire short through 1,085 market purchases. The covering gain was equivalent to 52% of the US gross underwriting spread, compared with approximately 15% that could have been obtained through conventional exercise.</p>
-<p>The study demonstrate that covering was intermittent, not a uniform daily liquidation. Around 15% of the short was purchased at the offer price during the initial support period; later trades predominantly followed the market price. The profitability indicator (price below the discounted offer price) is positive in both logit models. Volatility, recent momentum, and measures of illiquidity also enter positively. The authors interpret positive momentum conditional on profitability as a tendency to buy after prices begin recovering. The findings show that waiting for further declines is not riskless: a profitable repurchase opportunity can disappear.</p>
-<p>Their structural VAR distinguishes regular signed order flow, syndicate covering, and quote revisions. They also estimate that an ordinary 10,000-share sale reduced the quote midpoint permanently by 0.143 cents, compared with 0.024 cents for a sale into the underwriter’s covering bid. This is consistent with liquidity provision in that historical case. The coefficients are not portable market-impact parameters for the two 2026 IPOs, given differences in scale, trading infrastructure and issuer characteristics.</p>
-<p>The contrast with SpaceX and Anthropic is notable. Both contemporary syndicates exercised in full shortly after listing, despite lacking incremental exercise commission. The historical case illustrates the economic value that may be surrendered by early exercise, but cannot establish what either contemporary syndicate should have done without its funding and settlement constraints.</p>
-</section>
-<section id="economic-value-and-issuer-benefits" class="level3">
-<h3 class="anchored" data-anchor-id="economic-value-and-issuer-benefits">Economic value and issuer benefits</h3>
-<p>Bajo, Barbi and Petrella (2017) explicitly value the combined short and call as a put-equivalent payoff plus minimum gross compensation. Their US sample consists of 6,399 offerings with an OAO and 415 without one. They report median proceeds of $45.84 million and $98.15 million, respectively, and median gross spreads of 7% and 6.5%. Median annualised volatility is 54% and 41%.</p>
-<p>Bajo et al.’s benchmark estimates approximately 1.5% of base proceeds in economic OAO value, comprising 1.05% minimum spread and 0.45% put-equivalent value. Their valuation assumes a 30-day horizon, zero interest, and realised aftermarket volatility as model input. They acknowledge the European-style approximation and skewness of initial returns. A retrospective calculation allowing for observed market volume produces a gain of approximately 1.44% of proceeds; conditional on market purchases being preferable, the reported gain is 1.86%.</p>
-<p>The authors question whether issuers receive sufficient benefits through lower fees, less underpricing, or more stabilisation. Jiao, Kutsuna and Smith (2017), by contrast, exploit the introduction of OAOs in Japan and address endogenous adoption through an instrumental-variable framework. They report a positive association between previous six-month OAO adoption and current adoption, report a positive coefficient on direct underwriting fees (0.00616), negative coefficients on underpricing (-0.26355), and total issue cost (-0.25450), and a positive coefficient on shares offered relative to outstanding shares (0.49169). Filing range width is lower and the aftermarket volatility ratio is lower at weaker statistical significance; six-month adjusted return and original-to-offer-price revision are not statistically significant in the reported specification. The OLS results differ materially for several outcomes.</p>
-<p>Taken together, these studies indicate that embedded derivative value and direct issuance costs does not necessarily move in the same direction. An issuer may pay for valuable underwriting flexibility while achieving a lower total cost of capital. Conversely, an issuer with exceptional negotiating power may preserve the mechanism while reducing its explicit compensation component.</p>
-</section>
-<section id="opportunities-for-further-research" class="level3">
-<h3 class="anchored" data-anchor-id="opportunities-for-further-research">Opportunities for further research</h3>
-<p>The increasing scale of technology IPOs and the bargaining power of established private companies create an opportunity to extend existing OAO research. Earlier valuation frameworks predominantly reflect conventional commission structures, whereas the SpaceX and Anthropic transactions allow the contractual spread and residual derivative value to be examined separately. Forward-looking volatility estimates and explicit financing adjustments can improve the relevance of analytical benchmarks for underwriting decisions. Dynamic covering models can further connect embedded optionality to balance-sheet efficiency and aftermarket liquidity. Collaboration between researchers and ECM practitioners, particularly through anonymised syndicate transaction records, could help establish how model-based value influences negotiated terms and how exercise policies balance commercial objectives with orderly issuance. The contribution here is a contract-specific analytical extension, not a claim that these topics have never been studied.</p>
+<section id="embedded-option-economics-and-issuer-bargaining-power" class="level3">
+<h3 class="anchored" data-anchor-id="embedded-option-economics-and-issuer-bargaining-power">3.4. Embedded option economics and issuer bargaining power</h3>
+<p><a href="#ref-bajo">Bajo, Barbi, and Petrella (2017)</a> explicitly recognise the combination of a short position and the contractual call as a put-equivalent position with minimum gross compensation. Their benchmark estimates aggregate OAO economic value at approximately 1.5% of base proceeds, including 1.05% minimum spread and 0.45% downside optionality. They apply a European-style valuation with 30-day maturity, zero risk-free interest, and realised aftermarket volatility, while recognising the limitations of the assumed return distribution and early-exercise approximation.</p>
+<p>This decomposition is especially relevant to a contract with no incremental commission: eliminating the spread does not eliminate the put-equivalent payoff. The present framework generalises the benchmark to allow the initial short to exceed contractual capacity, retains risk-free discounting, and incorporates additional carrying expenses explicitly.</p>
+<p><a href="#ref-jiao">Jiao, Kutsuna, and Smith (2017)</a> examine the introduction of OAOs in Japan, addressing endogenous adoption through instrumental variables. Their results associate option adoption with higher direct underwriting fees but lower underpricing and total issuance costs, as well as greater issuance capacity. The findings suggest that issuers can benefit from financing flexibility even when an option increases direct compensation. This creates a useful contrast with increasingly powerful mega-IPO issuers that can retain the contractual flexibility while negotiating away its explicit exercise fee.</p>
+<p>The unresolved question motivating this study is how the risk-management and compensation components of the OAO interact under zero-spread contracts, pre-listing uncertainty, uncovered shorts, and funding costs are incorporated.</p>
 </section>
 </section>
 <section id="mathematical-foundations-of-valuation" class="level2">
-<h2 class="anchored" data-anchor-id="mathematical-foundations-of-valuation">Mathematical foundations of valuation</h2>
+<h2 class="anchored" data-anchor-id="mathematical-foundations-of-valuation">4. Mathematical foundations of valuation</h2>
 <section id="phase-i-general-payoff-and-european-style-option-framework" class="level3">
-<h3 class="anchored" data-anchor-id="phase-i-general-payoff-and-european-style-option-framework">Phase I: General payoff and European-style option framework</h3>
+<h3 class="anchored" data-anchor-id="phase-i-general-payoff-and-european-style-option-framework">4.1. Phase I: General payoff and European-style option framework</h3>
 <p>Consider a syndicate that has fully distributed its base offering and sold <span class="math inline">\(Q_s\)</span> additional shares at <span class="math inline">\(P_0\)</span>. The covered quantity <span class="math inline">\(Q_c\)</span> is protected by an OAO with strike <span class="math inline">\(K=P_0(1-g_g)\)</span>, while <span class="math inline">\(Q_n=Q_s-Q_c\)</span> remains uncovered. In the initial benchmark all shares are covered at the contractual expiration <span class="math inline">\(T\)</span>. We assume no dividends, default, restrictions on use of initial proceeds, or transaction costs, and treat the underlying market price <span class="math inline">\(S_T\)</span> as unaffected by covering activity. These are modelling assumptions, not documented characteristics of the case-study syndicates.</p>
 <p>The gross nominal payoff from the short position is <span class="math inline">\(Q_s(P_0-S_T)\)</span>. The call reduces acquisition costs by <span class="math inline">\(Q_c(S_T-K)^+\)</span>. It is a contractual acquisition right, not a separately realised sale of an option. Adding the two components yields</p>
-<p><span id="eq-shortcall"><span class="math display">\[\Pi_{\mathrm{OA},T}=Q_s(P_0-S_T)+Q_c(S_T-K)^+. \tag{5}\]</span></span></p>
+<p><span id="eq-shortcall"><span class="math display">\[\Pi_{\mathrm{OA},T}=Q_s(P_0-S_T)+Q_c(S_T-K)^+. \tag{4}\]</span></span></p>
 <p>For the covered shares, use the identity <span class="math inline">\(S_T-K=(S_T-K)^+-(K-S_T)^+\)</span> to obtain</p>
 <p><span class="math display">\[P_0-S_T+(S_T-K)^+=P_0-K+(K-S_T)^+=f_g+(K-S_T)^+.\]</span></p>
 <p>Consequently,</p>
-<p><span id="eq-payoff"><span class="math display">\[\boxed{\Pi_{\mathrm{OA},T}=Q_c[f_g+(K-S_T)^+]+Q_n(P_0-S_T).} \tag{6}\]</span></span></p>
+<p><span id="eq-payoff"><span class="math display">\[\boxed{\Pi_{\mathrm{OA},T}=Q_c[f_g+(K-S_T)^+]+Q_n(P_0-S_T).} \tag{5}\]</span></span></p>
 <p>This is the general baseline. The full distribution’s gross nominal compensation is <span class="math inline">\(Q_0P_0g_0+\Pi_{\mathrm{OA},T}\)</span>. The covered component has a minimum nominal payoff of <span class="math inline">\(Q_cf_g\)</span>; the uncovered component has no upper bound on losses as the share price rises. The bound on the covered component does not apply to the net result after costs.</p>
-<p>Bajo et al.’s simplified equation is recovered when <span class="math inline">\(Q_s=Q_c=\alpha Q_0\)</span>, <span class="math inline">\(Q_n=0\)</span> and <span class="math inline">\(g_0=g_g\)</span>. Their indicator representation distinguishes exercise from market covering. In the present notation the general corresponding form is</p>
-<p><span id="eq-indicator"><span class="math display">\[\Pi_T=Q_0P_0g_0+Q_cf_g\mathbf 1_{S_T\ge K}+Q_c(P_0-S_T)\mathbf 1_{S_T&lt;K}+Q_n(P_0-S_T). \tag{7}\]</span></span></p>
+<p><a href="#ref-bajo">Bajo et al.’s</a> simplified equation is recovered when <span class="math inline">\(Q_s=Q_c=\alpha Q_0\)</span>, <span class="math inline">\(Q_n=0\)</span> and <span class="math inline">\(g_0=g_g\)</span>. Their indicator representation distinguishes exercise from market covering. In the present notation the general corresponding form is</p>
+<p><span id="eq-indicator"><span class="math display">\[\Pi_T=Q_0P_0g_0+Q_cf_g\mathbf 1_{S_T\ge K}+Q_c(P_0-S_T)\mathbf 1_{S_T&lt;K}+Q_n(P_0-S_T). \tag{6}\]</span></span></p>
 <p>The zero-commission case is obtained only after deriving the general expression: set <span class="math inline">\(g_g=0\)</span>, so <span class="math inline">\(K=P_0\)</span>. Then</p>
-<p><span id="eq-zero-payoff"><span class="math display">\[\boxed{\Pi_{\mathrm{OA},T}=Q_c(P_0-S_T)^++Q_n(P_0-S_T).} \tag{8}\]</span></span></p>
-<p><strong>[Figure placeholder 2: Payoff per shorted share for full, partial and zero coverage; compare positive OAO commission with zero commission.]</strong></p>
+<p><span id="eq-zero-payoff"><span class="math display">\[\boxed{\Pi_{\mathrm{OA},T}=Q_c(P_0-S_T)^++Q_n(P_0-S_T).} \tag{7}\]</span></span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-2.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 2. Terminal payoff characteristics of covered and uncovered overallotment positions under conventional and zero-commission underwriting contracts. The 87.82% coverage scenario reflects the historical average initial short position reported by Aggarwal (2000), assuming a 15% contractual OAO capacity.</figcaption>
+</figure>
+</div>
+<p>Full contractual coverage establishes a minimum nominal payoff equal to the applicable OAO discount, while preserving the potential gains from purchasing shares below the strike price. As contractual coverage decreases, the syndicate becomes increasingly exposed to adverse price appreciation. Under zero-commission contracts, the fully covered position retains downside optionality without generating a positive minimum nominal payoff.</p>
 </section>
 <section id="expected-compensation-and-comparative-statics" class="level3">
-<h3 class="anchored" data-anchor-id="expected-compensation-and-comparative-statics">Expected compensation and comparative statics</h3>
+<h3 class="anchored" data-anchor-id="expected-compensation-and-comparative-statics">4.2. Expected compensation and comparative statics</h3>
 <p>Let <span class="math inline">\(A=\{S_T&lt;K\}\)</span> and <span class="math inline">\(\pi=\Pr(A)\)</span> under a specified real-world distribution. The covered portion of expected nominal compensation is</p>
 <p><span class="math display">\[\mathbb E[\Pi_c]=Q_c[(1-\pi)f_g+\pi(P_0-\mathbb E[S_T\mid A])].\]</span></p>
-<p>Equivalently,</p>
+<p>Since <span class="math inline">\(P_0=K+f_g\)</span>, the market-covering payoff can also be expressed as <span class="math inline">\(f_g+(K-S_T)\)</span>. The contractual discount therefore constitutes the minimum gross economic payoff under either covering route, allowing the expression to be rewritten as a deterministic compensation component and an expected put-equivalent payoff. Equivalently,</p>
 <p><span class="math display">\[\mathbb E[\Pi_c]=Q_c[f_g+\int_0^K(K-s)dF(s)],\]</span></p>
-<p>where <span class="math inline">\(F\)</span> is the continuous distribution function of the non-negative terminal stock price. This extends the structure of Bajo et al.&nbsp;Their displayed comparative statics use a conditional expectation on an event that depends on the strike; a derivative holding that conditional expectation fixed is not generally a total derivative. We instead differentiate the payoff integral, holding the distribution and quantities fixed. Since the boundary integrand vanishes at <span class="math inline">\(s=K\)</span>,</p>
+<p>where <span class="math inline">\(F\)</span> is the continuous distribution function of the non-negative terminal stock price. This extends the structure of <a href="#ref-bajo">Bajo et al.</a> Their displayed comparative statics use a conditional expectation on an event that depends on the strike; a derivative holding that conditional expectation fixed is not generally a total derivative. We instead differentiate the payoff integral, holding the distribution and quantities fixed. Since the boundary integrand vanishes at <span class="math inline">\(s=K\)</span>,</p>
 <p><span class="math display">\[\frac{\partial}{\partial K}\int_0^K(K-s)dF(s)=F(K).\]</span></p>
 <p>As <span class="math inline">\(\partial K/\partial g_g=-P_0\)</span> and <span class="math inline">\(\partial f_g/\partial g_g=P_0\)</span>,</p>
-<p><span id="eq-fee-physical"><span class="math display">\[\boxed{\frac{\partial\mathbb E[\Pi_c]}{\partial g_g}=Q_cP_0[1-F(K)].} \tag{9}\]</span></span></p>
-<p>The value of changing the commission depends on the probability that exercise is the cheaper terminal covering route. This derivative is a partial sensitivity; it is not a prediction of how a negotiated fee change affects demand, initial short size, or equilibrium aftermarket prices. Similarly, holding <span class="math inline">\(F\)</span>, <span class="math inline">\(Q_0\)</span>, <span class="math inline">\(Q_s\)</span>, and commission rates fixed, <span class="math inline">\(\partial\mathbb E[\Pi_T]/\partial P_0=Q_0g_0+Q_c[g_g+(1-g_g)F(K)]+Q_n\)</span>. Total pricing incentives also depend on the endogenous distribution of aftermarket prices, so this expression cannot substitute for Fishe’s demand model.</p>
+<p><span id="eq-fee-physical"><span class="math display">\[\boxed{\frac{\partial\mathbb E[\Pi_c]}{\partial g_g}=Q_cP_0[1-F(K)].} \tag{8}\]</span></span></p>
+<p>The value of changing the commission depends on the probability that exercise is the cheaper terminal covering route. This derivative is a partial sensitivity; it is not a prediction of how a negotiated fee change affects demand, initial short size, or equilibrium aftermarket prices. Similarly, holding <span class="math inline">\(F\)</span>, <span class="math inline">\(Q_0\)</span>, <span class="math inline">\(Q_s\)</span>, and commission rates fixed, <span class="math inline">\(\partial\mathbb E[\Pi_T]/\partial P_0=Q_0g_0+Q_c[g_g+(1-g_g)F(K)]+Q_n\)</span>. Total pricing incentives also depend on the endogenous distribution of aftermarket prices, so this expression cannot substitute for <a href="#ref-fishe">Fishe’s</a> demand model.</p>
 </section>
 <section id="blackscholesmerton-derivation" class="level3">
-<h3 class="anchored" data-anchor-id="blackscholesmerton-derivation">Black–Scholes–Merton derivation</h3>
-<p>At a specified valuation time <span class="math inline">\(t\)</span>, let <span class="math inline">\(S_0\)</span> denote the underlying spot price (or an explicit estimate of fair spot at pricing), <span class="math inline">\(\sigma\)</span> the annualised volatility, <span class="math inline">\(r\)</span> the continuously compounded risk-free rate and <span class="math inline">\(T\)</span> the remaining maturity in years. The European benchmark assumes a frictionless tradeable stock following geometric Brownian motion under a risk-neutral measure <span class="math inline">\(\mathbb Q\)</span>:</p>
+<h3 class="anchored" data-anchor-id="blackscholesmerton-derivation">4.3. Black–Scholes–Merton derivation</h3>
+<p>At a specified valuation time <span class="math inline">\(t\)</span>, let <span class="math inline">\(S_0\)</span> denote the underlying spot price (or an explicit estimate of fair spot at pricing), <span class="math inline">\(\sigma\)</span> the annualised volatility, <span class="math inline">\(r\)</span> the continuously compounded risk-free rate, and <span class="math inline">\(T\)</span> the remaining maturity in years. The European-type benchmark assumes a frictionless tradeable stock following geometric Brownian motion under a risk-neutral measure <span class="math inline">\(\mathbb Q\)</span>:</p>
 <p><span class="math display">\[dS_t=rS_tdt+\sigma S_tdW_t^{\mathbb Q}.\]</span></p>
-<p>The corresponding call value (Black and Scholes, 1973; Merton, 1973) is</p>
+<p>The corresponding call value (<a href="#ref-blackscholes">Black and Scholes, 1973</a>; <a href="#ref-merton73">Merton, 1973</a>) is</p>
 <p><span class="math display">\[C_0=S_0N(d_1)-Ke^{-rT}N(d_2),\]</span></p>
 <p><span class="math display">\[d_1=\frac{\ln(S_0/K)+(r+\sigma^2/2)T}{\sigma\sqrt T},\qquad d_2=d_1-\sigma\sqrt T,\]</span></p>
 <p>where <span class="math inline">\(N\)</span> is the standard normal cumulative distribution function. The initial proceeds <span class="math inline">\(Q_sP_0\)</span> are assumed received and freely available at valuation time. The short stock liability is <span class="math inline">\(Q_sS_0\)</span> and the contractual call offsets a portion of this liability. Thus</p>
-<p><span id="eq-bsm-combined"><span class="math display">\[V_0=Q_s(P_0-S_0)+Q_cC_0. \tag{10}\]</span></span></p>
+<p><span id="eq-bsm-combined"><span class="math display">\[V_0=Q_s(P_0-S_0)+Q_cC_0. \tag{9}\]</span></span></p>
 <p>Using the European put-call parity identity <span class="math inline">\(C_0-p_0=S_0-Ke^{-rT}\)</span>, where <span class="math inline">\(p_0\)</span> denotes the put value,</p>
-<p><span id="eq-bsm-parity"><span class="math display">\[\boxed{V_0=Q_c[P_0-Ke^{-rT}+p_0]+Q_n(P_0-S_0).} \tag{11}\]</span></span></p>
+<p><span id="eq-bsm-parity"><span class="math display">\[\boxed{V_0=Q_c[P_0-Ke^{-rT}+p_0]+Q_n(P_0-S_0).} \tag{10}\]</span></span></p>
 <p>Substituting <span class="math inline">\(K=P_0-f_g\)</span> gives the economic decomposition</p>
-<p><span id="eq-bsm-decompose"><span class="math display">\[V_0=Q_c[P_0(1-e^{-rT})+f_ge^{-rT}+p_0]+Q_n(P_0-S_0). \tag{12}\]</span></span></p>
-<p>The first term within brackets is the benchmark financing component assuming unrestricted initial cash, the second is the discounted minimum spread, and the third is downside optionality. The uncovered component is the mark of the residual short against its original sale proceeds. These are components of the combined strategy, not additional fees paid by the issuer.</p>
+<p><span id="eq-bsm-decompose"><span class="math display">\[V_0=Q_c[P_0(1-e^{-rT})+f_ge^{-rT}+p_0]+Q_n(P_0-S_0). \tag{11}\]</span></span></p>
+<p>The first term within brackets is the benchmark financing component assuming unrestricted initial cash, the second is the discounted minimum spread, and the third is downside optionality. The uncovered component is the mark of the residual short against its original sale proceeds.</p>
 <p>Expanding <span class="math inline">\(p_0=Ke^{-rT}N(-d_2)-S_0N(-d_1)\)</span> gives</p>
-<p><span id="eq-bsm-expanded"><span class="math display">\[\boxed{V_0=Q_c[P_0-S_0N(-d_1)-Ke^{-rT}N(d_2)]+Q_n(P_0-S_0).} \tag{13}\]</span></span></p>
+<p><span id="eq-bsm-expanded"><span class="math display">\[\boxed{V_0=Q_c[P_0-S_0N(-d_1)-Ke^{-rT}N(d_2)]+Q_n(P_0-S_0).} \tag{12}\]</span></span></p>
 <p>Normalising by base proceeds <span class="math inline">\(Q_0P_0\)</span> and writing <span class="math inline">\(m=S_0/P_0\)</span>,</p>
-<p><span id="eq-normalised"><span class="math display">\[\frac{V_0}{Q_0P_0}=\min(\gamma,\alpha)[1-mN(-d_1)-(1-g_g)e^{-rT}N(d_2)]+(\gamma-\alpha)^+(1-m). \tag{14}\]</span></span></p>
-<p>This formulation enables comparison across offerings of different sizes. At the IPO price benchmark <span class="math inline">\(S_0=P_0\)</span>, the uncovered position has zero initial mark under these assumptions, but retains material risk thereafter; a zero mark must not be mistaken for zero risk. With non-zero commission the strike is below the benchmark spot, and <span class="math inline">\(d_1=[-\ln(1-g_g)+(r+\sigma^2/2)T]/(\sigma\sqrt T)\)</span>.</p>
+<p><span id="eq-normalised"><span class="math display">\[\frac{V_0}{Q_0P_0}=\min(\gamma,\alpha)[1-mN(-d_1)-(1-g_g)e^{-rT}N(d_2)]+(\gamma-\alpha)^+(1-m). \tag{13}\]</span></span></p>
+<p>This formulation enables comparison across offerings of different sizes. At the IPO price benchmark <span class="math inline">\(S_0=P_0\)</span>, the uncovered position has zero initial value under these assumptions, but retains material risk thereafter; a zero mark must not be mistaken for zero risk. With non-zero commission the strike is below the benchmark spot, and <span class="math inline">\(d_1=[-\ln(1-g_g)+(r+\sigma^2/2)T]/(\sigma\sqrt T)\)</span>.</p>
 </section>
 <section id="specialisation-to-spacex-and-anthropic" class="level3">
-<h3 class="anchored" data-anchor-id="specialisation-to-spacex-and-anthropic">Specialisation to SpaceX and Anthropic</h3>
+<h3 class="anchored" data-anchor-id="specialisation-to-spacex-and-anthropic">4.4. Specialisation to SpaceX and Anthropic</h3>
 <p>For the zero-commission contracts, set <span class="math inline">\(g_g=0\)</span>. At the illustrative ATM pricing benchmark <span class="math inline">\(S_0=P_0\)</span>, <span class="math inline">\(d_1=(r+\sigma^2/2)\sqrt T/\sigma\)</span> and <span class="math inline">\(d_2=(r-\sigma^2/2)\sqrt T/\sigma\)</span>. The valuation reduces to</p>
-<p><span id="eq-zero-bsm"><span class="math display">\[\boxed{V_0=Q_cP_0[N(d_1)-e^{-rT}N(d_2)].} \tag{15}\]</span></span></p>
+<p><span id="eq-zero-bsm"><span class="math display">\[\boxed{V_0=Q_cP_0[N(d_1)-e^{-rT}N(d_2)].} \tag{14}\]</span></span></p>
 <p>If the initial short is fully covered and equals the contractual capacity, <span class="math inline">\(Q_c=Q_g=\alpha Q_0\)</span>. The additional restrictive assumption <span class="math inline">\(r=0\)</span> produces the exact special case</p>
-<p><span id="eq-zero-ATM"><span class="math display">\[\boxed{\frac{V_0}{Q_0P_0}=\alpha\left[2N\left(\frac{\sigma\sqrt T}{2}\right)-1\right].} \tag{16}\]</span></span></p>
-<p>The principal case model retains non-zero rates and costs. This is a BSM-equivalent economic benchmark, not a uniquely observable arbitrage-free contract price before listing. The initial short proceeds may be unavailable until settlement, and restrictions on use or transfer of the option may prevent replication. An observed first trade is a conditional valuation input, not a price known at underwriting negotiation.</p>
+<p><span id="eq-zero-ATM"><span class="math display">\[\boxed{\frac{V_0}{Q_0P_0}=\alpha\left[2N\left(\frac{\sigma\sqrt T}{2}\right)-1\right].} \tag{15}\]</span></span></p>
+<p>The principal case model retains non-zero rates and costs. This is a BSM-equivalent economic benchmark, not a uniquely observable arbitrage-free contract price before listing. The initial short proceeds may be unavailable until settlement, and restrictions on use or transfer of the option may prevent replication.</p>
 </section>
 <section id="risk-and-fee-sensitivities" class="level3">
-<h3 class="anchored" data-anchor-id="risk-and-fee-sensitivities">Risk and fee sensitivities</h3>
+<h3 class="anchored" data-anchor-id="risk-and-fee-sensitivities">4.5. Risk and fee sensitivities</h3>
 <p>Holding contractual quantities and strike fixed, the frictionless Greeks (Delta, Gamma, and Vega respectively) of the combined position with respect to spot and volatility are</p>
-<p><span class="math display">\[\Delta=-Q_cN(-d_1)-Q_n,\qquad \Gamma=\frac{Q_c\phi(d_1)}{S_0\sigma\sqrt T},\qquad \nu=Q_cS_0\phi(d_1)\sqrt T,\]</span></p>
+<p><span class="math display">\[\Delta=-Q_cN(-d_1)-Q_n ,\qquad \Gamma=\frac{Q_c\phi(d_1)}{S_0\sigma\sqrt T} ,\qquad \nu=Q_cS_0\phi(d_1)\sqrt T,\]</span></p>
 <p>where <span class="math inline">\(\phi\)</span> is the standard normal density and vega is expressed per unit change in annualised volatility. The uncovered component retains delta <span class="math inline">\(-Q_n\)</span> even far above the strike. The covered component has positive gamma and vega. If the underlying falls well below the strike, its delta approaches the negative covered quantity.</p>
 <p>The effect of changing the OAO commission, with spot, maturity, volatility, and quantities held fixed, follows from <span class="math inline">\(\partial C_0/\partial K=-e^{-rT}N(d_2)\)</span>:</p>
-<p><span id="eq-fee-riskneutral"><span class="math display">\[\boxed{\frac{\partial V_0}{\partial g_g}=Q_cP_0e^{-rT}N(d_2).} \tag{17}\]</span></span></p>
-<p>The risk-neutral exercise probability <span class="math inline">\(N(d_2)\)</span> connects this expression to <a href="#eq-fee-physical" class="quarto-xref">Equation&nbsp;9</a>. Eliminating commission increases the strike, increasing the put-equivalent value and partly offsetting the loss of minimum spread. Nevertheless, the derivative is non-negative: under unchanged model inputs, lowering commission reduces the total combined value. The zero-commission contracts make modelling residual optionality more important for understanding compensation, without necessarily making the arrangement more valuable in absolute terms.</p>
+<p><span id="eq-fee-riskneutral"><span class="math display">\[\boxed{\frac{\partial V_0}{\partial g_g}=Q_cP_0e^{-rT}N(d_2).} \tag{16}\]</span></span></p>
+<p>The risk-neutral exercise probability <span class="math inline">\(N(d_2)\)</span> connects this expression to <a href="#eq-fee-physical" class="quarto-xref">Equation&nbsp;8</a>. Eliminating commission increases the strike, increasing the put-equivalent value, and partly offsetting the loss of minimum spread. Nevertheless, the derivative is non-negative: under unchanged model inputs, lowering commission reduces the total combined value. The zero-commission contracts make modelling residual optionality more important for understanding compensation, without necessarily making the arrangement more valuable in absolute terms.</p>
 </section>
 </section>
 <section id="phase-ii-funding-adjusted-valuation-and-ex-ante-calibration" class="level2">
-<h2 class="anchored" data-anchor-id="phase-ii-funding-adjusted-valuation-and-ex-ante-calibration">Phase II: Funding-adjusted valuation and ex-ante calibration</h2>
+<h2 class="anchored" data-anchor-id="phase-ii-funding-adjusted-valuation-and-ex-ante-calibration">5. Phase II: Funding-adjusted valuation and ex-ante calibration</h2>
 <section id="incremental-financing-and-execution-costs" class="level3">
-<h3 class="anchored" data-anchor-id="incremental-financing-and-execution-costs">Incremental financing and execution costs</h3>
+<h3 class="anchored" data-anchor-id="incremental-financing-and-execution-costs">5.1. Incremental financing and execution costs</h3>
 <p>Risk-free discounting does not by itself capture the bank’s funding conditions. Let <span class="math inline">\(B_t\)</span> denote incremental funded balance, <span class="math inline">\(s_{f,t}\)</span> the funding spread relative to the benchmark rate, <span class="math inline">\(L_t\)</span> the relevant stock lending notional, <span class="math inline">\(b_t\)</span> its incremental fee, and <span class="math inline">\(c_{\mathrm{col},t}\)</span> an incremental collateral opportunity-cost rate in dollars per year. Let <span class="math inline">\(D(0,t)\)</span> denote the discount factor and <span class="math inline">\(\tau\)</span> the termination time. A general adjustment relative to the frictionless benchmark is</p>
-<p><span id="eq-funding-general"><span class="math display">\[\mathcal F_0=\mathbb E^{\mathbb Q}\left[\int_0^\tau D(0,t)(s_{f,t}B_t+b_tL_t+c_{\mathrm{col},t})dt\right]. \tag{18}\]</span></span></p>
+<p><span id="eq-funding-general"><span class="math display">\[\mathcal F_0=\mathbb E^{\mathbb Q}\left[\int_0^\tau D(0,t)(s_{f,t}B_t+b_tL_t+c_{\mathrm{col},t})dt\right]. \tag{17}\]</span></span></p>
 <p>The terms must be non-overlapping. Actual cash restrictions and delayed settlement may require adjusting the benchmark proceeds separately. An IPO share-lending agreement is not necessarily equivalent to standard securities borrowing; its fee cannot be assumed without evidence. Let <span class="math inline">\(\mathcal C_0\)</span> denote the present value of incremental execution expenses, including price impact where applicable. A fixed-policy cost-adjusted valuation is</p>
-<p><span id="eq-net"><span class="math display">\[V_0^{\mathrm{net}}=V_0-\mathcal F_0-\mathcal C_0. \tag{19}\]</span></span></p>
+<p><span id="eq-net"><span class="math display">\[V_0^{\mathrm{net}}=V_0-\mathcal F_0-\mathcal C_0. \tag{18}\]</span></span></p>
 <p>This static adjustment is not the optimised value when costs themselves change the covering policy; that case is handled in Phase III.</p>
 <p>For a tractable special case assume constant funded balance <span class="math inline">\(B=\eta Q_sP_0\)</span>, where <span class="math inline">\(\eta\)</span> is a scenario funding proportion, constant spread <span class="math inline">\(s_f\)</span>, and deterministic termination at <span class="math inline">\(T\)</span>. Ignoring separately modelled borrowing and collateral costs,</p>
-<p><span id="eq-funding"><span class="math display">\[\mathcal F_0=\eta Q_sP_0s_f\int_0^T e^{-rt}dt=\eta Q_sP_0s_f\frac{1-e^{-rT}}{r}. \tag{20}\]</span></span></p>
-<p>For <span class="math inline">\(r=0\)</span> the expression has the continuous limit <span class="math inline">\(\eta Q_sP_0s_fT\)</span>. Inserting <a href="#eq-funding" class="quarto-xref">Equation&nbsp;20</a> into <a href="#eq-bsm-parity" class="quarto-xref">Equation&nbsp;11</a> yields the general funding-adjusted benchmark. In the ATM, zero-commission case it becomes</p>
-<p><span id="eq-funded-zero"><span class="math display">\[\boxed{V_0^{\mathrm{net}}=Q_cP_0[N(d_1)-e^{-rT}N(d_2)]-\eta Q_sP_0s_f\frac{1-e^{-rT}}{r}-\mathcal C_0.} \tag{21}\]</span></span></p>
-<p>The funding-spread sensitivity is <span class="math inline">\(-\eta Q_sP_0(1-e^{-rT})/r\)</span>. Both covered and uncovered quantities can require funding. Neither the funded fraction nor the actual incremental spread is publicly established; they are scenario inputs. For a zero-commission exercise, nominal covering profit is zero, but net economic profit depends on the actual cash and funding arrangements. It is possible for carrying costs to exceed residual optionality.</p>
+<p><span id="eq-funding"><span class="math display">\[\mathcal F_0=\eta Q_sP_0s_f\int_0^T e^{-rt}dt=\eta Q_sP_0s_f\frac{1-e^{-rT}}{r}. \tag{19}\]</span></span></p>
+<p>For <span class="math inline">\(r=0\)</span> the expression has the continuous limit <span class="math inline">\(\eta Q_sP_0s_fT\)</span>. Inserting <a href="#eq-funding" class="quarto-xref">Equation&nbsp;19</a> into <a href="#eq-bsm-parity" class="quarto-xref">Equation&nbsp;10</a> yields the <em>general funding-adjusted benchmark</em>. In the ATM, zero-commission case it becomes</p>
+<p><span id="eq-funded-zero"><span class="math display">\[\boxed{V_0^{\mathrm{net}}=Q_cP_0[N(d_1)-e^{-rT}N(d_2)]-\eta Q_sP_0s_f\frac{1-e^{-rT}}{r}-\mathcal C_0.} \tag{20}\]</span></span></p>
+<p>The funding-spread sensitivity is <span class="math inline">\(-\eta Q_sP_0(1-e^{-rT})/r\)</span>. Both covered and uncovered quantities can require funding. For a zero-commission exercise, nominal covering profit is zero, but net economic profit depends on the actual cash and funding arrangements. It is possible for carrying costs to exceed residual optionality.</p>
 </section>
 <section id="calibration-without-look-ahead-bias" class="level3">
-<h3 class="anchored" data-anchor-id="calibration-without-look-ahead-bias">Calibration without look-ahead bias</h3>
-<p>An ex-ante valuation at final IPO pricing must use only information available at that timestamp. Applying realised volatility from the subject’s subsequent first month of trading would make the result retrospective. Bajo et al.’s use of aftermarket volatility is useful for historical valuation but does not reconstruct an underwriter’s pre-listing information set.</p>
-<p>The proposed calibration uses comparable companies’ initial IPO aftermarket periods. Four scenario cohorts are defined: space-industry IPOs within the three years before SpaceX’s pricing and those more than three years earlier; AI-related IPOs within the three years before Anthropic’s pricing and those more than three years earlier. The historical cohort’s lower date boundary and inclusion criteria will be fixed before calculating results. The three-year breakpoint is a scenario convention rather than evidence of a specific regulatory regime shift. Comparable issuers must have completed their entire observation windows before the subject pricing date. Eligibility should be determined using contemporaneous sector, business and listing information, including subsequently de-listed firms where data permit, to reduce survivorship bias.</p>
+<h3 class="anchored" data-anchor-id="calibration-without-look-ahead-bias">5.2. Calibration without look-ahead bias</h3>
+<p>An ex-ante valuation at final IPO pricing must use only information available at that timestamp. Applying realised volatility from the subject’s subsequent first month of trading would make the result retrospective. <a href="#ref-bajo">Bajo et al.’s</a> use of aftermarket volatility is useful for historical valuation but does not reconstruct an underwriter’s pre-listing information set.</p>
+<p>The calibration employs two pooled industry cohorts: space and aerospace-related IPOs for SpaceX, and AI and AI-enabling technology IPOs for Anthropic. Eligibility requires completion of the first 30 calendar days before the relevant subject’s final pricing date. Original listings are preferred; repeat listings are retained in the data as sensitivity candidates but excluded from the primary estimates. Because splitting the available observations by listing era yields excessively small subgroups, the recent and earlier labels are retained for inspection without treating them as separate baseline estimates.</p>
 <p>For comparable IPO <span class="math inline">\(i\)</span>, let <span class="math inline">\(P_{i,\mathrm{IPO}}\)</span> and <span class="math inline">\(S_{i,\mathrm{open}}\)</span> denote its offering and first public trade prices. The opening log jump is</p>
 <p><span class="math display">\[J_i=\ln(S_{i,\mathrm{open}}/P_{i,\mathrm{IPO}}).\]</span></p>
-<p>For subsequent daily adjusted closing prices, define <span class="math inline">\(R_{i,t}=\ln(S_{i,t}/S_{i,t-1})\)</span>. Use close-to-close observations within the first 30 calendar days, excluding offer-to-open and day-one open-to-close movements from the ordinary daily estimator; the latter can be reported separately. The annualised volatility estimate is</p>
+<p>For subsequent daily adjusted closing prices, define <span class="math inline">\(R_{i,t}=\ln(S_{i,t}/S_{i,t-1})\)</span>. We use close-to-close observations within the first 30 calendar days, excluding offer-to-open and day-one open-to-close movements from the ordinary daily estimator. The annualised volatility estimate is</p>
 <p><span class="math display">\[\widehat\sigma_i=\sqrt{\frac{252}{n_i-1}\sum_{t=1}^{n_i}(R_{i,t}-\overline R_i)^2},\]</span></p>
-<p>where <span class="math inline">\(n_i\)</span> is the number of eligible daily returns and <span class="math inline">\(\overline R_i\)</span> their sample mean. For a cohort <span class="math inline">\(c\)</span> we use <span class="math inline">\(\widehat\sigma_c=\operatorname{median}_{i\in c}\widehat\sigma_i\)</span>, together with quartiles and sample size. The median measures standalone risk proxies rather than the diversified volatility of a peer portfolio. Very small cohorts will be treated as illustrative rather than reliable distribution estimates. The contractual maturity uses calendar-year fractions, whereas daily volatility is annualised with trading days; the conventions should be aligned in implementation.</p>
+<p>where <span class="math inline">\(n_i\)</span> is the number of eligible daily returns and <span class="math inline">\(\overline R_i\)</span> their sample mean. For a cohort <span class="math inline">\(c\)</span> we use <span class="math inline">\(\widehat\sigma_c=\mathrm{median}_{i\in c}\widehat\sigma_i\)</span>, together with quartiles and sample size. The median measures standalone risk proxies rather than the diversified volatility of a peer portfolio. Very small cohorts will be treated as illustrative rather than reliable distribution estimates. The contractual maturity uses a calendar-year fraction, and daily returns are converted to annualised volatility using 252 trading days.</p>
 <div id="tbl-cohorts" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cohorts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1: Proposed scenario calibration outputs.
+Table&nbsp;1: Empirical results from pooled comparable IPOs. Opening medians are calculated in log space and transformed back to arithmetic returns. Data source: <a href="#ref-yahoo">Yahoo Finance (2026)</a>.
 </figcaption>
 <div aria-describedby="tbl-cohorts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Cohort</th>
-<th style="text-align: left;">Opening jump median</th>
-<th style="text-align: left;">Jump dispersion</th>
-<th style="text-align: left;">Median volatility</th>
-<th style="text-align: left;">Volatility quartiles</th>
-<th style="text-align: left;">Eligible IPOs</th>
+<th style="text-align: left;">Pooled cohort</th>
+<th style="text-align: right;">Candidate IPOs</th>
+<th style="text-align: right;">Opening jumps (n)</th>
+<th style="text-align: right;">Median opening return</th>
+<th style="text-align: right;">Log-jump SD</th>
+<th style="text-align: right;">Valid volatilities (n)</th>
+<th style="text-align: right;">Median annualised volatility</th>
+<th style="text-align: left;">Volatility IQR</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Recent space</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
+<td style="text-align: left;">Space / aerospace</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">52.0%</td>
+<td style="text-align: right;">0.430</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">94.5%</td>
+<td style="text-align: left;">71.5% to 118.2%</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Earlier space</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Recent AI</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Earlier AI</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
+<td style="text-align: left;">AI-related technology</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">20.6%</td>
+<td style="text-align: right;">0.291</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">95.5%</td>
+<td style="text-align: left;">80.7% to 148.3%</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>The principal valuation will use a transparent forward-looking volatility scenario or cohort-based central input selected without hindsight. The two cohort periods form alternative scenarios. Actual opening prices and subsequently observed volatility will enter conditional or ex-post valuations only.</p>
-<p><strong>[Figure placeholder 3: OAO valuation surfaces across volatility, initial moneyness and funding spread, with conventional and zero-commission contracts.]</strong></p>
+<p>Historical price data were obtained from Yahoo Finance and screened for sufficient coverage of each IPO’s first 30 trading-period calendar days. Opening returns were calculated using reported first-trade prices or, where unavailable, the opening market price. Annualised volatility was estimated from adjusted daily closing prices. The underlying data, offering terms, and validation criteria are documented in the accompanying empirical appendix.</p>
+<p>Both cohorts exhibit substantially higher realised first-month volatility than the 54% historical median reported by <a href="#ref-bajo">Bajo et al.</a> Their medians are economically plausible proxies for these high-growth sectors, but differences in firm size and market structure make them uncertain forecasts for mega-cap issuers. The model uses the pooled medians for case-specific benchmarks and 50% as a transparent lower-volatility illustration. The opening distribution is treated separately from ordinary daily returns; observed case-study opens are reserved for conditional valuations.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-3.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 3. Funding-adjusted BSM benchmark as a function of spot and volatility at 30 calendar days. Illustrative 4% risk-free rate and 50% funded fraction.</figcaption>
+</figure>
+</div>
+<p>The valuation surfaces (Figure 3) illustrate the asymmetric relationship between the market price and the economic value of the covered short. Lower underlying prices increase the potential benefits of aftermarket purchases, whereas higher expected volatility increases the value of retaining covering flexibility. Incremental funding costs reduce the combined economic value, but a positive contractual commission increases its minimum nominal payoff. The cohort-based volatility estimates provide reference points for applying the theoretical framework to the two mega-IPOs.</p>
 </section>
 </section>
 <section id="phase-iii-dynamic-exercise-and-covering-decisions" class="level2">
-<h2 class="anchored" data-anchor-id="phase-iii-dynamic-exercise-and-covering-decisions">Phase III: Dynamic exercise and covering decisions</h2>
+<h2 class="anchored" data-anchor-id="phase-iii-dynamic-exercise-and-covering-decisions">6. Phase III: Dynamic exercise and covering decisions</h2>
 <section id="exercise-at-the-opening-and-endogenous-prices" class="level3">
-<h3 class="anchored" data-anchor-id="exercise-at-the-opening-and-endogenous-prices">Exercise at the opening and endogenous prices</h3>
-<p>The European benchmark assumes that the covering price is independent of the syndicate’s choice. In his fifth Proposition, Fishe (2002) relaxes this assumption through a demand model. Let <span class="math inline">\(\theta\in[0,1]\)</span> represent the fraction of eligible covered shares acquired through exercise, and <span class="math inline">\(S(\theta)\)</span> the market-clearing price conditional on that decision. The covering cost is</p>
-<p><span id="eq-impact"><span class="math display">\[Z(\theta)=K\theta Q_c+(Q_s-\theta Q_c)S(\theta). \tag{22}\]</span></span></p>
+<h3 class="anchored" data-anchor-id="exercise-at-the-opening-and-endogenous-prices">6.1. Exercise at the opening and endogenous prices</h3>
+<p>The European benchmark assumes that the covering price is independent of the syndicate’s choice. <a href="#ref-fishe">Fishe (2002)</a> relaxes this assumption through a demand model. Let <span class="math inline">\(\theta\in[0,1]\)</span> represent the fraction of eligible covered shares acquired through exercise, and <span class="math inline">\(S(\theta)\)</span> the market-clearing price conditional on that decision. The covering cost is</p>
+<p><span id="eq-impact"><span class="math display">\[Z(\theta)=K\theta Q_c+(Q_s-\theta Q_c)S(\theta). \tag{21}\]</span></span></p>
 <p>For <span class="math inline">\(Q_c&gt;0\)</span> its derivative is</p>
 <p><span class="math display">\[Z'(\theta)=Q_c[K-S(\theta)]+(Q_s-\theta Q_c)S'(\theta).\]</span></p>
 <p>At an interior optimum,</p>
-<p><span id="eq-impact-foc"><span class="math display">\[S(\theta^*)=K+(Q_s/Q_c-\theta^*)S'(\theta^*). \tag{23}\]</span></span></p>
-<p>This is obtained directly from the cost function; the printed interior condition in Fishe’s Proposition appears to omit the factor <span class="math inline">\(1-\theta\)</span> implied by the appendix derivative in the fully covered case. The independently differentiated expression is used here. Under a convex cost function, full exercise is optimal if <span class="math inline">\(Z'(1)\le0\)</span>, no exercise if <span class="math inline">\(Z'(0)\ge0\)</span>, and an interior solution may otherwise occur. Without convexity, compare all candidate extrema and endpoints. If <span class="math inline">\(S'(\theta)=0\)</span>, the conventional static exercise threshold is recovered. In Fishe’s demand model, greater issuance depresses the clearing price, so <span class="math inline">\(S'(\theta)&lt;0\)</span>. The uncovered portion may alter the optimal decision because its repurchase cost also changes. This is an equilibrium supply-effect model, distinct from temporary execution impact of a large buy order.</p>
-<p>The demand elasticity required to estimate this effect is not publicly observable for either case. Accordingly, this extension is included as theoretical context; a calibrated endogenous supply model is outside the core project. Any execution-impact scenarios in the dynamic model should avoid counting the same supply effect twice.</p>
+<p><span id="eq-impact-foc"><span class="math display">\[S(\theta^*)=K+(Q_s/Q_c-\theta^*)S'(\theta^*). \tag{22}\]</span></span></p>
+<p>The first-order condition implicitly characterises the optimal exercise proportion. An explicit solution requires specifying the market-clearing price function <span class="math inline">\(S(\theta)\)</span>, reflecting the sensitivity of aftermarket prices to the syndicate’s covering strategy.</p>
+<p>This condition follows directly by differentiating the stated cost function. Under a convex cost function, full exercise is optimal if <span class="math inline">\(Z'(1)\le0\)</span>, no exercise if <span class="math inline">\(Z'(0)\ge0\)</span>, and an interior solution may otherwise occur. Without convexity, compare all candidate extrema and endpoints. If <span class="math inline">\(S'(\theta)=0\)</span>, the conventional static exercise threshold is recovered. In <a href="#ref-fishe">Fishe’s</a> demand model, greater issuance depresses the clearing price, so <span class="math inline">\(S'(\theta)&lt;0\)</span>. The uncovered portion may alter the optimal decision because its repurchase cost also changes. This is an equilibrium supply-effect model, distinct from temporary execution impact of a large buy order.</p>
+<p>The demand elasticity required to estimate this effect is not publicly observable for either case. Accordingly, this extension is included as theoretical context. Any execution-impact scenarios in the dynamic model should avoid counting the same supply effect twice.</p>
 </section>
 <section id="binomial-model" class="level3">
-<h3 class="anchored" data-anchor-id="binomial-model">Binomial model</h3>
-<p>A dynamic policy is needed because the bank can exercise, purchase shares in the market, or wait. Unlike a conventional American call, exercising terminates the corresponding short and eliminates the opportunity to cover those shares later at a lower price. The Cox, Ross, and Rubinstein (1979) tree models the underlying with steps of length <span class="math inline">\(\Delta t\)</span>:</p>
+<h3 class="anchored" data-anchor-id="binomial-model">6.2. Binomial model</h3>
+<p>A dynamic policy is needed because the bank can exercise, purchase shares in the market, or wait. Unlike a conventional American call, exercising terminates the corresponding short and eliminates the opportunity to cover those shares later at a lower price. The <a href="#ref-crr">Cox, Ross, and Rubinstein (1979)</a> (<strong>CRR</strong>) tree models the underlying with steps of length <span class="math inline">\(\Delta t\)</span>:</p>
 <p><span class="math display">\[u=e^{\sigma\sqrt{\Delta t}},\quad d=e^{-\sigma\sqrt{\Delta t}},\quad p^*=\frac{e^{r\Delta t}-d}{u-d}.\]</span></p>
 <p>Here <span class="math inline">\(u\)</span> and <span class="math inline">\(d\)</span> are up/down multipliers and <span class="math inline">\(p^*\)</span> is the risk-neutral up probability, requiring <span class="math inline">\(d&lt;e^{r\Delta t}&lt;u\)</span>. At a node, <span class="math inline">\(S_{t+\Delta t}\)</span> equals <span class="math inline">\(uS_t\)</span> or <span class="math inline">\(dS_t\)</span> with the corresponding probabilities. An initial observed opening price can be used for conditional modelling, while ex-ante opening uncertainty is integrated separately in Phase IV.</p>
 <p>Define the state <span class="math inline">\(x_t=(S_t,q_t,h_t,t)\)</span>, with <span class="math inline">\(q_t\)</span> the outstanding short quantity and <span class="math inline">\(h_t\)</span> remaining contractual capacity. Initially <span class="math inline">\(q_0=Q_s\)</span> and <span class="math inline">\(h_0=Q_g\)</span>. Let <span class="math inline">\(e_t\)</span> denote exercise shares and <span class="math inline">\(m_t\)</span> market purchases. Feasible decisions satisfy</p>
@@ -558,56 +543,74 @@ Table&nbsp;1: Proposed scenario calibration outputs.
 <p>Effective eligible capacity is <span class="math inline">\(\min(q_t,h_t)\)</span>; excess contractual capacity after market purchases is not valued as a freely exercisable speculative call. Additional settlement deadlines and market-volume constraints can narrow the feasible set <span class="math inline">\(\mathcal A_t\)</span>.</p>
 </section>
 <section id="bellman-recursion" class="level3">
-<h3 class="anchored" data-anchor-id="bellman-recursion">Bellman recursion</h3>
-<p>Following Bellman’s (1954, 1957) principle of optimality, define <span class="math inline">\(W_t(x_t)\)</span> as the minimum discounted remaining acquisition and carrying cost. Original sale proceeds are sunk at this stage. Let <span class="math inline">\(I_t(m_t)\)</span> be incremental execution expense and <span class="math inline">\(F_t(x_t,e_t,m_t)\)</span> the present value at the node of incremental carrying expenses until the next decision. Then</p>
-<p><span id="eq-bellman"><span class="math display">\[\boxed{\begin{aligned}
+<h3 class="anchored" data-anchor-id="bellman-recursion">6.3. Bellman recursion</h3>
+<p>Dynamic programming provides a framework for evaluating the syndicate’s covering decisions sequentially. Following Bellman’s <a href="#ref-bellman54">1954 article</a> and <a href="#ref-bellman57">1957 book</a> principle of optimality, the syndicate minimises the sum of immediate acquisition and carrying costs, and the discounted expected cost of subsequent optimal decisions, conditional on its current state. Define <span class="math inline">\(W_t(x_t)\)</span> as the minimum discounted remaining acquisition and carrying cost. Original sale proceeds are sunk at this stage. Let <span class="math inline">\(I_t(m_t)\)</span> be incremental execution expense and <span class="math inline">\(F_t(x_t,e_t,m_t)\)</span> the present value at the node of incremental carrying expenses until the next decision. Then</p>
+<p><span id="eq-bellman"><span class="math display">\[{\begin{aligned}
 W_t(x_t)=\min_{(e_t,m_t)\in\mathcal A_t}\big\{&amp;Ke_t+S_tm_t+I_t(m_t)+F_t(x_t,e_t,m_t)\\
 &amp;+e^{-r\Delta t}[p^*W_{t+\Delta t}(x^u)+(1-p^*)W_{t+\Delta t}(x^d)]\big\}.
-\end{aligned}} \tag{24}\]</span></span></p>
-<p>Here <span class="math inline">\(x^u\)</span> and <span class="math inline">\(x^d\)</span> are the successor states with the updated quantities. The frictionless terminal boundary is</p>
-<p><span id="eq-terminal"><span class="math display">\[W_T=\min(q_T,h_T)\min(K,S_T)+(q_T-h_T)^+S_T. \tag{25}\]</span></span></p>
+\end{aligned}} \tag{23}\]</span></span></p>
+<p>Here <span class="math inline">\(x^u\)</span> and <span class="math inline">\(x^d\)</span> are the proceeding states with the updated quantities. The frictionless terminal boundary is</p>
+<p><span id="eq-terminal"><span class="math display">\[W_T=\min(q_T,h_T)\min(K,S_T)+(q_T-h_T)^+S_T. \tag{24}\]</span></span></p>
 <p>This assumes all remaining shares can be acquired at expiration; if execution costs or liquidity constraints remain binding at expiration, the terminal problem must include them or specify an earlier mandatory liquidation horizon. The initial strategy value under the assumed available proceeds is <span class="math inline">\(V_0^*=Q_sP_0-W_0(x_0)\)</span>. With no intermediate actions, no additional costs, and consistent timing, the discrete model should converge to the European benchmark. Allowing earlier actions cannot reduce the optimum relative to the same model’s feasible terminal-only policy.</p>
 <p>For one fully covered share, with no market impact, let <span class="math inline">\(w_t\)</span> be the cost-to-close. The immediate alternatives are <span class="math inline">\(K\)</span> and <span class="math inline">\(S_t\)</span>, and the continuation cost is</p>
 <p><span class="math display">\[w_{\mathrm{wait},t}=f_t+e^{-r\Delta t}\mathbb E_t^{\mathbb Q}[w_{t+\Delta t}],\]</span></p>
-<p>where <span class="math inline">\(f_t\)</span> is the incremental per-share carrying cost for the next interval. The optimal cost is <span class="math inline">\(w_t=\min(K,S_t,w_{\mathrm{wait},t})\)</span>. Thus early exercise at a price above strike requires more than mere moneyness: it is preferred to waiting when the discounted continuation cost exceeds <span class="math inline">\(K\)</span>. With a positive funding spread, this can occur even when some downside optionality remains. The simplified criterion for waiting one step is <span class="math inline">\(f_t&lt;\min(K,S_t)-e^{-r\Delta t}\mathbb E_t[w_{t+\Delta t}]\)</span>. A negative right-hand side implies waiting is unattractive for non-negative incremental costs.</p>
-<p>The syndicate’s real objective may include capital usage, issuer preferences, execution certainty and reputation. These affect feasible actions and economic trade-offs but will not be assigned unsupported numerical penalties. A real-world decision model could use physical transition probabilities and a risk-adjusted objective rather than risk-neutral expected costs. The risk-neutral recursion is a consistent benchmark, not evidence of the banks’ internal models.</p>
-<p><strong>[Figure placeholder 4: Binomial covering policy and optimal decision boundaries by moneyness, time remaining and funding spread.]</strong></p>
+<p>where <span class="math inline">\(f_t\)</span> is the incremental per-share carrying cost for the next interval. The optimal cost is <span class="math inline">\(w_t=\min(K,S_t,w_{\mathrm{wait},t})\)</span>. Thus early exercise at a price above strike requires more than just moneyness: it is preferred to waiting when the discounted continuation cost exceeds <span class="math inline">\(K\)</span>. With a positive funding spread, this can occur even when some downside optionality remains. The simplified criterion for waiting one step is <span class="math inline">\(f_t&lt;\min(K,S_t)-e^{-r\Delta t}\mathbb E_t[w_{t+\Delta t}]\)</span>. A negative right-hand side implies waiting is unattractive for non-negative incremental costs.</p>
+<p>The syndicate’s real objective may include capital usage, issuer preferences, execution certainty, and reputation. These affect feasible actions and economic trade-offs but will not be assigned unsupported numerical penalties. A real-world decision model could use physical transition probabilities and a risk-adjusted objective rather than risk-neutral expected costs.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-4.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 4. One-share CRR covering policy at 50% annualised volatility, 30 calendar days, a 4% benchmark rate, and alternative incremental funding spreads.</figcaption>
+</figure>
+</div>
+<p>Figure 4 illustrates the evolution of the optimal covering policy as a function of the aftermarket price, elapsed time, and incremental funding costs. The continuation region contracts as expiration approaches, reflecting the diminishing value of retaining optionality. Higher carrying costs further reduce the attractiveness of waiting, expanding both the aftermarket covering and contractual exercise regions. The results demonstrate that optimal exercise timing depends on the financing economics of the syndicate alongside the prevailing market price.</p>
 </section>
 </section>
 <section id="phase-iv-opening-jumps-and-jump-diffusion" class="level2">
-<h2 class="anchored" data-anchor-id="phase-iv-opening-jumps-and-jump-diffusion">Phase IV: Opening jumps and jump-diffusion</h2>
+<h2 class="anchored" data-anchor-id="phase-iv-opening-jumps-and-jump-diffusion">7. Phase IV: Opening jumps and jump-diffusion</h2>
 <section id="initial-price-discovery" class="level3">
-<h3 class="anchored" data-anchor-id="initial-price-discovery">Initial price discovery</h3>
-<p>The transition from negotiated offering price to public market price differs from ordinary diffusion. Define <span class="math inline">\(J_0=\ln(S_{0^+}/P_0)\)</span>, so that <span class="math inline">\(S_{0^+}=P_0e^{J_0}\)</span>. A deterministic opening scenario specifies <span class="math inline">\(S_{0^+}=P_0(1+j)\)</span>, where <span class="math inline">\(j\)</span> is an arithmetic opening return greater than -1. A stochastic alternative assumes <span class="math inline">\(J_0\sim\mathcal N(\mu_J,\sigma_J^2)\)</span>, with dispersion <span class="math inline">\(\sigma_J\)</span>. To target an expected arithmetic opening return <span class="math inline">\(j\)</span>, use</p>
-<p><span id="eq-opening"><span class="math display">\[\mu_J=\ln(1+j)-\tfrac12\sigma_J^2. \tag{26}\]</span></span></p>
-<p>This follows from <span class="math inline">\(\mathbb E[e^{J_0}]=e^{\mu_J+\sigma_J^2/2}\)</span>. The resulting opening price is positive and lognormally distributed. Actual SpaceX and Anthropic opening returns provide conditional or retrospective scenario anchors, not inputs known at IPO pricing. Cohort opening jumps may inform ex-ante scenarios, but two realised observations are not sufficient to estimate a distribution. The first-day closing return must not be confused with the opening return.</p>
+<h3 class="anchored" data-anchor-id="initial-price-discovery">7.1. Initial price discovery</h3>
+<p>The transition from negotiated offering price to public market price differs from ordinary diffusion. Define <span class="math inline">\(J_0=\ln(S_{0^+}/P_0)\)</span>, so that <span class="math inline">\(S_{0^+}=P_0e^{J_0}\)</span>. A deterministic opening scenario specifies <span class="math inline">\(S_{0^+}=P_0(1+j)\)</span>, where <span class="math inline">\(j\)</span> is an arithmetic opening return greater than -1. A stochastic alternative assumes <span class="math inline">\(J_0\sim\mathcal N(\mu_J,\sigma_J^2)\)</span>, with dispersion <span class="math inline">\(\sigma_J\)</span>. To target an expected arithmetic opening return <span class="math inline">\(j\)</span>, we use</p>
+<p><span id="eq-opening"><span class="math display">\[\mu_J=\ln(1+j)-\tfrac12\sigma_J^2. \tag{25}\]</span></span></p>
+<p>This follows from <span class="math inline">\(\mathbb E[e^{J_0}]=e^{\mu_J+\sigma_J^2/2}\)</span>. The resulting opening price is positive and lognormally distributed. Actual SpaceX and Anthropic opening returns provide conditional or retrospective scenario anchors, inputs unknown at IPO pricing. Cohort opening jumps may inform ex-ante scenarios, but few realised observations are not sufficient to estimate a distribution. The first-day closing return must not be confused with the opening return.</p>
 </section>
 <section id="post-listing-discontinuities" class="level3">
-<h3 class="anchored" data-anchor-id="post-listing-discontinuities">Post-listing discontinuities</h3>
-<p>Following Merton (1976), a specified risk-neutral jump-diffusion model is</p>
-<p><span id="eq-jump"><span class="math display">\[\frac{dS_t}{S_{t^-}}=(r-\lambda\kappa)dt+\sigma dW_t^{\mathbb Q}+(Y-1)dN_t, \tag{27}\]</span></span></p>
-<p>where <span class="math inline">\(\lambda\)</span> is jump arrival intensity, <span class="math inline">\(N_t\)</span> a Poisson counting process (distinct from the normal CDF <span class="math inline">\(N(\cdot)\)</span>), and <span class="math inline">\(Y&gt;0\)</span> the independent multiplicative jump size. If <span class="math inline">\(\ln Y\sim\mathcal N(\mu_y,\delta_y^2)\)</span>, then <span class="math inline">\(\kappa=\mathbb E^{\mathbb Q}[Y-1]=\exp(\mu_y+\delta_y^2/2)-1\)</span>. The compensated drift keeps the discounted stock a martingale under the specified measure. Conditional on <span class="math inline">\(n\)</span> jumps over a step, the exact log-price increment is</p>
+<h3 class="anchored" data-anchor-id="post-listing-discontinuities">7.2. Post-listing discontinuities</h3>
+<p>Following <a href="#ref-merton76">Merton (1976)</a>, a specified risk-neutral jump-diffusion model is</p>
+<p><span id="eq-jump"><span class="math display">\[\frac{dS_t}{S_{t^-}}=(r-\lambda\kappa)dt+\sigma dW_t^{\mathbb Q}+(Y-1)dN_t, \tag{26}\]</span></span></p>
+<p>where <span class="math inline">\(\lambda\)</span> is jump arrival intensity in unit of time, <span class="math inline">\(N_t\)</span> a Poisson counting process (distinct from the normal CDF <span class="math inline">\(N(\cdot)\)</span>), and <span class="math inline">\(Y&gt;0\)</span> the independent multiplicative jump size. If <span class="math inline">\(\ln Y\sim\mathcal N(\mu_y,\delta_y^2)\)</span>, then <span class="math inline">\(\kappa=\mathbb E^{\mathbb Q}[Y-1]=\exp(\mu_y+\delta_y^2/2)-1\)</span>. The compensated drift keeps the discounted stock a martingale under the specified measure. Conditional on <span class="math inline">\(n\)</span> jumps over a step, the exact log-price increment is</p>
 <p><span class="math display">\[\ln(S_{t+\Delta t}/S_t)=(r-\lambda\kappa-\sigma^2/2)\Delta t+\sigma\sqrt{\Delta t}Z+\sum_{k=1}^{n}\ln Y_k,\]</span></p>
 <p>with <span class="math inline">\(Z\sim\mathcal N(0,1)\)</span> and <span class="math inline">\(n\sim\operatorname{Poisson}(\lambda\Delta t)\)</span> independently. The opening jump is a separate event and is not counted again in this process. When using total observed aftermarket volatility, diffusion and jump variances must be allocated consistently to avoid double counting. For independent lognormal jumps, the instantaneous log-return variance is <span class="math inline">\(\sigma^2+\lambda(\delta_y^2+\mu_y^2)\)</span>.</p>
 <p>The market is incomplete in the presence of unhedgeable jump risk. The compensator alone does not determine the unique risk-neutral jump distribution. A specified risk-neutral measure therefore produces a model-dependent benchmark. Under a real-world measure, replace the risk-neutral drift and jump parameters with physical estimates and interpret results as expected cash-flow economics, not arbitrage-free option prices. The pre-listing opening jump should likewise be integrated using a clearly identified scenario distribution or explicit risk-adjusted measure, rather than assumed risk-neutral by default.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-5.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5. Simulated economic compensation.</figcaption>
+</figure>
+</div>
+<p>Figure 5 compares the distribution of discounted economic compensation under alternative opening-return, commission, and funding assumptions. A higher expected opening return reduces both the mean payoff and the upper percentile of potential compensation. The difference between the mean and median illustrates the positive skewness of the embedded option exposure, whereby a minority of favourable covering outcomes accounts for a substantial proportion of expected economic value. Explicit OAO commission reduces the syndicate’s dependence on such contingent outcomes.</p>
 </section>
 <section id="dynamic-cash-flow-valuation" class="level3">
-<h3 class="anchored" data-anchor-id="dynamic-cash-flow-valuation">Dynamic cash-flow valuation</h3>
-<p>For an admissible policy <span class="math inline">\(\pi\)</span> (here a policy, not the event probability in the earlier comparative statics), let <span class="math inline">\(e_i,m_i\)</span> be exercise and repurchase quantities at decision times <span class="math inline">\(t_i\)</span>, <span class="math inline">\(I_i\)</span> execution expenses, and <span class="math inline">\(c_t\)</span> incremental carrying expenses per year. The value under a consistent discounting and cash-availability convention is</p>
-<p><span id="eq-policy"><span class="math display">\[V_0^\pi=Q_sP_0-\mathbb E\left[\sum_iD(0,t_i)(Ke_i+S_{t_i}m_i+I_i)+\int_0^\tau D(0,t)c_tdt\right]. \tag{28}\]</span></span></p>
-<p>Then <span class="math inline">\(V_0^*=\sup_{\pi\in\mathcal A}V_0^\pi\)</span> under the selected objective. Simulation alone does not solve the optimisation: an implementable policy must use only contemporaneously available information. Least-squares Monte Carlo (Longstaff and Schwartz, 2001) offers a starting point for estimating continuation values; partial covering requires extending the state and action space beyond a single stopping decision. Policy fitting and out-of-sample evaluation should use separate paths to avoid optimistic in-sample estimates. The realised minimum price over the full path is not a feasible ex-ante execution rule.</p>
-<p><strong>[Figure placeholder 5: Distribution of simulated net covering payoffs by opening-jump scenario, commission and funding regime; show mean, downside quantiles and probability of early exercise.]</strong></p>
+<h3 class="anchored" data-anchor-id="dynamic-cash-flow-valuation">7.3. Dynamic cash-flow valuation</h3>
+<p>For an admissible policy <span class="math inline">\(\pi\)</span>, let <span class="math inline">\(e_i,m_i\)</span> be exercise and repurchase quantities at decision times <span class="math inline">\(t_i\)</span>, <span class="math inline">\(I_i\)</span> execution expenses, and <span class="math inline">\(c_t\)</span> incremental carrying expenses per year. The value under a consistent discounting and cash-availability convention is</p>
+<p><span id="eq-policy"><span class="math display">\[V_0^\pi=Q_sP_0-\mathbb E\left[\sum_iD(0,t_i)(Ke_i+S_{t_i}m_i+I_i)+\int_0^\tau D(0,t)c_tdt\right]. \tag{27}\]</span></span></p>
+<p>Then <span class="math inline">\(V_0^*=\sup_{\pi\in\mathcal A}V_0^\pi\)</span> under the selected objective. Simulation alone does not solve the optimisation: an implementable policy must use only contemporaneously available information. Least-squares Monte Carlo (<a href="#ref-longstaff">Longstaff and Schwartz, 2001</a>) offers a starting point for estimating continuation values; partial covering requires extending the state and action space beyond a single stopping decision. Policy fitting and out-of-sample evaluation should use separate paths to avoid in-sample estimates. The realised minimum price over the full path is not a feasible ex-ante execution rule.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-6.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 6. Simulated IPO opening jumps and subsequent aftermarket price trajectories using sector-specific peer distributions and jump-diffusion dynamics. Shaded regions indicate the interquartile range and central 90% of simulated prices.</figcaption>
+</figure>
+</div>
 </section>
 </section>
 <section id="case-studies-spacex-and-anthropic" class="level2">
-<h2 class="anchored" data-anchor-id="case-studies-spacex-and-anthropic">Case studies: SpaceX and Anthropic</h2>
+<h2 class="anchored" data-anchor-id="case-studies-spacex-and-anthropic">8. Case studies: SpaceX and Anthropic</h2>
 <section id="contractual-economics" class="level3">
-<h3 class="anchored" data-anchor-id="contractual-economics">Contractual economics</h3>
-<p>The two transactions share the maximum conventional 15% OAO and a zero incremental spread. Their scale makes small changes in fees or balance-sheet costs economically significant. Table below reports gross public offering proceeds, not net cash proceeds or concurrent private placements.</p>
+<h3 class="anchored" data-anchor-id="contractual-economics">8.1. Contractual economics</h3>
+<p>The two transactions share the maximum conventional 15% OAO and a zero incremental spread. Their scale makes small changes in fees or balance-sheet costs economically significant. The following table reports gross public offering proceeds, not net cash proceeds, or concurrent private placements.</p>
 <div id="tbl-deals" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-deals-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;2: Public offering terms. Sources: SpaceX (2026a, 2026b), Anthropic (2026a, 2026b), Reuters (2026a, 2026b). Values rounded.
+Table&nbsp;2: Public offering terms. Sources: <a href="#ref-spacex-a">SpaceX (2026a)</a>, <a href="#ref-spacex-b">SpaceX (2026b)</a>, <a href="#ref-anthropic-a">Anthropic (2026a)</a>, <a href="#ref-anthropic-b">Anthropic (2026b)</a>, <a href="#ref-reuters-a">Reuters (2026a)</a>, <a href="#ref-reuters-b">Reuters (2026b)</a>.
 </figcaption>
 <div aria-describedby="tbl-deals-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -694,20 +697,20 @@ Table&nbsp;2: Public offering terms. Sources: SpaceX (2026a, 2026b), Anthropic (
 </div>
 </figure>
 </div>
-<p>SpaceX’s offering was entirely primary. Anthropic’s base offering included 23,648,646 shares sold by existing shareholders, equivalent to approximately $1.963 billion of gross proceeds not accruing to Anthropic. Its entire OAO consisted of primary shares. Thus the total public offering is not identical to issuer capital raised. The combined $23.451 billion incremental issuance is primary in both cases. The $85.7 billion figure reported for SpaceX in some coverage is net rather than the $86.25 billion gross public offering.</p>
-<p>The counterfactual incremental commission, assuming the base fee rate applied unchanged to the OAO and the same exercise outcome, is $75 million for SpaceX and $82.5 million for Anthropic. These amounts are arithmetic fee comparisons, not estimates of foregone net economic profit. Under a different contract, prices, allocation decisions and the probability of exercise could change. In particular, the option-equivalent value also changes when its strike changes.</p>
+<p>SpaceX’s offering was entirely primary. Anthropic’s base offering included 23,648,646 shares sold by existing shareholders, equivalent to approximately $1.963 billion of gross proceeds not accruing to Anthropic. Its entire OAO consisted of primary shares. Thus the total public offering is not identical to issuer capital raised. The combined $23.451 billion incremental issuance is primary in both cases. The $85.7 billion figure reported for SpaceX (<a href="#ref-reuters-f">Reuters, 2026f</a>) is net rather than the $86.25 billion gross public offering.</p>
+<p>The hypothetical incremental commission, assuming the base fee rate applied unchanged to the OAO and the same exercise outcome, is $75 million for SpaceX and $82.5 million for Anthropic. Under a different contract, prices, allocation decisions, and the probability of exercise could change. In particular, the option-equivalent value also changes when its strike changes.</p>
 </section>
 <section id="why-accept-zero-incremental-commission" class="level3">
-<h3 class="anchored" data-anchor-id="why-accept-zero-incremental-commission">Why accept zero incremental commission?</h3>
-<p>Contemporary reporting describes the two IPO processes as unusually issuer-driven. Reuters (2026a) reports that both firms negotiated zero spread on additional shares and that such bargaining terms would be difficult for most issuers to secure. Reuters (2026b) identifies the considerable aggregate compensation associated with the two mandates. The combined $1.05 billion gross base fee pool provides a direct commercial explanation for why a component of the contract could be accepted without separate exercise compensation. Competition for prominent mandates and the opportunity for future business are plausible additional incentives. The public evidence supports the bargaining-power interpretation but does not quantify the banks’ private reservation prices or future relationship value.</p>
-<p>The zero spread preserves the OAO’s risk management function. The syndicate can cap the covering cost while the issuer retains the flexibility to increase issuance. A zero-commission OAO is therefore not synonymous with a valueless OAO. Nevertheless, it does not guarantee profit after financing and execution expenses, and full exercise at the IPO price generates no nominal spread on initially overallocated shares. The distinction between contractual call value, gross combined value and incremental realised profit is essential. This study deliberately considers aggregate syndicate performance rather than the internal allocation of management fees and selling concessions.</p>
+<h3 class="anchored" data-anchor-id="why-accept-zero-incremental-commission">8.2. Why accept zero incremental commission?</h3>
+<p>Media reporting describes the two IPO processes as unusually issuer-driven. <a href="#ref-reuters-a">Reuters (2026a)</a> reports that both firms negotiated zero spread on additional shares and that such bargaining terms would be difficult for most issuers to secure. <a href="#ref-reuters-b">Reuters (2026b)</a> identifies the considerable aggregate compensation associated with the two mandates. The combined $1.05 billion gross base fee pool provides a direct commercial explanation for why a component of the contract could be accepted without separate exercise compensation. Competition for prominent mandates and the opportunity for future business are plausible additional incentives. The public evidence supports the bargaining-power interpretation but does not quantify the banks’ private reservation prices or future relationship value.</p>
+<p>The zero spread preserves the OAO’s risk management function. The syndicate can cap the covering cost while the issuer retains the flexibility to increase issuance. A zero-commission OAO is therefore not synonymous with a valueless OAO. Nevertheless, it does not guarantee profit after financing and execution expenses, and full exercise at the IPO price generates no nominal spread on initially overallocated shares. The distinction between contractual call value, gross combined value, and incremental realised profit is, therefore, essential. This study deliberately considers aggregate syndicate performance rather than the internal allocation of management fees and selling concessions.</p>
 </section>
 <section id="aftermarket-behaviour-and-the-exercise-decision" class="level3">
-<h3 class="anchored" data-anchor-id="aftermarket-behaviour-and-the-exercise-decision">Aftermarket behaviour and the exercise decision</h3>
+<h3 class="anchored" data-anchor-id="aftermarket-behaviour-and-the-exercise-decision">8.3. Aftermarket behaviour and the exercise decision</h3>
 <div id="tbl-prices" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-prices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;3: Initial market prices (Reuters, 2026c; CNN, 2026); calculations based on reported prices.
+Table&nbsp;3: Initial market prices: <a href="#ref-yahoo">Yahoo Finance (2026)</a>.
 </figcaption>
 <div aria-describedby="tbl-prices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -754,20 +757,325 @@ Table&nbsp;3: Initial market prices (Reuters, 2026c; CNN, 2026); calculations ba
 </div>
 </figure>
 </div>
-<p>The two listings ended their first day at broadly similar percentage premiums to their offer prices, but their intraday direction was markedly different. SpaceX appreciated after opening, whereas Anthropic surrendered a substantial portion of its opening gain. Full exercise was confirmed by the respective closing dates. These dates establish a latest known exercise point, not precise exercise instruction times.</p>
-<p>Reuters (2026d) reported that the closure of Anthropic’s stabilisation-related position removed a potential source of buying support. Anthropic subsequently traded below its $83 offer price during the session on 24 November (Reuters, 2026e), in the context of a broader technology selloff. This sequence makes the opportunity cost of terminating optionality a particularly relevant question. It cannot establish that the exercise caused the decline, nor that the syndicate would have been able or willing to repurchase the entire OAO quantity at the observed low prices. Even with a later price below the strike, execution constraints and market impact can prevent realisation of the simple payoff.</p>
-<p>The alternative historical strategy documented by Boehmer and Fishe (2004), in which a syndicate retained optionality after initial appreciation, demonstrates why a high market price alone cannot resolve the timing question. The dynamic model will test whether incremental funding expense, short inventory exposure or other operational constraints could rationalise early exercise under specified scenarios. A conclusion that a bank acted suboptimally cannot be reached without knowing its feasible actions and information set.</p>
-<p><strong>[Figure placeholder 6: Indexed daily aftermarket prices, volumes and confirmed exercise/closing events for each issuer; distinguish first trade from day-one close and mark exercise timing as an interval where necessary.]</strong></p>
+<p>The two listings ended their first day at broadly similar percentage premiums to their offer prices, but their intraday direction was markedly different. SpaceX appreciated after opening, whereas Anthropic gave back a substantial portion of its opening gain. Full exercise was confirmed by the respective closing dates. These dates establish a latest known exercise point.</p>
+<p><a href="#ref-reuters-d">Reuters (2026d)</a> reported that the closure of Anthropic’s stabilisation-related position removed a potential source of buying support. Anthropic subsequently traded below its $83 offer price during the session on 24 November (<a href="#ref-reuters-e">Reuters, 2026e</a>), in the context of a broader technology selloff. This sequence makes the opportunity cost of terminating optionality a particularly relevant question. It cannot establish that the exercise caused the decline, nor that the syndicate would have been able or willing to repurchase the entire OAO quantity at the observed low prices. Even with a later price below the strike, execution constraints and market impact can prevent realisation of the simple payoff.</p>
+<p>The alternative historical strategy documented by <a href="#ref-boehmer">Boehmer and Fishe (2004)</a>, in which a syndicate retained optionality after initial appreciation, demonstrates why a high market price alone cannot resolve the timing question. The dynamic model tests whether incremental funding expense, short inventory exposure or other operational constraints could rationalise early exercise under specified scenarios. A conclusion that a bank acted suboptimally cannot be reached without knowing its feasible actions and information set.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/figure-7.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 7. Observed daily prices and volumes during the first 30 calendar days following the SpaceX and Anthropic IPOs. The horizontal line represents the offer price, the vertical line identifies the closing date by which full OAO exercise was confirmed.</figcaption>
+</figure>
+</div>
+<p>The aftermarket trajectories demonstrate the contrasting potential value of retaining covering flexibility. SpaceX remained above its offer price throughout the observation window, favouring contractual exercise over aftermarket purchases. Anthropic subsequently traded below its offer price following the confirmation of full exercise, creating a potential covering opportunity that was no longer available to the closed position. This distinction illustrates the economic significance of exercise timing, particularly when subsequent price reversals occur despite strong initial investor demand.</p>
 </section>
-<section id="planned-case-specific-quantitative-comparisons" class="level3">
-<h3 class="anchored" data-anchor-id="planned-case-specific-quantitative-comparisons">Planned case-specific quantitative comparisons</h3>
-<p>The general equations will be applied with the actual offer prices, contractual capacities and zero commission. The baseline case-specific short assumption will be <span class="math inline">\(\gamma=\alpha=15\%\)</span>, with uncovered exposure explored separately using the historical 17.08% initial-short benchmark and other sensitivity scenarios. That historical average is not a measured position in either contemporary transaction. Full exercise does not independently reveal all original or subsequently established short positions.</p>
+<section id="case-specific-quantitative-comparisons" class="level3">
+<h3 class="anchored" data-anchor-id="case-specific-quantitative-comparisons">8.4. Case-specific quantitative comparisons</h3>
+<section id="valuation-assumptions-and-information-sets" class="level4">
+<h4 class="anchored" data-anchor-id="valuation-assumptions-and-information-sets">8.4.1. Valuation assumptions and information sets</h4>
+<p>The principal scenario assumes full contractual coverage of an initial short position equal to the 15% OAO capacity, such that <span class="math inline">\(Q_s=Q_c=Q_g=0.15Q_0\)</span> and <span class="math inline">\(Q_n=0\)</span>. Both contracts specify zero incremental commission, implying <span class="math inline">\(g_g=0\)</span> and <span class="math inline">\(K=P_0\)</span>. The valuation uses the pooled median annualised IPO aftermarket volatility of the respective peer cohort, a 30-calendar-day contractual horizon, a continuously compounded benchmark rate of 4%, an incremental funding spread of 2%, and a funded fraction of 50%. Execution impact and separate securities-lending costs are excluded from the numerical benchmark.</p>
+<div id="tbl-case-inputs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-case-inputs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;4: Contractual inputs from Section 8.1 and pooled peer estimates from Section 5.2. Funding and discount-rate assumptions are common to both cases.
+</figcaption>
+<div aria-describedby="tbl-case-inputs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: right;">SpaceX</th>
+<th style="text-align: right;">Anthropic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Offer price</td>
+<td style="text-align: right;">$135.00</td>
+<td style="text-align: right;">$83.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">First public trade</td>
+<td style="text-align: right;">$150.00</td>
+<td style="text-align: right;">$111.50</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Offer-to-open return</td>
+<td style="text-align: right;">11.11%</td>
+<td style="text-align: right;">34.34%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OAO shares</td>
+<td style="text-align: right;">83.33m</td>
+<td style="text-align: right;">147.00m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gross OAO issuance</td>
+<td style="text-align: right;">$11,250m</td>
+<td style="text-align: right;">$12,201m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pooled annualised volatility</td>
+<td style="text-align: right;">94.47%</td>
+<td style="text-align: right;">95.50%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Eligible peer opening jumps</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Peer volatility observations</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">OAO commission rate</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">0%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Two information sets are considered. The pricing benchmark sets <span class="math inline">\(S_0=P_0\)</span>, representing an at-the-money (ATM) proxy before the first public trade. The conditional opening benchmark substitutes the observed first-trade price while retaining the same prospective horizon and volatility assumptions. The former is a simplified pre-listing benchmark rather than an observed tradable spot price; the latter isolates the effect of initial price discovery. A separate opening-jump simulation accounts explicitly for uncertainty in that transition.</p>
+</section>
+<section id="embedded-option-value-as-economic-compensation" class="level4">
+<h4 class="anchored" data-anchor-id="embedded-option-value-as-economic-compensation">8.4.2. Embedded option value as economic compensation</h4>
+<p>For the fully covered short, put-call parity yields the decomposition established in <a href="#eq-bsm-decompose" class="quarto-xref">Equation&nbsp;11</a>. Including the funding adjustment in <a href="#eq-funding" class="quarto-xref">Equation&nbsp;19</a> and setting the OAO commission to zero produces</p>
+<p><span id="eq-case-value-decomposition"><span class="math display">\[ V_0^{\mathrm{net}} =Q_cp_0 + Q_cP_0(1-e^{-rT}) -\eta Q_cP_0s_f\frac{1-e^{-rT}}{r}.  \tag{28}\]</span></span></p>
+<p>The first component, <span class="math inline">\(Q_cp_0\)</span>, is the value of the embedded put-equivalent exposure. The remaining components represent the benchmark cash-timing benefit and incremental funding expense. The put value is</p>
+<p><span class="math display">\[ p_0=Ke^{-rT}N(-d_2)-S_0N(-d_1).\]</span></p>
+<p>The contractual OAO is a call granted by the issuer. Its combination with the syndicate’s covered short creates the put-equivalent exposure, which captures the economic benefit of potentially replacing contractual acquisition with cheaper aftermarket purchases.</p>
+<div id="tbl-embedded-option" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-embedded-option-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5: European BSM-equivalent downside optionality at zero OAO commission, excluding financing adjustments. Values are economic benchmark.
+</figcaption>
+<div aria-describedby="tbl-embedded-option-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Embedded option valuation</th>
+<th style="text-align: right;">SpaceX</th>
+<th style="text-align: right;">Anthropic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ATM pricing proxy</td>
+<td style="text-align: right;">$1,191.5m</td>
+<td style="text-align: right;">$1,306.4m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Value as a percentage of gross base offering</td>
+<td style="text-align: right;">1.59%</td>
+<td style="text-align: right;">1.61%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Conditional on first public trade</td>
+<td style="text-align: right;">$734.4m</td>
+<td style="text-align: right;">$268.8m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Reduction following initial price discovery</td>
+<td style="text-align: right;">38.4%</td>
+<td style="text-align: right;">79.4%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The ATM pricing benchmark assigns substantial positive economic value to the covered position despite zero incremental explicit commission. This is consistent with the continued relevance of the OAO in issuer-driven mega-IPOs: the instrument preserves a potentially valuable contingent compensation component while limiting the cost of closing the covered short. Its estimated economic value cannot be added to reported commission as booked underwriting revenue.</p>
+</section>
+<section id="conditional-valuation-following-initial-price-discovery" class="level4">
+<h4 class="anchored" data-anchor-id="conditional-valuation-following-initial-price-discovery">8.4.3. Conditional valuation following initial price discovery</h4>
+<p>The decline in option-equivalent value between pricing and the first public trade reflects the negative spot sensitivity of the covered strategy. With contractual strike and all other inputs held fixed,</p>
+<p><span class="math display">\[ \frac{\partial (Q_cp_0)}{\partial S_0}=-Q_cN(-d_1), \qquad
+\frac{\partial^2 (Q_cp_0)}{\partial S_0^2} =\frac{Q_c\phi(d_1)}{S_0\sigma\sqrt{T}}&gt;0. \]</span></p>
+<p>The contractual call increases in value as the aftermarket price rises, but the short-stock liability increases simultaneously. Under full coverage, the net position has the negative delta of a put. At the opening price, the market-to-strike ratio rises from 1 to 1.11 for SpaceX and 1.34 for Anthropic. The larger opening premium in the latter case places the put-equivalent exposure substantially further out of the money.</p>
+<p>The short 30-day horizon magnifies the effect of the initial price premium. The annualised volatility estimates imply approximately 27.1% and 27.4% diffusion volatility over the remaining horizon, respectively. The first-trade revaluation therefore reflects a materially changed probability and magnitude of below-strike covering opportunities, rather than a revised contractual fee or quantity. The initial pricing-to-opening reduction is a change in modelled optionality, not a realised syndicate loss.</p>
+</section>
+<section id="funding-adjusted-and-dynamic-covering-benchmarks" class="level4">
+<h4 class="anchored" data-anchor-id="funding-adjusted-and-dynamic-covering-benchmarks">8.4.4. Funding-adjusted and dynamic covering benchmarks</h4>
+<p>The gross, static funding-adjusted, and dynamic CRR benchmarks distinguish the value of embedded optionality from the financing economics and the flexibility to terminate the covering position before expiry.</p>
 <div id="tbl-outputs" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-outputs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4: Planned valuation outputs; no model results are claimed in this draft.
+Table&nbsp;6: Present-value benchmarks for the fully covered short at zero commission.
 </figcaption>
 <div aria-describedby="tbl-outputs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Valuation component</th>
+<th style="text-align: right;">SpaceX</th>
+<th style="text-align: right;">Anthropic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ATM pricing proxy: embedded put</td>
+<td style="text-align: right;">$1,191.5m</td>
+<td style="text-align: right;">$1,306.4m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Benchmark cash-timing benefit</td>
+<td style="text-align: right;">$36.9m</td>
+<td style="text-align: right;">$40.0m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ATM pricing proxy: gross BSM combined value</td>
+<td style="text-align: right;">$1,228.5m</td>
+<td style="text-align: right;">$1,346.4m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Incremental funding expense</td>
+<td style="text-align: right;">($9.2m)</td>
+<td style="text-align: right;">($10.0m)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ATM pricing proxy: funding-adjusted BSM</td>
+<td style="text-align: right;">$1,219.2m</td>
+<td style="text-align: right;">$1,336.4m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ATM pricing proxy: CRR covering policy</td>
+<td style="text-align: right;">$1,219.4m</td>
+<td style="text-align: right;">$1,336.6m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">First trade: embedded put</td>
+<td style="text-align: right;">$734.4m</td>
+<td style="text-align: right;">$268.8m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">First trade: gross BSM combined value</td>
+<td style="text-align: right;">$771.4m</td>
+<td style="text-align: right;">$308.8m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">First trade: funding-adjusted BSM</td>
+<td style="text-align: right;">$762.1m</td>
+<td style="text-align: right;">$298.8m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">First trade: CRR covering policy</td>
+<td style="text-align: right;">$762.5m</td>
+<td style="text-align: right;">$298.9m</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The cash-timing and incremental funding terms are constant across the static pricing and first-trade benchmarks because they depend on the fixed OAO proceeds and the common assumed horizon. The CRR model permits early termination through exercise or aftermarket purchases; it uses 1,200 time steps to reduce numerical discretisation error. The dynamic and static valuations are close under baseline carrying costs, indicating limited additional value from early termination in this scenario. Their difference also includes residual numerical approximation and should not be interpreted entirely as an early-exercise premium.</p>
+</section>
+<section id="opening-jump-uncertainty-and-payoff-distributions" class="level4">
+<h4 class="anchored" data-anchor-id="opening-jump-uncertainty-and-payoff-distributions">8.4.5. Opening-jump uncertainty and payoff distributions</h4>
+<p>The case-specific simulation resamples the observed opening log-returns of the respective peer cohorts. Conditional on each simulated opening, subsequent prices follow the Merton process (Section 7.2), with annual jump intensity of four, mean log-jump size of -0.03, and log-jump standard deviation of 12%. Diffusion variance is adjusted so that the instantaneous log-return variance matches the cohort estimate. The simulation uses 30,000 paths per issuer and evaluates the diffusion-derived covering policy.</p>
+<p>Let <span class="math inline">\(\tau\)</span> denote the termination time of the covered position. Under zero commission, the model’s discounted downside payoff is</p>
+<p><span class="math display">\[ X_{\tau}=Q_ce^{-r\tau}(P_0-S_{\tau})^+,\]</span></p>
+<p>where this component is zero when the contractual option is exercised. Under the model’s cost-minimising action rule, market covering occurs below the strike. The discounted net financing component is</p>
+<p><span class="math display">\[ B_{\tau} =Q_cP_0(1-e^{-r\tau}) -\eta Q_cP_0s_f\frac{1-e^{-r\tau}}{r}.\]</span></p>
+<p>The combined discounted net payoff is therefore</p>
+<p><span id="eq-case-jump-decomposition"><span class="math display">\[\Pi_0^{\pi}=X_{\tau}+B_{\tau}. \tag{29}\]</span></span></p>
+<div id="tbl-case-jumps" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-case-jumps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;7: Scenario-based discounted payoff distributions under the reference covering policy. Percentiles are distributional thresholds. The option-only results exclude the financing component.
+</figcaption>
+<div aria-describedby="tbl-case-jumps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Simulation statistic</th>
+<th style="text-align: right;">SpaceX</th>
+<th style="text-align: right;">Anthropic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Mean combined discounted net payoff</td>
+<td style="text-align: right;">$324.8m</td>
+<td style="text-align: right;">$585.0m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Combined payoff: 5th percentile</td>
+<td style="text-align: right;">$27.7m</td>
+<td style="text-align: right;">$30.0m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Combined payoff: median</td>
+<td style="text-align: right;">$27.7m</td>
+<td style="text-align: right;">$30.0m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Combined payoff: 95th percentile</td>
+<td style="text-align: right;">$2,382.0m</td>
+<td style="text-align: right;">$3,265.5m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Mean put-equivalent payoff</strong></td>
+<td style="text-align: right;"><strong>$297.6m</strong></td>
+<td style="text-align: right;"><strong>$555.8m</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Put-equivalent payoff: 5th percentile</td>
+<td style="text-align: right;">$0</td>
+<td style="text-align: right;">$0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Put-equivalent payoff: median</td>
+<td style="text-align: right;">$0</td>
+<td style="text-align: right;">$0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Put-equivalent payoff: 95th percentile</td>
+<td style="text-align: right;">$2,358.0m</td>
+<td style="text-align: right;">$3,241.4m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Probability of zero put-equivalent payoff</td>
+<td style="text-align: right;">83.43%</td>
+<td style="text-align: right;">72.52%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mean net financing benefit</td>
+<td style="text-align: right;">$27.2m</td>
+<td style="text-align: right;">$29.2m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Probability of early contractual exercise</td>
+<td style="text-align: right;">0.00%</td>
+<td style="text-align: right;">0.00%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>The distributions exhibit substantial positive skewness. Most simulated trajectories generate no downside payoff, while the positive mean is driven by a minority of paths with substantial below-offer covering opportunities. The 95th-percentile payoffs are large because the initial covered notionals exceed $11 billion per issuer, while the peervolatility permits material declines.</p>
+<p>The distinction between the ATM BSM benchmark and the jump-scenario mean is economically important. The latter incorporates the historically positive opening returns of the peer cohorts, which reduce the probability of subsequently closing below the offer price. Because the opening jumps are resampled from observed real-world outcomes while the aftermarket process uses risk-neutral dynamics, the expected discounted payoff is a hybrid scenario measure, rather than a uniquely determined ex-ante arbitrage-free option price.</p>
+<p>The absence of early contractual exercise follows from the baseline financing assumptions. Consider the per-share cost of exercising at a decision node, <span class="math inline">\(K\)</span>, relative to the cost of waiting one interval <span class="math inline">\(\Delta t\)</span> and then exercising. As the latter is an admissible policy, the optimal continuation cost cannot exceed</p>
+<p><span class="math display">\[ w_{\mathrm{wait},t}\leq Ke^{-r\Delta t} +\eta s_fP_0\frac{1-e^{-r\Delta t}}{r}.\]</span></p>
+<p>For the zero-commission cases <span class="math inline">\(K=P_0\)</span>, so the difference satisfies</p>
+<p><span id="eq-case-no-early-exercise"><span class="math display">\[ K-w_{\mathrm{wait},t}\geq P_0(1-e^{-r\Delta t}) \left(1-\frac{\eta s_f}{r}\right)&gt;0
+\quad\text{if}\quad \eta s_f&lt;r.  \tag{30}\]</span></span></p>
+<p>Here, the effective incremental funding rate is 1%, against a 4% benchmark rate. Deferring the fixed-price purchase is cheaper than immediate exercise under the unrestricted-proceeds assumption, even before accounting for the option to purchase in the aftermarket. Early exercise is therefore dominated at every pre-expiry decision node in this stylised model; early market covering and exercise at expiry remain possible. The actual early exercises suggest that the syndicates’ feasible actions, economic costs, or objectives may differ from the benchmark, potentially through restrictions on proceeds, settlement requirements, or balance-sheet and risk-management considerations.</p>
+<p>A separate uncovered-short sensitivity follows from the historical average initial short of 17.08% reported by <a href="#ref-aggarwal">Aggarwal (2000)</a>. If 15% of base shares are covered by the OAO, the residual short is 2.08% of base shares. A market price 20% above the offer implies a nominal loss on that uncovered position of 0.416% of base proceeds, or approximately $312 million for SpaceX and $338 million for Anthropic, before carrying costs. This sensitivity illustrates the potential exposure under partial coverage rather than an estimate of the actual syndicates’ uncovered positions.</p>
+</section>
+<section id="contractual-commission-and-issuer-bargaining-power" class="level4">
+<h4 class="anchored" data-anchor-id="contractual-commission-and-issuer-bargaining-power">8.4.6. Contractual commission and issuer bargaining power</h4>
+<p>To isolate the contractual fee effect, consider a hypothetical arrangement in which the base underwriting commission rate <span class="math inline">\(g_0\)</span> is applied to the same number of additional shares and full exercise occurs. The incremental commission would be</p>
+<p><span class="math display">\[\widehat F_g=Q_gP_0g_0.\]</span></p>
+<div id="tbl-case-fees" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-case-fees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;8: Arithmetic comparison at unchanged issuance quantities and full exercise.
+</figcaption>
+<div aria-describedby="tbl-case-fees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -776,101 +1084,83 @@ Table&nbsp;4: Planned valuation outputs; no model results are claimed in this dr
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Output</th>
-<th style="text-align: left;">SpaceX</th>
-<th style="text-align: left;">Anthropic</th>
+<th style="text-align: left;">Contractual fee comparison</th>
+<th style="text-align: right;">SpaceX</th>
+<th style="text-align: right;">Anthropic</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Ex-ante European combined value</td>
-<td style="text-align: left;">Pending calibration</td>
-<td style="text-align: left;">Pending calibration</td>
+<td style="text-align: left;">Aggregate base underwriting commission</td>
+<td style="text-align: right;">$500.0m</td>
+<td style="text-align: right;">$550.0m</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Funding-adjusted benchmark</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
+<td style="text-align: left;">Base underwriting commission rate</td>
+<td style="text-align: right;">0.6667%</td>
+<td style="text-align: right;">0.6762%</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Conditional value at first trade</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
+<td style="text-align: left;">Hypothetical incremental commission at base fee rate</td>
+<td style="text-align: right;">$75.0m</td>
+<td style="text-align: right;">$82.5m</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Value at documented exercise interval</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Dynamic policy / exercise boundary</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Jump-diffusion expected net payoff</td>
-<td style="text-align: left;">Pending</td>
-<td style="text-align: left;">Pending</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Counterfactual fee at base spread</td>
-<td style="text-align: left;">$75m</td>
-<td style="text-align: left;">$82.5m</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Actual incremental exercise commission</td>
-<td style="text-align: left;">$0</td>
-<td style="text-align: left;">$0</td>
+<td style="text-align: left;">Actual incremental OAO commission</td>
+<td style="text-align: right;">$0</td>
+<td style="text-align: right;">$0</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>For the fee counterfactuals, use actual zero commission, each deal’s base spread, and a historical 7% benchmark from Bajo et al.&nbsp;The last is a theoretical reference, not a commercially plausible alternative negotiated rate for these two deals. Compare model values using the same underlying inputs before varying other contractual terms. For each valuation timestamp, record information availability and remaining contractual maturity. Actual exercise dates must not be used to truncate the original ex-ante horizon; they become known only in conditional or retrospective assessment.</p>
+<p>The negotiated zero-commission arrangements eliminated the explicit incremental fee component while preserving the economic function of the OAO. The hypothetical incremental fees quantify the contractual difference relative to applying the base fee rate. A different commission also changes the option strike and may affect demand, allocation, or exercise decisions. The associated model output retains the other market assumptions and compares zero commission, the respective base fee rate, and a 7% historical reference scenario.</p>
+<p>In the context of the two mega-IPOs, the distinction between explicit fees and embedded optionality helps explain how issuers can obtain more favourable underwriting terms without removing the syndicate’s contractual covering protection. The model quantifies the economic value of this protection and its sensitivity to price discovery, though actual realised syndicate compensation remains distinct from the estimated contingent value.</p>
+</section>
 </section>
 <section id="issuer-dilution-and-aftermarket-support" class="level3">
-<h3 class="anchored" data-anchor-id="issuer-dilution-and-aftermarket-support">Issuer dilution and aftermarket support</h3>
-<p>For pre-OAO shares outstanding <span class="math inline">\(H\)</span> measured on a consistent economic-share basis after the base issuance, full primary exercise increases outstanding shares to <span class="math inline">\(H+Q_g\)</span>. Existing shareholders’ proportional ownership declines by <span class="math inline">\(Q_g/(H+Q_g)\)</span> relative to their pre-OAO percentage, absent participation. This incremental dilution is distinct from the dilution attributable to the base offering, voting dilution, and public float. The issuer receives gross additional equity capital <span class="math inline">\(Q_gK\)</span>. A simple measure of the difference between issue consideration and a specified fair-value benchmark <span class="math inline">\(S^*\)</span> is <span class="math inline">\(Q_g(S^*-K)\)</span>; this is not a proven wealth loss and requires a defensible counterfactual fair price. The share-class and private-placement treatment must be consistent before reporting actual dilution ratios. As the main research question concerns underwriting economics, dilution remains a limited supplementary analysis.</p>
+<h3 class="anchored" data-anchor-id="issuer-dilution-and-aftermarket-support">8.5. Issuer dilution and aftermarket support</h3>
+<p>For pre-OAO shares outstanding <span class="math inline">\(H\)</span> measured on a consistent economic-share basis after the base issuance, full primary exercise increases outstanding shares to <span class="math inline">\(H+Q_g\)</span>. Existing shareholders’ proportional ownership declines by <span class="math inline">\(Q_g/(H+Q_g)\)</span> relative to their pre-OAO percentage. This incremental dilution is distinct from the dilution attributable to the base offering, voting dilution, and public float. The issuer receives gross additional equity capital <span class="math inline">\(Q_gK\)</span>. A simple measure of the difference between issue consideration and a specified fair-value benchmark <span class="math inline">\(S^*\)</span> is <span class="math inline">\(Q_g(S^*-K)\)</span>; this is not a proven wealth loss and requires a defensible ex-ante fair price. The share-class and private-placement treatment must be consistent before reporting actual dilution ratios. As the main research question concerns underwriting economics, dilution remains a limited supplementary analysis.</p>
 </section>
 </section>
 <section id="conclusion-and-future-research" class="level2">
-<h2 class="anchored" data-anchor-id="conclusion-and-future-research">Conclusion and future research</h2>
-<p>The OAO is a longstanding financial engineering mechanism whose contractual application continues to evolve. SpaceX and Anthropic demonstrate that exceptionally large issuers can preserve the instrument’s contingent issuance and risk-management characteristics while eliminating incremental exercise commission. The available evidence is consistent with strong issuer bargaining power and the continued commercial attractiveness of the overall underwriting mandates. It does not establish individual banks’ internal motivations or net profits.</p>
-<p>The analytical framework developed here generalises the conventional covered-short payoff to accommodate uncovered positions and distinct commission rates. It establishes a European BSM-equivalent benchmark, retains risk-free discounting and introduces a separate incremental financing adjustment. A dynamic cost-minimisation model connects exercise timing with the remaining value of alternative covering routes, while a jump-diffusion extension accommodates the distinct uncertainty associated with IPO price discovery. The proposed comparable-IPO cohorts avoid using future observations to reconstruct ex-ante estimates. These extensions are intended to make the established literature more relevant to the contractual characteristics of contemporary mega-IPOs.</p>
-<p>The next research phase will calibrate the inputs and implement the models, comparing the analytical benchmark with dynamic and stochastic alternatives. Findings should be reported with scenario ranges rather than falsely precise estimates of private underwriting economics. Industry collaboration and access to anonymised covering records would make future research better able to connect theoretical valuation with actual capital deployment and aftermarket outcomes.</p>
+<h2 class="anchored" data-anchor-id="conclusion-and-future-research">9. Conclusion and future research</h2>
+<p>The OAO is a longstanding financial engineering mechanism whose contractual application continues to evolve. SpaceX and Anthropic demonstrate that exceptionally large issuers can preserve the instrument’s contingent issuance and risk-management characteristics while eliminating incremental exercise commission. The available evidence is consistent with strong issuer bargaining power and the continued commercial attractiveness of the overall underwriting mandates.</p>
+<p>The analytical framework developed here generalises the conventional covered-short payoff to accommodate uncovered positions and distinct commission rates. It establishes a European BSM-equivalent benchmark, retains risk-free discounting, and introduces a separate incremental financing adjustment. A dynamic cost-minimisation model connects exercise timing with the remaining value of alternative covering routes, while a jump-diffusion extension accommodates the distinct uncertainty associated with IPO price discovery. The pooled comparable-IPO cohorts supply empirically grounded ex-ante proxies without relying on either subject’s subsequent trading history. These extensions are intended to make the established literature more relevant to the contractual characteristics of contemporary mega-IPOs.</p>
+<p>The results identify a commercially relevant distinction between a contractual commission and economic optionality. Issuer bargaining power can reduce explicit fees while preserving a structure that accommodates demand and caps eligible short-covering costs.</p>
 </section>
 <section id="references" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
-<p>Aggarwal, R. (2000) ‘Stabilization activities by underwriters after initial public offerings’, <em>Journal of Finance</em>, 55(3), pp.&nbsp;1075–1103. <a href="https://www.jstor.org/stable/222446">JSTOR</a>.</p>
-<p>Bajo, E., Barbi, M. and Petrella, G. (2017) ‘Do firms get what they pay for? A second thought on over-allotment option in IPOs’, <em>Quarterly Review of Economics and Finance</em>, 63, pp.&nbsp;219–232. <a href="https://doi.org/10.1016/j.qref.2016.02.012">DOI</a>.</p>
-<p>Bellman, R. (1954) ‘The theory of dynamic programming’, <em>Bulletin of the American Mathematical Society</em>, 60(6), pp.&nbsp;503–515. <a href="https://doi.org/10.1090/S0002-9904-1954-09848-8">DOI</a>.</p>
-<p>Bellman, R. (1957) <em>Dynamic Programming</em>. Princeton: Princeton University Press.</p>
-<p>Black, F. and Scholes, M. (1973) ‘The pricing of options and corporate liabilities’, <em>Journal of Political Economy</em>, 81(3), pp.&nbsp;637–654. <a href="https://doi.org/10.1086/260062">DOI</a>.</p>
-<p>Boehmer, E. and Fishe, R.P.H. (2004) ‘Underwriter short covering in the IPO aftermarket: a clinical study’, <em>Journal of Corporate Finance</em>, 10, pp.&nbsp;575–594. <a href="https://doi.org/10.1016/S0929-1199(03)00021-X">DOI</a>.</p>
-<p>Cox, J.C., Ross, S.A. and Rubinstein, M. (1979) ‘Option pricing: A simplified approach’, <em>Journal of Financial Economics</em>, 7(3), pp.&nbsp;229–263. <a href="https://doi.org/10.1016/0304-405X(79)90015-1">DOI</a>.</p>
-<p>Ellis, K., Michaely, R. and O’Hara, M. (2000) ‘When the underwriter is the market maker: An examination of trading in the IPO aftermarket’, <em>Journal of Finance</em>, 55(3), pp.&nbsp;1039–1074. <a href="https://doi.org/10.1111/0022-1082.00240">DOI</a>.</p>
-<p>Fishe, R.P.H. (2002) ‘How stock flippers affect IPO pricing and stabilization’, <em>Journal of Financial and Quantitative Analysis</em>, 37(2), pp.&nbsp;319–340. <a href="https://www.jstor.org/stable/3595008">JSTOR</a>.</p>
-<p>Jiao, Y., Kutsuna, K. and Smith, R. (2017) ‘Why do IPO issuers grant overallotment options to underwriters?’, <em>Journal of Corporate Finance</em>, 44, pp.&nbsp;34–47. <a href="https://doi.org/10.1016/j.jcorpfin.2017.02.011">DOI</a>.</p>
-<p>Longstaff, F.A. and Schwartz, E.S. (2001) ‘Valuing American options by simulation: A simple least-squares approach’, <em>Journal of Finance</em>, 56(1), pp.&nbsp;113–147. <a href="https://doi.org/10.1111/0022-1082.00330">DOI</a>.</p>
-<p>Merton, R.C. (1973) ‘Theory of rational option pricing’, <em>Bell Journal of Economics and Management Science</em>, 4(1), pp.&nbsp;141–183. <a href="https://doi.org/10.2307/3003143">DOI</a>.</p>
-<p>Merton, R.C. (1976) ‘Option pricing when underlying stock returns are discontinuous’, <em>Journal of Financial Economics</em>, 3(1–2), pp.&nbsp;125–144. <a href="https://doi.org/10.1016/0304-405X(76)90022-2">DOI</a>.</p>
-<section id="regulatory-and-transaction-sources" class="level3 unnumbered">
-<h3 class="unnumbered anchored" data-anchor-id="regulatory-and-transaction-sources">Regulatory and transaction sources</h3>
-<p>FINRA (n.d.) <a href="https://www.finra.org/rules-guidance/rulebooks/finra-rules/5110">Rule 5110: Corporate Financing Rule</a>, paragraph (g)(9).</p>
-<p>SEC (n.d.) <a href="https://www.sec.gov/interps/legal/mrslb9.htm">Frequently asked questions about Regulation M</a>; 17 CFR 242.104.</p>
-<p>SpaceX (2026a) <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026042466/spaceexplorationtechnologi.htm">Free writing prospectus, final pricing terms</a>.</p>
-<p>SpaceX (2026b) <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm">Quarterly report, Form 10-Q, 30 June 2026</a>.</p>
-<p>Anthropic (2026a) <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">Final prospectus, Form 424B4</a>, 18 November.</p>
-<p>Anthropic (2026b) <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm">Form 8-K, IPO completion</a>.</p>
-<p>Reuters (2026a) <a href="https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/">Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers</a>, 22 November.</p>
-<p>Reuters (2026b) <a href="https://www.marketscreener.com/news/wall-street-banks-set-for-banner-year-as-anthropic-spacex-ipos-generate-1-billion-in-fees-ce785ed3dd8cff24">Wall Street banks set for banner year as Anthropic, SpaceX IPOs generate $1 billion in fees</a>, 20 November.</p>
-<p>Reuters (2026c) <a href="https://www.reuters.com/legal/transactional/view-anthropic-set-soar-debut-will-ai-peers-follow-2026-11-19/">Instant view: Anthropic hits $2 trillion market value in debut; major indexes fall</a>, 19 November.</p>
-<p>Reuters (2026d) <a href="https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-of-support-2026-11-20/">Anthropic’s IPO bank closed position meant to stabilize stock, removing source of support</a>, 20 November.</p>
-<p>Reuters (2026e) <a href="https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/">Anthropic shares tumble below $83 IPO price</a>, 24 November.</p>
-<p>Reuters (2026f) <a href="https://www.reuters.com/business/media-telecom/spacex-ipo-raises-857-billion-underwriters-exercise-greenshoe-option-2026-06-15/">SpaceX IPO haul rises to $85.7 billion after underwriters exercise greenshoe</a>, 15 June.</p>
-<p>CNN (2026) <a href="https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo">Anthropic IPO live coverage, comparative opening and closing prices</a>, 19 November.</p>
-</section>
+<ol type="1">
+<li><p><span id="ref-aggarwal"></span> Aggarwal, R. (2000) ‘Stabilization activities by underwriters after initial public offerings’, <em>Journal of Finance</em>, 55(3), pp.&nbsp;1075–1103. <a href="https://www.jstor.org/stable/222446">JSTOR</a>.</p></li>
+<li><p><span id="ref-bajo"></span> Bajo, E., Barbi, M., and Petrella, G. (2017) ‘Do firms get what they pay for? A second thought on over-allotment option in IPOs’, <em>Quarterly Review of Economics and Finance</em>, 63, pp.&nbsp;219–232. <a href="https://doi.org/10.1016/j.qref.2016.02.012">DOI</a>.</p></li>
+<li><p><span id="ref-bellman54"></span> Bellman, R. (1954) ‘The theory of dynamic programming’, <em>Bulletin of the American Mathematical Society</em>, 60(6), pp.&nbsp;503–515. <a href="https://doi.org/10.1090/S0002-9904-1954-09848-8">DOI</a>.</p></li>
+<li><p><span id="ref-bellman57"></span> Bellman, R. (1957) <em>Dynamic Programming</em>. Princeton: Princeton University Press.</p></li>
+<li><p><span id="ref-blackscholes"></span> Black, F. and Scholes, M. (1973) ‘The pricing of options and corporate liabilities’, <em>Journal of Political Economy</em>, 81(3), pp.&nbsp;637–654. <a href="https://doi.org/10.1086/260062">DOI</a>.</p></li>
+<li><p><span id="ref-boehmer"></span> Boehmer, E. and Fishe, R.P.H. (2004) ‘Underwriter short covering in the IPO aftermarket: a clinical study’, <em>Journal of Corporate Finance</em>, 10, pp.&nbsp;575–594. <a href="https://doi.org/10.1016/S0929-1199(03)00021-X">DOI</a>.</p></li>
+<li><p><span id="ref-crr"></span> Cox, J.C., Ross, S.A., and Rubinstein, M. (1979) ‘Option pricing: A simplified approach’, <em>Journal of Financial Economics</em>, 7(3), pp.&nbsp;229–263. <a href="https://doi.org/10.1016/0304-405X(79)90015-1">DOI</a>.</p></li>
+<li><p><span id="ref-ellis"></span> Ellis, K., Michaely, R., and O’Hara, M. (2000) ‘When the underwriter is the market maker: An examination of trading in the IPO aftermarket’, <em>Journal of Finance</em>, 55(3), pp.&nbsp;1039–1074. <a href="https://doi.org/10.1111/0022-1082.00240">DOI</a>.</p></li>
+<li><p><span id="ref-fishe"></span> Fishe, R.P.H. (2002) ‘How stock flippers affect IPO pricing and stabilization’, <em>Journal of Financial and Quantitative Analysis</em>, 37(2), pp.&nbsp;319–340. <a href="https://www.jstor.org/stable/3595008">JSTOR</a>.</p></li>
+<li><p><span id="ref-jiao"></span> Jiao, Y., Kutsuna, K., and Smith, R. (2017) ‘Why do IPO issuers grant overallotment options to underwriters?’, <em>Journal of Corporate Finance</em>, 44, pp.&nbsp;34–47. <a href="https://doi.org/10.1016/j.jcorpfin.2017.02.011">DOI</a>.</p></li>
+<li><p><span id="ref-longstaff"></span> Longstaff, F.A. and Schwartz, E.S. (2001) ‘Valuing American options by simulation: A simple least-squares approach’, <em>Journal of Finance</em>, 56(1), pp.&nbsp;113–147. <a href="https://academic.oup.com/rfs/article-abstract/14/1/113/1587472">DOI</a>.</p></li>
+<li><p><span id="ref-merton73"></span> Merton, R.C. (1973) ‘Theory of rational option pricing’, <em>Bell Journal of Economics and Management Science</em>, 4(1), pp.&nbsp;141–183. <a href="https://doi.org/10.2307/3003143">DOI</a>.</p></li>
+<li><p><span id="ref-merton76"></span> Merton, R.C. (1976) ‘Option pricing when underlying stock returns are discontinuous’, <em>Journal of Financial Economics</em>, 3(1–2), pp.&nbsp;125–144. <a href="https://doi.org/10.1016/0304-405X(76)90022-2">DOI</a>.</p></li>
+<li><p><span id="ref-finra"></span> FINRA (n.d.) <a href="https://www.finra.org/rules-guidance/rulebooks/finra-rules/5110">Rule 5110: Corporate Financing Rule</a>, paragraph (g)(9).</p></li>
+<li><p><span id="ref-sec"></span> SEC (n.d.) <a href="https://www.sec.gov/interps/legal/mrslb9.htm">Frequently asked questions about Regulation M</a>; 17 CFR 242.104.</p></li>
+<li><p><span id="ref-spacex-a"></span> SpaceX (2026a) <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026042466/spaceexplorationtechnologi.htm">Free writing prospectus, final pricing terms</a>.</p></li>
+<li><p><span id="ref-spacex-b"></span> SpaceX (2026b) <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm">Quarterly report, Form 10-Q, 30 June 2026</a>.</p></li>
+<li><p><span id="ref-anthropic-a"></span> Anthropic (2026a) <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">Final prospectus, Form 424B4</a>, 18 November.</p></li>
+<li><p><span id="ref-anthropic-b"></span> Anthropic (2026b) <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm">Form 8-K, IPO completion</a>.</p></li>
+<li><p><span id="ref-reuters-a"></span> Reuters (2026a) <a href="https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/">Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers</a>, 22 November.</p></li>
+<li><p><span id="ref-reuters-b"></span> Reuters (2026b) <a href="https://www.marketscreener.com/news/wall-street-banks-set-for-banner-year-as-anthropic-spacex-ipos-generate-1-billion-in-fees-ce785ed3dd8cff24">Wall Street banks set for banner year as Anthropic, SpaceX IPOs generate $1 billion in fees</a>, 20 November.</p></li>
+<li><p><span id="ref-reuters-c"></span> Reuters (2026c) <a href="https://www.reuters.com/legal/transactional/view-anthropic-set-soar-debut-will-ai-peers-follow-2026-11-19/">Instant view: Anthropic hits $2 trillion market value in debut; major indexes fall</a>, 19 November.</p></li>
+<li><p><span id="ref-reuters-d"></span> Reuters (2026d) <a href="https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20/">Anthropic’s IPO bank closed position meant to stabilize stock, removing source of support</a>, 20 November.</p></li>
+<li><p><span id="ref-reuters-e"></span> Reuters (2026e) <a href="https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/">Anthropic shares tumble below $83 IPO price</a>, 24 November.</p></li>
+<li><p><span id="ref-reuters-f"></span> Reuters (2026f) <a href="https://www.reuters.com/business/media-telecom/spacex-ipo-raises-857-billion-underwriters-exercise-greenshoe-option-2026-06-15/">SpaceX IPO haul rises to $85.7 billion after underwriters exercise greenshoe</a>, 15 June.</p></li>
+<li><p><span id="ref-cnn"></span> CNN (2026) <a href="https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo">Anthropic IPO live coverage, comparative opening and closing prices</a>, 19 November.</p></li>
+<li><p><span id="ref-yahoo"></span> Yahoo Finance (2026) <a href="https://finance.yahoo.com/">Historical market data</a>, daily chart endpoint; observations retrieved 30 December 2026.</p></li>
+</ol>
 </section>
 <section id="symbols-and-notation" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="symbols-and-notation">Symbols and notation</h2>
@@ -1072,7 +1362,6 @@ Table&nbsp;4: Planned valuation outputs; no model results are claimed in this dr
 </div>
 </div>
 </div>
-<!-- Editorial checklist before publication: verify all source page numbering and DOI metadata; confirm rule paragraph against current FINRA text; confirm exact OAO expiration and contractual settlement provisions; add peer list and observation windows; validate BSM/tree convergence; reconcile cash timing; replace figure placeholders; independently review formulae; no claims of proprietary realised profits. Quarto cross-references require rendering as .qmd (rename a copy of this Markdown source). -->
 
 
 </section>
